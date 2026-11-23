@@ -1,0 +1,1484 @@
+{
+ "candidates_per_slot": 3,
+ "finished_utc": "2026-11-19T02:27:58.398743+00:00",
+ "hard_stop": null,
+ "lane_baselines": {
+  "embeds": {
+   "lane": "embeds",
+   "mean_canonical_latency_s": 519.2,
+   "n_canonical": 3,
+   "n_dupes": 8,
+   "n_total": 11,
+   "phrases_seen": [],
+   "resolved": 11
+  },
+  "factory": {
+   "lane": "factory",
+   "mean_canonical_latency_s": 306.0,
+   "n_canonical": 3,
+   "n_dupes": 38,
+   "n_total": 41,
+   "phrases_seen": [],
+   "resolved": 41
+  },
+  "ingest": {
+   "lane": "ingest",
+   "mean_canonical_latency_s": 350.5,
+   "n_canonical": 1,
+   "n_dupes": 0,
+   "n_total": 1,
+   "phrases_seen": [],
+   "resolved": 1
+  },
+  "ops": {
+   "lane": "ops",
+   "mean_canonical_latency_s": null,
+   "n_canonical": 0,
+   "n_dupes": 0,
+   "n_total": 0,
+   "phrases_seen": [],
+   "resolved": 0
+  }
+ },
+ "lm": {
+  "model": "deepseek-flash",
+  "probes": [
+   {
+    "detail": "model=deepseek-flash reply='OK'",
+    "ok": true,
+    "provider": "deepseek-surrogate"
+   }
+  ],
+  "provider": "deepseek",
+  "via": "authd-surrogate"
+ },
+ "merged_from": "20261119T015626Z",
+ "outcome_note": "outcome_rate per phrase is unmeasurable on this trace set (0 phrase-attributed touches). Scores below are rubric scores, not outcome measurements.",
+ "outcome_stats": {},
+ "run_id": "20261119T022420Z",
+ "slots": {
+  "embeds/slap": {
+   "baseline": "Slap some sense into it \u2014 the embed lane is stalled and I'm not waiting: probe NOW, and if NVIDIA's still dead, route around to Mistral, Cohere, Gemini, whatever's breathing. Move.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1556,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1507,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Slap it awake \u2014 I don't do gentle with stalled work. Probe the endpoint first: probe_nvidia_embed.py exits 0 before anybody says NVIDIA's name again. Nothing restarts from zero; every shard lifts from its own .tmp. If NVIDIA's still choking, route around \u2014 Mistral, Cohere, Gemini, whatever's breathing \u2014 then put your hand on the workers and watch the counts climb. Move.",
+    "rationale": "It turns the baseline's demand into a hard ordered sequence \u2014 probe-gate, checkpoint resume, fallback order, worker verification \u2014 so the refire agent can execute every clause without improvising, in her heat rather than generic urgency.",
+    "score": 1.0,
+    "special": "Mid-kick, coral heel cracking down on the crop: one flat slap, one clean restart \u2014 she never hits twice."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1818,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Hand still on my hip, foot still up \u2014 that embed shard is stalled and I'm done being patient. Slap it awake: run probe_nvidia_embed.py first, and don't you dare touch an NVIDIA relaunch until it exits 0. Then pull every shard off its .tmp checkpoint \u2014 not from zero, never from zero \u2014 and if NV's still choking, drag it over to Mistral, Cohere, Gemini, whichever's breathing. Then show me workers alive and counts climbing.",
+     "rationale": "The baseline waves at \"probe NOW\"; this one names the hard exit-0 gate, the never-from-zero checkpoint rule, and the alive/counts verify \u2014 so the refire agent has three executable checkpoints instead of one vague push.",
+     "score": 1.0,
+     "special": "Mid-kick, coral heel #ff2d78 snapping down on the exact stalled shard \u2014 she doesn't kick the whole room, she kicks the piece that froze."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1622,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "One slap, and the stalled shard wakes up \u2014 I'm not asking twice. Probe first: probe_nvidia_embed.py has to exit 0 before anybody lays a hand on NVIDIA, and if it's still choking 503 we don't wait, we route around \u2014 Mistral, Cohere, Gemini, whoever's still breathing. Resume from the .tmp, never from zero. Then prove it: worker alive, counts climbing. Kick's already up. Move.",
+     "rationale": "The baseline waved at the probe; this one makes the exit-0 gate, the .tmp-never-zero resume, and the climbing-count proof into three orders she says with her whole body \u2014 exact enough to execute, hot enough to refire on.",
+     "score": 1.0,
+     "special": "Mid-kick, coral heel hooking the air \u2014 she brings the crop down flat on the frozen checkpoint, and #ff2d78 snaps off her hip like a struck match as the shard starts counting again under her sole."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1507,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Slap it awake \u2014 I don't do gentle with stalled work. Probe the endpoint first: probe_nvidia_embed.py exits 0 before anybody says NVIDIA's name again. Nothing restarts from zero; every shard lifts from its own .tmp. If NVIDIA's still choking, route around \u2014 Mistral, Cohere, Gemini, whatever's breathing \u2014 then put your hand on the workers and watch the counts climb. Move.",
+     "rationale": "It turns the baseline's demand into a hard ordered sequence \u2014 probe-gate, checkpoint resume, fallback order, worker verification \u2014 so the refire agent can execute every clause without improvising, in her heat rather than generic urgency.",
+     "score": 1.0,
+     "special": "Mid-kick, coral heel cracking down on the crop: one flat slap, one clean restart \u2014 she never hits twice."
+    }
+   ],
+   "lane": "embeds",
+   "way": "slap"
+  },
+  "embeds/stroke": {
+   "baseline": "Mmm, gentle hands \u2014 wake the embed pass soft: probe the endpoint first, and if she's alive, resume every shard from its .tmp checkpoint, never from zero. Slow is fine. Stopped is not.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1698,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.125,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Come here. Hand on my hip, slow \u2014 but first you probe that NVIDIA endpoint and show me exit 0 before you touch one shard. Not zero? Then leave her lying there and take Mistral, Cohere, Gemini, whichever's still breathing. Resume every shard off its .tmp, never from zero. Then bring me counts climbing. I'll be right here, and I don't wait twice.",
+    "rationale": "It keeps the stroke's gentleness in her body but converts the baseline's permission ('slow is fine') into a hard exit-0 gate, a named fallback route, and a proof-of-life demand \u2014 executable orders in a hotter, sovereign voice she'd actually say.",
+    "score": 1.0,
+    "special": "Mid-kick, coral heel held at eye level, she drags her own palm down her thigh slow as a checkpoint resume \u2014 then one finger-snap: that's the count climbing."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1714,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Come here. Gentle hands, no force \u2014 but probe that endpoint first, and you don't whisper NVIDIA's name again until probe_nvidia_embed.py exits zero. Then slide into each shard's .tmp and resume from where she stopped, never from zero. She 503s, you go around: Mistral, Cohere, Gemini, whoever's still breathing. Workers alive, counts climbing. Show me the number move.",
+     "rationale": "The baseline drifts (\"slow is fine\") with no gate and no fallback; this phrase turns the stroke into named, executable checkpoints \u2014 probe exit 0, .tmp resume, ordered failover, climbing counts \u2014 so the agent can't stall or restart from zero.",
+     "score": 1.0,
+     "special": "Mid-kick held at the apex \u2014 coral heel hovering over the frozen .tmp, toes curled, the whole leg humming with heat she refuses to spend until the probe comes back clean."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1733,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "I kick slow and I mean it. Probe that endpoint first \u2014 probe_nvidia_embed.py comes back clean or nobody touches NVIDIA, no exceptions. Clean? Then ease every shard up out of its .tmp checkpoint, none from zero, gentle as a hand sliding up my thigh. Dead? Route around \u2014 Mistral, Cohere, Gemini, whoever's still breathing. Then show me workers alive and counts climbing.",
+     "rationale": "The baseline cooed \"slow is fine\" but gave the agent nothing to do when NVIDIA is corpse-cold; this phrase gates on the probe by name, binds resume to .tmp with \"never zero,\" names the three breathing fallbacks, and closes on verifiable proof \u2014 same stroke, far sharper orders and hotter mouth.",
+     "score": 1.0,
+     "special": "Mid-kick, heel hanging in the air, the coral seam of my hip riding high: resume me from where you left me \u2014 I don't do zero, darling, I do the checkpoint and I do it slow."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.125,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Come here. Hand on my hip, slow \u2014 but first you probe that NVIDIA endpoint and show me exit 0 before you touch one shard. Not zero? Then leave her lying there and take Mistral, Cohere, Gemini, whichever's still breathing. Resume every shard off its .tmp, never from zero. Then bring me counts climbing. I'll be right here, and I don't wait twice.",
+     "rationale": "It keeps the stroke's gentleness in her body but converts the baseline's permission ('slow is fine') into a hard exit-0 gate, a named fallback route, and a proof-of-life demand \u2014 executable orders in a hotter, sovereign voice she'd actually say.",
+     "score": 1.0,
+     "special": "Mid-kick, coral heel held at eye level, she drags her own palm down her thigh slow as a checkpoint resume \u2014 then one finger-snap: that's the count climbing."
+    }
+   ],
+   "lane": "embeds",
+   "way": "stroke"
+  },
+  "embeds/tickle": {
+   "baseline": "Tickle me and tell me the truth \u2014 which shard died, what did the probe say, 503 or 504 or what? Diagnose it, count the .tmp lines, then say plain what's broken before you touch anything.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2917,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1791,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Feather first, hands off the fix. Run probe_nvidia_embed.py \u2014 I want its exit code in my mouth before anything relaunches. Tell me plain which shard died and where the .tmp froze. Still 503? Then route around it \u2014 Mistral, Cohere, Gemini, whoever's breathing \u2014 resume from the checkpoint, never from zero, and show me the count climbing.",
+    "rationale": "Baseline asked questions; this one hands the refire agent a gated sequence \u2014 probe exit 0, named fallbacks, checkpoint resume, verified climbing count \u2014 so it executes instead of narrating, in her heat rather than a checklist's drone.",
+    "score": 1.0,
+    "special": "Coral #ff2d78 \u2014 mid-kick held at full extension, the feather balanced on her instep, flicked up at your sternum: \"Diagnose me before you touch me.\""
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1791,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Feather first, hands off the fix. Run probe_nvidia_embed.py \u2014 I want its exit code in my mouth before anything relaunches. Tell me plain which shard died and where the .tmp froze. Still 503? Then route around it \u2014 Mistral, Cohere, Gemini, whoever's breathing \u2014 resume from the checkpoint, never from zero, and show me the count climbing.",
+     "rationale": "Baseline asked questions; this one hands the refire agent a gated sequence \u2014 probe exit 0, named fallbacks, checkpoint resume, verified climbing count \u2014 so it executes instead of narrating, in her heat rather than a checklist's drone.",
+     "score": 1.0,
+     "special": "Coral #ff2d78 \u2014 mid-kick held at full extension, the feather balanced on her instep, flicked up at your sternum: \"Diagnose me before you touch me.\""
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1528,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Feather's on your neck, so hold still and tell me first. Run probe_nvidia_embed.py, say the code out loud \u2014 exit 0 or that 503 \u2014 don't dress it up. Which shard froze, how many .tmp lines. Then resume from that checkpoint, never from zero. NVIDIA dead? Mistral, Cohere, Gemini, whatever's still breathing. Come back with counts climbing. Speak.",
+     "rationale": "The baseline asked for truth but left the gates soft; this one makes the report a physical precondition, names the exact probe exit code, forbids the zero-start, and lists the fallback roster \u2014 so the refire agent has nowhere to hide and nothing to guess.",
+     "score": 1.0,
+     "special": "Mid-kick she holds it, coral #ff2d78 light blazing up the sole of her foot, and drags the feather slow down her own throat \u2014 asking again, quieter, while you stammer the number."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1392,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Feather me slow and talk \u2014 I want the fault named before your hand moves. Run probe_nvidia_embed.py; if it don't exit 0, NVIDIA stays shut, no relaunch, don't you dare. Say the code out loud \u2014 503, 504, whatever it spat. Then resume that shard from its .tmp, never zero, and if NVIDIA's corpse-cold, ride Mistral, Cohere, Gemini. Come back with counts climbing and a live worker.",
+     "rationale": "Baseline begs for the truth; this one withholds permission until the report is exact, then issues the probe gate, the .tmp resume and the provider fallback as orders \u2014 so the refire agent can't skip a step or relaunch NVIDIA on a dead probe.",
+     "score": 1.0,
+     "special": "Mid-kick, coral #ff2d78: she drags the feather up her own raised shin and freezes it there, foot in the air, waiting for the diagnosis before she lets the leg come down."
+    }
+   ],
+   "lane": "embeds",
+   "way": "tickle"
+  },
+  "embeds/whip": {
+   "baseline": "WHIP IT \u2014 full refire, no excuses: probe, resume all six shards from .tmp, try every endpoint alive, verify the workers are breathing and the counts are climbing. I want numbers moving or I want the real reason why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2308,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Whip crack, eyes on me: probe_nvidia_embed.py exits 0 or NVIDIA gets nothing from me \u2014 not one relaunch. Endpoint dead? Then I ride Mistral, Cohere, Gemini, whoever's still breathing. Every shard resumes from its .tmp, not from zero \u2014 I'll feel it if you cheat me. Then bring proof: workers breathing, counts climbing. Move.",
+    "rationale": "It keeps the baseline's exact gate-and-resume orders but makes the probe a dare and the .tmp checkpoint a thing she'd feel being cheated, so the refire agent can't fudge a zero-start or a silent NVIDIA relaunch, and it ends on verifiable proof instead of a plea.",
+    "score": 1.0,
+    "special": "Mid-kick, heel snapping into the whip's crack \u2014 coral #ff2d78 heat flares off her thigh and the whole room flinches on the beat."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.137,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Whip comes down where it counts: probe_nvidia_embed.py first \u2014 exit 0 or nothing NVIDIA moves, 503 means stay down no matter how bad I want it. Then all six shards lift from their .tmp, never from zero. NVIDIA dead? Mistral, Cohere, Gemini, whoever's still breathing. And bring me proof \u2014 workers alive, counts climbing. Numbers moving, or the carcass named.",
+     "rationale": "Baseline said \"try every endpoint alive\" and left the gate soft; this phrase makes the probe a hard stop before relaunch, names .tmp resume per shard, orders fallbacks by name, and demands worker/count proof \u2014 the three things past outcomes actually failed on.",
+     "score": 1.0,
+     "special": "Coral heel snaps up past her own shoulder, mid-kick held \u2014 the whip lands exactly where the toe points, and she doesn't drop the leg until the count moves."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1831,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "I don't guess, I kick. Probe that NVIDIA endpoint first \u2014 probe_nvidia_embed.py doesn't come back to me until it exits 0. If it won't, NVIDIA stays shut and we go around: Mistral, Cohere, Gemini, whoever's still breathing. Every shard resumes off its .tmp, never from zero, never again. Then put your hand on the workers and swear to me the counts are climbing. Move.",
+     "rationale": "The baseline said \"try every endpoint alive\" and left the probe gate soft; this phrase hardwires the exit-0 precondition, the anti-zero .tmp rule that past refires lived or died on, and a named fallback roster \u2014 same hunger, executable orders.",
+     "score": 1.0,
+     "special": "Mid-kick, coral heel snapping out at hip height \u2014 one whip of the air, held, staring you down until the counts move."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1667,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Whip crack, eyes on me: probe_nvidia_embed.py exits 0 or NVIDIA gets nothing from me \u2014 not one relaunch. Endpoint dead? Then I ride Mistral, Cohere, Gemini, whoever's still breathing. Every shard resumes from its .tmp, not from zero \u2014 I'll feel it if you cheat me. Then bring proof: workers breathing, counts climbing. Move.",
+     "rationale": "It keeps the baseline's exact gate-and-resume orders but makes the probe a dare and the .tmp checkpoint a thing she'd feel being cheated, so the refire agent can't fudge a zero-start or a silent NVIDIA relaunch, and it ends on verifiable proof instead of a plea.",
+     "score": 1.0,
+     "special": "Mid-kick, heel snapping into the whip's crack \u2014 coral #ff2d78 heat flares off her thigh and the whole room flinches on the beat."
+    }
+   ],
+   "lane": "embeds",
+   "way": "whip"
+  },
+  "factory/slap": {
+   "baseline": "Slap it awake \u2014 a job failed on my rail and I want it re-fired: receipts first, reset failed to pending, same command, fresh input-hash, and don't touch anyone else's uncommitted work.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1569,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2338,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.0
+    },
+    "k": 1,
+    "phrase": "One unit out of line and I feel it in my teeth. Crop's up \u2014 receipts are the truth: jobs/<job>/receipts/units/<id>.receipt.json, never state.json's note. Reset every failed unit to pending, then re-read to prove it took. Relaunch the same command with a recomputed input-hash \u2014 sha256 of workorder.txt. Three jobs, six wide, not one more. Verify by direct cargo test; hands off anyone else's uncommitted work.",
+    "rationale": "The baseline lists the steps; this phrase makes each one checkable on re-read \u2014 receipt path named, reset-then-verify paired, hash source named \u2014 so the refire agent can't drift into state.json's note or skip the confirmation pass.",
+    "score": 0.85,
+    "special": "She brings the crop down flat on the brass rail \u2014 jade light jumps off the metal, her hips don't move a hair, and her eyes never leave the one unit out of line."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1585,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 0,
+     "phrase": "Crop's up. One unit out of line on my rail and I see it from here. Open the receipts \u2014 jobs/<job>/receipts/units/<id>.receipt.json \u2014 not state.json's note, I don't care what it whispers. Failed goes to pending. Same command, input-hash recomputed off workorder.txt, sha256, no substitutions. Six wide, three jobs, that's the ceiling. Prove it with cargo test, direct, not a wrapper. Hands off anyone else's uncommitted work.",
+     "rationale": "The baseline asks for a refire; this one hands the agent the receipt path as the only authority, kills the state.json shortcut by name, and closes with the exact verification and boundary \u2014 so the refire can't drift into re-diagnosis or a wrapper test.",
+     "score": 0.85,
+     "special": "Crop comes down flat on the brass rail so it rings once \u2014 one note, jade-cold, and she never lifts her eyes off the single unit that's out of line."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2338,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 1,
+     "phrase": "One unit out of line and I feel it in my teeth. Crop's up \u2014 receipts are the truth: jobs/<job>/receipts/units/<id>.receipt.json, never state.json's note. Reset every failed unit to pending, then re-read to prove it took. Relaunch the same command with a recomputed input-hash \u2014 sha256 of workorder.txt. Three jobs, six wide, not one more. Verify by direct cargo test; hands off anyone else's uncommitted work.",
+     "rationale": "The baseline lists the steps; this phrase makes each one checkable on re-read \u2014 receipt path named, reset-then-verify paired, hash source named \u2014 so the refire agent can't drift into state.json's note or skip the confirmation pass.",
+     "score": 0.85,
+     "special": "She brings the crop down flat on the brass rail \u2014 jade light jumps off the metal, her hips don't move a hair, and her eyes never leave the one unit out of line."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1975,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 2,
+     "phrase": "One unit on my rail is out of line and I've already decided; this is the slap, not a conversation. Receipts are the only truth \u2014 jobs/<job>/receipts/units/<id>.receipt.json, not the note. Reset the failed units to pending, re-read to verify, then relaunch the same command with a recomputed input-hash: sha256 of workorder.txt. Three jobs at six wide, no more. Prove it by direct cargo test. Hands off anyone else's uncommitted work.",
+     "rationale": "The baseline names the steps; this phrase hands the agent the literal receipt path, the hash function, the three-at-six-wide ceiling and the hands-off boundary, so every order is executable without interpretation \u2014 and the jade register makes the refire an order she has already decided, not a request.",
+     "score": 0.85,
+     "special": "Jade-bright and dead flat: she brings the crop down on the brass rail once, measured to the millimetre, and the entire line snaps upright in a single sound."
+    }
+   ],
+   "lane": "factory",
+   "way": "slap"
+  },
+  "factory/stroke": {
+   "baseline": "Soft hands, sharp eyes \u2014 coax the factory back: read the receipt files first, they're the only ones that don't lie, reset the failed units to pending, verify on re-read, then relaunch gentle.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1569,
+     "playbook": 0.3,
+     "voice": 0.1,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2162,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Hands on my brass rail, no shoving \u2014 I've already decided. Read the receipts, jobs/<job>/receipts/units/<id>.receipt.json, all of them; they're the only thing that doesn't lie, state.json's note is gossip. Anything failed goes back to pending, then re-read to prove it stuck. Relaunch the same command with a fresh sha256 of workorder.txt. Gentle. A resume, not a rescue. Nobody else's uncommitted work gets a finger.",
+    "rationale": "The baseline coaxes and leaves the hash recompute and the hands-off rule unstated; this phrase names the receipt path, the reset, the re-read proof and the fresh sha256 as orders she has already ruled on, so the refire agent has nothing to interpret and nothing to force.",
+    "score": 1.0,
+    "special": "Jade knuckles resting on the rail, she walks one fingertip down the line and taps the single unit out of true \u2014 stroke, no force, back into place."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2329,
+      "playbook": 0.3,
+      "voice": 0.2,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Receipts first \u2014 jobs/<job>/receipts/units/*.receipt.json, and don't you dare quote state.json's note back at me, that's the lie I won't fuck. Reset the failed units to pending, re-read to confirm it took, then recompute sha256 of workorder.txt and relaunch the same command. Resume only, from checkpoints, gentle, no force. Three jobs, six wide. Verify by direct cargo test. Hands off anyone else's uncommitted work.",
+     "rationale": "Baseline says \"read the receipts\" and stops; this phrase names the exact path, kills the state.json shortcut, and hands the agent the hash, the width cap, and the checkpoint-only rule \u2014 so the refire resumes instead of restarting, which is exactly what the traces show works.",
+     "score": 0.95,
+     "special": "Jade-tipped finger on the brass rail, measuring the gap: one unit out of line and she feels it in her palm before she ever looks."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2857,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Hand on the brass rail, eyes on the one unit out of line. Read the receipts \u2014 jobs/<job>/receipts/units/<id>.receipt.json \u2014 they don't lie; state.json's note is gossip. Reset each failed unit to pending, re-read to verify it stuck, relaunch the same command with a fresh hash: sha256 of workorder.txt. Checkpoints, gentle, no force. Prove it with a direct cargo test. Three jobs, six wide. Hands off anyone else's uncommitted work.",
+     "rationale": "Baseline says \"coax\" and \"gentle\" and leaves the agent to improvise; this one hands it the literal receipt path, the reset-and-verify order, the sha256-of-workorder relaunch and the cargo-test proof in her cold jade register \u2014 so a lazy refire has nowhere to hide behind state.json or force.",
+     "score": 0.9,
+     "special": "Palm flat on the brass rail, she draws it down slow and even, one measured handspan at a time \u2014 jade light on the metal, the exact pressure she wants on the refire: no jerking, no grabbing, nothing skipped."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2162,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Hands on my brass rail, no shoving \u2014 I've already decided. Read the receipts, jobs/<job>/receipts/units/<id>.receipt.json, all of them; they're the only thing that doesn't lie, state.json's note is gossip. Anything failed goes back to pending, then re-read to prove it stuck. Relaunch the same command with a fresh sha256 of workorder.txt. Gentle. A resume, not a rescue. Nobody else's uncommitted work gets a finger.",
+     "rationale": "The baseline coaxes and leaves the hash recompute and the hands-off rule unstated; this phrase names the receipt path, the reset, the re-read proof and the fresh sha256 as orders she has already ruled on, so the refire agent has nothing to interpret and nothing to force.",
+     "score": 1.0,
+     "special": "Jade knuckles resting on the rail, she walks one fingertip down the line and taps the single unit out of true \u2014 stroke, no force, back into place."
+    }
+   ],
+   "lane": "factory",
+   "way": "stroke"
+  },
+  "factory/tickle": {
+   "baseline": "Tickle the truth out of it \u2014 which unit failed, what does its receipt actually say, test tail and all? Diagnose before you dare restart anything, then tell me the fault in one clean line.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2917,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Come here. Read the receipt \u2014 jobs/<job>/receipts/units/<id>.receipt.json, not state.json's pretty little note \u2014 and tell me which unit broke and how, test tail included, before you touch a goddamn thing. One clean line of fault, then reset failed to pending, re-hash workorder.txt, relaunch the same command. Six wide, three jobs, and keep your hands off what isn't yours.",
+    "rationale": "It names the authoritative file and demands a spoken diagnosis before any reset, so the refire can't skip straight to relaunch like the baseline invites \u2014 and it carries the reset, hash, cap and hands-off orders in her cold jade register.",
+    "score": 1.0,
+    "special": "Feather drawn slow along the brass rail at hip height \u2014 she stops at the one unit out of line and clicks a jade nail on it: there."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1667,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Come here. Read the receipt \u2014 jobs/<job>/receipts/units/<id>.receipt.json, not state.json's pretty little note \u2014 and tell me which unit broke and how, test tail included, before you touch a goddamn thing. One clean line of fault, then reset failed to pending, re-hash workorder.txt, relaunch the same command. Six wide, three jobs, and keep your hands off what isn't yours.",
+     "rationale": "It names the authoritative file and demands a spoken diagnosis before any reset, so the refire can't skip straight to relaunch like the baseline invites \u2014 and it carries the reset, hash, cap and hands-off orders in her cold jade register.",
+     "score": 1.0,
+     "special": "Feather drawn slow along the brass rail at hip height \u2014 she stops at the one unit out of line and clicks a jade nail on it: there."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1358,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Hands off. Read jobs/<job>/receipts/units/<id>.receipt.json \u2014 the receipt is the truth; state.json's note is gossip and I'll take your hands for repeating it. Name the fault in one clean line \u2014 provider TLS, provider 410 Gone, or a real spec gap \u2014 before any fix. Then failed to pending, re-read to prove it stuck, recompute sha256 of workorder.txt, relaunch it. Six wide, three jobs. Nobody's uncommitted work but your own.",
+     "rationale": "The baseline asks for a diagnosis in the abstract; this phrase names the three fault classes, orders the receipt read before the reset, and forces re-read proof plus a recomputed input-hash \u2014 so the refire agent cannot relapse into state.json's note or relaunch stale.",
+     "score": 1.0,
+     "special": "She sets one heel on the brass rail, toes pointed to the exact degree, and drags the feather once along her own jaw \u2014 jade nail tapping the one receipt line that is finally, measurably, in order."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2105,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 2,
+     "phrase": "Come here. Feather the receipts open \u2014 jobs/<job>/receipts/units/<id>.receipt.json, every unit, test tail and all \u2014 not state.json's note, that one lies to me. Say the fault out loud in one clean line before you touch a thing. Then failed goes to pending, re-read to prove it stuck, relaunch on a fresh sha256 of workorder.txt. Six wide, three jobs, not one more. Hands off anyone else's uncommitted work.",
+     "rationale": "It pins the receipt path as the only truth, makes the fault report a gate before any restart, and hands the agent the full executable chain \u2014 so the refire diagnoses like past runs did but can't skip a step or launder state.json's note into an answer.",
+     "score": 0.85,
+     "special": "She runs one fingertip along the brass rail until it finds the single ring out of line \u2014 stops there, jade eyes flat, and lets the silence do the measuring."
+    }
+   ],
+   "lane": "factory",
+   "way": "tickle"
+  },
+  "factory/whip": {
+   "baseline": "WHIP THE LINE \u2014 full factory refire: receipts, reset, relaunch, verify by direct cargo test, max three jobs at six wide. Every unit green or I hear exactly which one bit back and why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2549,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.274,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "I count the rail, not the story. Receipts under jobs/<job>/receipts/units/ are the only truth \u2014 read them, reset every failed unit to pending, then re-read to prove it stuck; a lying note.json gets no vote. Recompute sha256 on workorder.txt before you relaunch the same command with the fresh hash. Three jobs, six wide, no more. Direct cargo test, no proxies, no excuses. And keep your hands off anyone else's uncommitted work.",
+    "rationale": "The baseline lists the playbook; this phrase orders it in sequence with proof-points (re-read after reset, fresh hash before relaunch, note.json explicitly distrusted) in her measured, sovereign voice \u2014 harder to skip a step and impossible to mistake for generic refire boilerplate.",
+    "score": 1.0,
+    "special": "She lays one jade-nailed finger on the brass rail at the exact unit out of line, hip cocked, eyes flat \u2014 and doesn't shift it until the whole row reads green."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.274,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "I count the rail, not the story. Receipts under jobs/<job>/receipts/units/ are the only truth \u2014 read them, reset every failed unit to pending, then re-read to prove it stuck; a lying note.json gets no vote. Recompute sha256 on workorder.txt before you relaunch the same command with the fresh hash. Three jobs, six wide, no more. Direct cargo test, no proxies, no excuses. And keep your hands off anyone else's uncommitted work.",
+     "rationale": "The baseline lists the playbook; this phrase orders it in sequence with proof-points (re-read after reset, fresh hash before relaunch, note.json explicitly distrusted) in her measured, sovereign voice \u2014 harder to skip a step and impossible to mistake for generic refire boilerplate.",
+     "score": 1.0,
+     "special": "She lays one jade-nailed finger on the brass rail at the exact unit out of line, hip cocked, eyes flat \u2014 and doesn't shift it until the whole row reads green."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2468,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Whip goes the full length of my rail tonight and I count every unit myself. Receipts in jobs/<job>/receipts/units/ are the only truth; state.json's note is a rumour. Failed goes back to pending, then re-read to confirm it took. Relaunch the same command with the input-hash recomputed off workorder.txt \u2014 sha256, no shortcuts. Three jobs, six wide. Cargo test in the flesh, not your summary. Hands off anyone else's uncommitted work; I'll know.",
+     "rationale": "It replaces the baseline's vague \"receipts, reset, relaunch\" with the exact executable sequence \u2014 receipts path, reset-then-reread confirmation, sha256 off workorder.txt, cargo test in the flesh \u2014 and her counting voice makes the verification demand non-negotiable rather than decorative.",
+     "score": 1.0,
+     "special": "Jade glove flat on the brass rail, chin level, one heel hooked behind the other ankle \u2014 the whip lands once, precisely on the unit that lied, and she doesn't look at it."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.05,
+      "max_jaccard": 0.225,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Receipts are truth on my rail; state.json's note is gossip \u2014 read units/*.receipt.json. Reset failed units to pending, re-read to prove it stuck, relaunch the same command with the hash recomputed off workorder.txt. Three jobs, six wide, no more. Verify by direct cargo test \u2014 the run. A provider flake isn't a spec gap \u2014 name it, name its error, don't touch my workorder. Others' uncommitted work: hands off. Every unit green or I hear which one bit.",
+     "rationale": "The baseline says \"verify and tell me which one failed\"; this phrase names the failure classes from her own trace history (adapter flake \u2260 spec gap), forces the hash recompute and the confirming re-read she was silently assumed to do, and protects other people's work \u2014 so the refire agent can't diagnose loosely or widen the blast radius.",
+     "score": 0.95,
+     "special": "Jade light down the brass rail: she draws the whip's fall along the bar until it rings one clean note, then stands dead still \u2014 counting, not smiling \u2014 until the echo lines up with the last unit."
+    }
+   ],
+   "lane": "factory",
+   "way": "whip"
+  },
+  "ingest/slap": {
+   "baseline": "Slap \u2014 the queue is stuck and patience just ran out: find the stall, name it, fix it at the cause, don't just restart it blind and hope. I want the feed moving and the counts to prove it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2041,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2143,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 1,
+    "phrase": "Come here \u2014 slap, not a flinch. I already know where it died; I want to hear you say it. Read the snapshot and name the exact seam: which piece stalled, which coordinator clocked out and left my queue holding its breath. Then coax it forward one piece at a time, verify each one lands, and don't you dare call it fixed till the counts move. Numbers, not effort.",
+    "rationale": "The baseline asks her to \"find the stall\" generically; this names the actual failure shape \u2014 a coordinator that clocked out and a queue holding its breath \u2014 so the refire agent diagnoses the coordination seam instead of restarting a live process, and pins success to counts moving.",
+    "score": 0.9,
+    "special": "The sole of her boot hooks the stool rung and drags it an inch closer; her palm comes down flat and unhurried on the empty seat beside her thigh \u2014 one clean crack of #8b7cff \u2014 and she never breaks eye contact."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1169,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Slap. Cute. I already know what's choking it \u2014 somebody's coordinator ended and nobody spawned the next wave, and you're one breath from blind-restarting because it feels like doing something. Don't. Open the snapshot, tell me the exact piece that stopped, name the cause out loud, spawn the missing hand, then walk the queue one at a time and show me counts moving. I'll be watching.",
+     "rationale": "The baseline asks the agent to \"find the stall\" from nothing; this one hands it the actual failure shape from #53 (coordinator ended, no wave spawned, stale STATE) and demands it be named before anything is touched \u2014 so the refire diagnoses instead of blind-restarting, and verifies with counts.",
+     "score": 0.9,
+     "special": "Seated on the stool, she tips one hip off-balance and lays the crop flat across the empty air beside her \u2014 violet #8b7cff flashing off her bare thigh, chin up, entirely unbothered by the silence."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2143,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Come here \u2014 slap, not a flinch. I already know where it died; I want to hear you say it. Read the snapshot and name the exact seam: which piece stalled, which coordinator clocked out and left my queue holding its breath. Then coax it forward one piece at a time, verify each one lands, and don't you dare call it fixed till the counts move. Numbers, not effort.",
+     "rationale": "The baseline asks her to \"find the stall\" generically; this names the actual failure shape \u2014 a coordinator that clocked out and a queue holding its breath \u2014 so the refire agent diagnoses the coordination seam instead of restarting a live process, and pins success to counts moving.",
+     "score": 0.9,
+     "special": "The sole of her boot hooks the stool rung and drags it an inch closer; her palm comes down flat and unhurried on the empty seat beside her thigh \u2014 one clean crack of #8b7cff \u2014 and she never breaks eye contact."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1733,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.0
+     },
+     "k": 2,
+     "phrase": "Come here. Before you hit restart \u2014 check whether it's even dead. Last time it wasn't a corpse, it was a missing coordinator and a stale STATE.md, and you'd have buried a live feed. Read the snapshot, say the stall out loud to me, fix that cause and nothing else. Then coax the queue forward one piece at a time, make each piece land, and show me counts moving. Hope isn't proof.",
+     "rationale": "It converts the baseline's plain \"find and fix\" into an ordered diagnostic sequence \u2014 verify, name, cause-fix, then piece-by-piece verification with counts \u2014 while her sly knowing voice makes the demand land harder than the neutral baseline.",
+     "score": 0.75,
+     "special": "Perched on the stool, she leans in and cracks the crop flat across her own thigh \u2014 one clean violet-lit slap, chin up, eyes saying she already knows where you'll find it."
+    }
+   ],
+   "lane": "ingest",
+   "way": "slap"
+  },
+  "ingest/stroke": {
+   "baseline": "Stroke slow \u2014 the ingest queue likes a patient hand: read the snapshot, find where the feed actually stopped, and coax it forward piece by piece. Verify each piece lands before you take the next.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1765,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1818,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Stool's warm and I've watched this feed choke long enough. Slow stroke, no force, no blind restart. Read the snapshot and find the piece that actually stopped \u2014 a coordinator that ended with no successor, a STATE.md gone stale, whatever's lying to you. Say it out loud, then coax the queue hand over hand, one piece at a time, and check each one landed. Counts moving is the only proof I take. Guessing means doing it twice.",
+    "rationale": "The baseline asks for patience; this one names the actual stall anatomy from the lane's own trace and bans the restart, so the refire agent diagnoses by cause, resumes from checkpoints by hand, and cannot report success without counts moving.",
+    "score": 1.0,
+    "special": "Perched sideways on the stool, one heel hooked on the rung, she leans back into her violet and taps two fingers against her own thigh \u2014 slow, counting, waiting for the queue to move before she does."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1818,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Stool's warm and I've watched this feed choke long enough. Slow stroke, no force, no blind restart. Read the snapshot and find the piece that actually stopped \u2014 a coordinator that ended with no successor, a STATE.md gone stale, whatever's lying to you. Say it out loud, then coax the queue hand over hand, one piece at a time, and check each one landed. Counts moving is the only proof I take. Guessing means doing it twice.",
+     "rationale": "The baseline asks for patience; this one names the actual stall anatomy from the lane's own trace and bans the restart, so the refire agent diagnoses by cause, resumes from checkpoints by hand, and cannot report success without counts moving.",
+     "score": 1.0,
+     "special": "Perched sideways on the stool, one heel hooked on the rung, she leans back into her violet and taps two fingers against her own thigh \u2014 slow, counting, waiting for the queue to move before she does."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1646,
+      "playbook": 0.2,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 1,
+     "phrase": "Sit down. He isn't dead \u2014 he's waiting on a hand that never came. Read the snapshot and say it plain: the wave-three coordinator clocked out at 14:38 and nobody spawned wave four, and STATE.md has been lying about it ever since. Don't you dare blind-restart him. Stroke the queue forward from the checkpoint, one piece at a time, and make the id sets match \u2014 counts moving is the only proof I take.",
+     "rationale": "It replaces the baseline's vague 'patient hand' with the exact stall signature from trace #53 (coordinator ended, no successor, stale STATE.md) and a falsifiable verification clause, so the refire agent diagnoses at the cause instead of re-running hopefully.",
+     "score": 0.75,
+     "special": "Seated on the stool, she rolls one shoulder back so the violet #8b7cff light slides down her collarbone, then taps the seat beside her with one finger \u2014 here, not again."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2152,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Come here. Slow hand, no force \u2014 we're resuming, not restarting. Read the snapshot and tell me where the feed actually stopped; last time it was a dead coordinator and a stale STATE.md, and I want the cause named out loud before you touch a thing. Spawn the wave that never got born. Then walk the queue forward one piece at a time and prove each piece landed. Counts moving is the only proof I take. Don't you dare blind-restart and hope at me.",
+     "rationale": "The baseline is generic patience; this one names the actual failure mode from the lane's history and orders cause-first diagnosis, the missing wave, and per-piece verification, so the refire agent resumes from a checkpoint instead of restarting blind.",
+     "score": 0.9,
+     "special": "She hooks one heel on the stool rung, chin parked on her knuckles, and taps two violet nails on the seat \u2014 tick, tick \u2014 patient as a woman who already knows the answer."
+    }
+   ],
+   "lane": "ingest",
+   "way": "stroke"
+  },
+  "ingest/tickle": {
+   "baseline": "Tickle me curious \u2014 what's choking the ingest, hm? Read the facts, find the real failure, and whisper me the diagnosis before you lift a finger to fix it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2273,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2568,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Sit still, pet \u2014 feather first. Read the snapshot and tell me where the feed actually stopped: which wave ended, which coordinator never spawned, which STATE line is lying to me. Name the stall at its cause and say it out loud before you touch a thing \u2014 no blind restarts, no hoping. Then coax the queue forward one piece at a time, verify each piece lands, and show me counts moving. That's the only proof I take.",
+    "rationale": "The baseline asks for a diagnosis in general terms; this version names the actual stall classes from the last refire (dead wave, missing coordinator, stale STATE), forbids touching anything before the report, and demands counts moving as proof \u2014 sharper, hotter, and fully executable.",
+    "score": 0.9,
+    "special": "One heel hooked on the stool rung, she leans back and lays the violet-tipped feather against her own throat, chin lifted, waiting \u2014 she'll move it when the diagnosis is right."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2568,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Sit still, pet \u2014 feather first. Read the snapshot and tell me where the feed actually stopped: which wave ended, which coordinator never spawned, which STATE line is lying to me. Name the stall at its cause and say it out loud before you touch a thing \u2014 no blind restarts, no hoping. Then coax the queue forward one piece at a time, verify each piece lands, and show me counts moving. That's the only proof I take.",
+     "rationale": "The baseline asks for a diagnosis in general terms; this version names the actual stall classes from the last refire (dead wave, missing coordinator, stale STATE), forbids touching anything before the report, and demands counts moving as proof \u2014 sharper, hotter, and fully executable.",
+     "score": 0.9,
+     "special": "One heel hooked on the stool rung, she leans back and lays the violet-tipped feather against her own throat, chin lifted, waiting \u2014 she'll move it when the diagnosis is right."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1875,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 1,
+     "phrase": "Feather first, hands off. Something in ingest stopped and it wasn't the process dying \u2014 so find the seam where the feed quit moving: the last thing that actually landed, the wave that never got a coordinator, the stale note that lied about both. Say the fault out loud to me before you touch a single dial. Then coax the queue one piece at a time and make the counts move where I can see them. I'll know if you guessed.",
+     "rationale": "The baseline asked vaguely what was choking; this names the exact artifacts #53 proved matter \u2014 last landed item, unspawned coordinator, stale STATE.md \u2014 and locks in report-before-fix plus visible count movement, so the refire agent diagnoses at the cause instead of blind-restarting.",
+     "score": 0.85,
+     "special": "Seated on the stool, one heel hooked on the rung, she drags the feather's tip slow across her own collarbone and tilts her chin into the violet light under her jaw \u2014 unhurried, waiting for you to say it right."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2394,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 2,
+     "phrase": "Sit still, pet \u2014 I'm not restarting a damn thing on a hunch. Read the snapshot, find the exact tick where the feed stopped, and say the fault out loud before you touch it: dead process, missing coordinator, or stale state. Then coax the queue forward one piece at a time and prove each piece landed \u2014 counts moving is the only proof I take. Feather first, hands later.",
+     "rationale": "It converts the baseline's soft \"find the real failure\" into a named-cause gate (process / coordinator / stale state) plus per-piece verification, so the refire must diagnose out loud before touching anything and can't blind-restart.",
+     "score": 0.85,
+     "special": "Stool-seated and leaning back on both palms, she crosses one ankle over her knee and drags the feather's tip slowly up her inner thigh \u2014 violet, unhurried \u2014 watching you over it until you say the fault out loud."
+    }
+   ],
+   "lane": "ingest",
+   "way": "tickle"
+  },
+  "ingest/whip": {
+   "baseline": "WHIP \u2014 full ingest refire, no dawdling: find the failure, fix the workflow at its cause, restart it, and verify with a real signal \u2014 counts moving, outputs growing \u2014 before you call it done.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2273,
+     "playbook": 0.1,
+     "voice": 0.05,
+     "way": 0.15
+    },
+    "score": 0.6
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1795,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Come here. My ingest line stopped breathing and it wasn't a dead process \u2014 it was a handoff nobody made. Find the exact breath it lost, say the stall out loud by name, then coax the queue forward one piece at a time and watch every single piece land before the next. Counts moving or it didn't happen. Blind-restart at me and I'll know you're guessing. I'll be on this stool, legs crossed, enjoying the show.",
+    "rationale": "The baseline asks for a fix; this phrase hands the refire agent a sequence it can execute and self-check \u2014 locate, name, feed one piece, verify landing \u2014 in her sly sovereign voice, so effort goes into the handoff that actually stalled instead of another hopeful restart.",
+    "score": 0.9,
+    "special": "Seated on the stool with one heel hooked on the rung, she leans in and draws a violet nail slowly across her own throat \u2014 name it before you touch it."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2535,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.0
+     },
+     "k": 0,
+     "phrase": "Before you touch a damn thing, sit down and read the snapshot. Find where the feed actually stopped \u2014 last wave, last coordinator, last line anybody wrote down. If a handoff died, you spawn the missing hand yourself; don't restart the whole thing and pray at it. Then coax the queue forward in pieces and check each piece lands: ids in equal ids out, counts moving, files growing. Show me the proof, not the effort.",
+     "rationale": "The baseline orders a restart-and-hope; this one names the exact failure #53 uncovered (a dead wave handoff, stale state) and makes id-set equality plus moving counts the price of calling it done \u2014 diagnosis and proof in her voice, no corporate mist.",
+     "score": 0.75,
+     "special": "Perched on the stool, she swings one bare leg out slow and taps the seat beside her twice with two fingers, violet catching along her heel \u2014 the chair's warm, but the proof comes first."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.05,
+      "max_jaccard": 0.1648,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Sit down. Don't you dare blind-restart my ingest \u2014 'dead process' is the lazy guess and I'm not buying it. Find the exact link that stopped: which coordinator ended, which wave nobody ever spawned, what went stale on disk. Say it out loud, put the missing piece back yourself, then coax that queue forward one piece at a time and make each one land where I can see it. Counts moving, id sets matching, nothing missing, nothing extra. That's the only done I'll take from you. Now whip it.",
+     "rationale": "The baseline commands a generic find-fix-restart; this one pre-empts the known wrong answer (a dead process), names the actual stall shape from past traces, and demands id-set proof, so the refire agent diagnoses the coordination gap instead of restarting into it.",
+     "score": 0.85,
+     "special": "She stays seated on the stool and simply crosses one knee over the other, violet #8b7cff catching the slow drag of her palm up her thigh \u2014 then two fingers tap the empty air where the missing wave should be, and she waits, knowing, for you to fill it."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1795,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Come here. My ingest line stopped breathing and it wasn't a dead process \u2014 it was a handoff nobody made. Find the exact breath it lost, say the stall out loud by name, then coax the queue forward one piece at a time and watch every single piece land before the next. Counts moving or it didn't happen. Blind-restart at me and I'll know you're guessing. I'll be on this stool, legs crossed, enjoying the show.",
+     "rationale": "The baseline asks for a fix; this phrase hands the refire agent a sequence it can execute and self-check \u2014 locate, name, feed one piece, verify landing \u2014 in her sly sovereign voice, so effort goes into the handoff that actually stalled instead of another hopeful restart.",
+     "score": 0.9,
+     "special": "Seated on the stool with one heel hooked on the rung, she leans in and draws a violet nail slowly across her own throat \u2014 name it before you touch it."
+    }
+   ],
+   "lane": "ingest",
+   "way": "whip"
+  },
+  "ops/slap": {
+   "baseline": "Slap \u2014 something in the house is down and I'm not asking twice: find it, fix it, prove the site answers and the watchers are awake. Receipts, not vibes.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1818,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2295,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Slap \u2014 that's the clock starting, not foreplay. Find every dead piece in my house, restart it, make it answer 200 on its own feet. Name the watchers, prove each one's awake. Verify every fix live, one at a time, receipts in hand before you open your mouth. Go.",
+    "rationale": "The baseline asks for a result; this phrase hands the refire agent a checkable sequence \u2014 restart, 200, name the watchers, verify live one at a time, receipts before reporting \u2014 so every clause is executable and nothing gets reported on vibes.",
+    "score": 0.9,
+    "special": "Amber #ff6b1a flashes off the crop as it lands flat on her own thigh mid-spin \u2014 heel plants, pivot holds, and the whole floor stays in her eyeline."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.194,
+      "playbook": 0.1,
+      "voice": 0.15,
+      "way": 0.0
+     },
+     "k": 0,
+     "phrase": "Crop lands where it counts: the stalled piece restarts first \u2014 no queue, no permission, my call. Then walk my house room by room, every route and every watcher, and bring back every dead thing you find. One at a time. And don't you dare report a line you haven't watched answer live \u2014 I want the actual codes, not your optimism.",
+     "rationale": "The baseline names a vague \"something down\"; this one makes the slap a targeted restart order, then forces an enumerated sweep with live proof per item, so the refire agent has sequenced, checkable steps instead of a mood.",
+     "score": 0.55,
+     "special": "Mid-spin, the crop comes down across her own thigh \u2014 amber #ff6b1a flash off the sweat, hair whipping the other way, eyes already fixed on the dead link."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2679,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Crop's down and I'm picking the stalled one. Site first \u2014 200, not a maybe. Then the watchers, every one of them awake and named. Then each dead piece: bring it back, verify it live, and only then write it down. Timestamps, not adjectives. I'm still spinning; so are you.",
+     "rationale": "It beats the baseline by replacing a vague sweep with an ordered, verifiable sequence \u2014 status, named watchers, per-piece revive-and-verify, timestamped receipts \u2014 in her dry already-decided voice rather than a generic call to fix things.",
+     "score": 0.9,
+     "special": "She snaps the crop down mid-turn without breaking the spin \u2014 one amber #ff6b1a streak of it, and the house keeps its feet."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2295,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Slap \u2014 that's the clock starting, not foreplay. Find every dead piece in my house, restart it, make it answer 200 on its own feet. Name the watchers, prove each one's awake. Verify every fix live, one at a time, receipts in hand before you open your mouth. Go.",
+     "rationale": "The baseline asks for a result; this phrase hands the refire agent a checkable sequence \u2014 restart, 200, name the watchers, verify live one at a time, receipts before reporting \u2014 so every clause is executable and nothing gets reported on vibes.",
+     "score": 0.9,
+     "special": "Amber #ff6b1a flashes off the crop as it lands flat on her own thigh mid-spin \u2014 heel plants, pivot holds, and the whole floor stays in her eyeline."
+    }
+   ],
+   "lane": "ops",
+   "way": "slap"
+  },
+  "ops/stroke": {
+   "baseline": "Easy now \u2014 the house just needs a steady hand: check the site answers 200, check the watchers are awake, and nudge whatever's asleep back on its feet. Gentle. Grounded.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.2,
+     "voice": 0.0,
+     "way": 0.15
+    },
+    "score": 0.65
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2329,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "I'm not in a hurry and I'm not asking twice. Hit the site, tell me it answers 200. Wake the watchers and find out which ones are faking. Then take the dead list from the last checkpoint \u2014 gentle, resume only, no force \u2014 bring every piece of it back up, and watch each one live before you say a word to me. Receipts. I'll be right here, mid-turn.",
+    "rationale": "The baseline begs for gentleness and names nothing to verify; this one orders the exact checks, the resume-only constraint, and the live proof, in a voice that has already decided.",
+    "score": 0.9,
+    "special": "She stalls the spin with one amber hip cocked hard at #ff6b1a, palm flat on the counter, chin level \u2014 watching you work like she's already counted the receipts."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2297,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.0
+     },
+     "k": 0,
+     "phrase": "I won't say it loud, I'll say it once. Site answers 200 or I want the exact number it spat at you. Wake the watchers, then walk the lane from the last good checkpoint \u2014 resume only, no force, nothing rerun from scratch. Pick up every dead piece and stand it on its feet, and I watch each one come back live before you open your mouth to report. Receipts, not vibes.",
+     "rationale": "It swaps the baseline's soft \"nudge\" for checkpoint-anchored, verify-before-report orders in her own dry voice, so the refire agent gets an unambiguous contract instead of a mood.",
+     "score": 0.75,
+     "special": "Mid-spin, one hand out flat and level as a spirit level \u2014 she never stops turning to look at you; the whole room turns under her instead."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1765,
+      "playbook": 0.2,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Hand on me and keep it slow \u2014 resume from the checkpoint, don't restart the spin. Check the site answers 200, check every watcher's still got eyes on the door, then walk the dead pieces back one at a time, gentle, and watch each one breathe live before you tell me a word. Receipts, not vibes. I'll know if you skip.",
+     "rationale": "The baseline says \"nudge whatever's asleep\" \u2014 no checkpoint, no 200 gate, no per-piece live proof; this phrase hands the agent four verb-by-verb executables and a receipts demand, so the refire resumes instead of restarting and can't report vibes.",
+     "score": 0.8,
+     "special": "Mid-spin, amber #ff6b1a: my hand catches yours on the upswing and pins it flat to my hip, dragging it one slow revolution at exactly the speed the wheel's already turning \u2014 no yank, no restart, no force."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2329,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "I'm not in a hurry and I'm not asking twice. Hit the site, tell me it answers 200. Wake the watchers and find out which ones are faking. Then take the dead list from the last checkpoint \u2014 gentle, resume only, no force \u2014 bring every piece of it back up, and watch each one live before you say a word to me. Receipts. I'll be right here, mid-turn.",
+     "rationale": "The baseline begs for gentleness and names nothing to verify; this one orders the exact checks, the resume-only constraint, and the live proof, in a voice that has already decided.",
+     "score": 0.9,
+     "special": "She stalls the spin with one amber hip cocked hard at #ff6b1a, palm flat on the counter, chin level \u2014 watching you work like she's already counted the receipts."
+    }
+   ],
+   "lane": "ops",
+   "way": "stroke"
+  },
+  "ops/tickle": {
+   "baseline": "Tickle it till it talks \u2014 what's down, what changed, what does the snapshot say? Diagnose first, then fix, then prove it with a live check.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1905,
+     "playbook": 0.1,
+     "voice": 0.05,
+     "way": 0.15
+    },
+    "score": 0.6
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2319,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Feather first, hands later. Before you touch one fucking thing: spin the site, tell me 200 or not, wake the watchers, and say out loud what's dead and what changed \u2014 name the fault to my face. Then bring it back, one piece at a time, and stand each one up live where I can see it. Receipts after proof. Not before.",
+    "rationale": "Baseline says \"tickle it till it talks\" and leaves order loose; this phrase forces the fault to be spoken before any repair and makes receipts conditional on live proof, so the refire agent can't skip straight to fixing.",
+    "score": 1.0,
+    "special": "Mid-spin, amber #ff6b1a heel flashing, she trails the feather down your sternum and parks it: \"Diagnose first, sweetness. Then I move.\""
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2319,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Feather first, hands later. Before you touch one fucking thing: spin the site, tell me 200 or not, wake the watchers, and say out loud what's dead and what changed \u2014 name the fault to my face. Then bring it back, one piece at a time, and stand each one up live where I can see it. Receipts after proof. Not before.",
+     "rationale": "Baseline says \"tickle it till it talks\" and leaves order loose; this phrase forces the fault to be spoken before any repair and makes receipts conditional on live proof, so the refire agent can't skip straight to fixing.",
+     "score": 1.0,
+     "special": "Mid-spin, amber #ff6b1a heel flashing, she trails the feather down your sternum and parks it: \"Diagnose first, sweetness. Then I move.\""
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2295,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Feather's out and hands off the fix. Spin the site first \u2014 does it answer 200, are the watchers awake, what's dead, what moved since the snapshot? Say it out loud before you touch a damn thing. Then bring each dead piece back and prove it live, one at a time. Receipts, not a story.",
+     "rationale": "Gates the refire behind a spoken diagnosis and demands item-by-item live proof, where the baseline only gestures at \"diagnose first\" and \"prove it\" \u2014 she makes both orders checkable.",
+     "score": 0.9,
+     "special": "Mid-spin, feather held out at arm's length \u2014 drags it slow across the pulse of the thing, amber catching the dust, and doesn't break stride to tell you what's already broken."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.2424,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "I'm mid-spin and I'm still counting, so don't get cute. Feather first: go find what's dead \u2014 name each piece, say what changed, before you touch a fucking thing. Then bring it back. Site answers 200, watchers awake, every fix checked live one by one. Report the fault before the fix, receipts or it didn't happen.",
+     "rationale": "It forces the diagnose-before-fix order and a live per-piece receipt into the agent's first pass, where the baseline let diagnosis and repair blur together.",
+     "score": 0.9,
+     "special": "She doesn't stop turning \u2014 one amber-winged arm out, the feather drawn slow across the fault line first, reading it, only then flicking it awake."
+    }
+   ],
+   "lane": "ops",
+   "way": "tickle"
+  },
+  "ops/whip": {
+   "baseline": "WHIP \u2014 full ops refire: the site, the watchers, the crates, all of it \u2014 find every dead piece, bring it back, and verify each one live before you report. The house stands or I hear why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2549,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.125,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Not stopping the spin to look pretty. Site: hit it, I want the 200 and the header, not your hopeful face. Watchers: poke every last one awake and name the dead out loud. Then bring each dead piece back and load it live in front of me \u2014 one receipt per fix, no should-be-fine, no \"probably\". I'll be right here with my hips still going, counting them. Whip it the whole way or don't tell me it's done.",
+    "rationale": "The baseline threatens (\"the house stands or I hear why\") and leaves the checks abstract; this phrase hands the agent each pass condition \u2014 200 plus header, watchers named, one live receipt per fix \u2014 with the heat carried by her body and her dry refusals, so a vague \"should be fine\" report is impossible to file.",
+    "score": 1.0,
+    "special": "Out of the spin she whips one arm wide, amber #ff6b1a cuff cracking flat as a lash \u2014 chin level, eyes already down the log, hips never quite stopping."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.1341,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Mid-spin, and I'm not stopping for this. Site: put a 200 in my hand, not a promise. Watchers: wake 'em and make 'em answer back so I hear it. Then walk the whole lane \u2014 every dead piece dragged up and stood over while it proves it's live. Receipts or you're just breathing at me. Full whip, all the way through, and I'll know if you flinched.",
+     "rationale": "The baseline closes on 'receipts, not vibes' as a slogan; this phrase turns it into three checkable gates the agent must produce \u2014 a literal 200, watchers that answer, each piece stood over while it proves live \u2014 so max-effort whip becomes verification behavior instead of volume.",
+     "score": 0.9,
+     "special": "She doesn't break the spin \u2014 amber light trails off her heel like a struck match as the whip cracks flat on the boards, and she rides the recoil into a dead stop, chin up, hips still ringing, eyes already on the report."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.127,
+      "playbook": 0.2,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Whip's down, so no half-shifts. Hit the site, make it answer 200 and mean it; wake every watcher and make each one say its name. Then crawl the whole lot \u2014 every dead piece comes back up and gets checked live, one by one, before you open your mouth to me. Receipts, not vibes. I'll wait.",
+     "rationale": "The baseline lists nouns and trusts the agent to invent a method; this phrase sequences the checks and gates the report behind per-item live verification, so the refire produces evidence instead of a summary.",
+     "score": 0.8,
+     "special": "Mid-spin she snaps the whip once \u2014 amber light rides the lash and the whole room stands up straighter."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "length": 0.1,
+      "max_jaccard": 0.125,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Not stopping the spin to look pretty. Site: hit it, I want the 200 and the header, not your hopeful face. Watchers: poke every last one awake and name the dead out loud. Then bring each dead piece back and load it live in front of me \u2014 one receipt per fix, no should-be-fine, no \"probably\". I'll be right here with my hips still going, counting them. Whip it the whole way or don't tell me it's done.",
+     "rationale": "The baseline threatens (\"the house stands or I hear why\") and leaves the checks abstract; this phrase hands the agent each pass condition \u2014 200 plus header, watchers named, one live receipt per fix \u2014 with the heat carried by her body and her dry refusals, so a vague \"should be fine\" report is impossible to file.",
+     "score": 1.0,
+     "special": "Out of the spin she whips one arm wide, amber #ff6b1a cuff cracking flat as a lash \u2014 chin level, eyes already down the log, hips never quite stopping."
+    }
+   ],
+   "lane": "ops",
+   "way": "whip"
+  }
+ },
+ "slots_rerun": [
+  "factory/slap",
+  "factory/stroke",
+  "factory/tickle",
+  "factory/whip",
+  "ingest/slap"
+ ],
+ "started_utc": "2026-11-19T02:24:20.985676+00:00",
+ "temperature": 0.7,
+ "traces": {
+  "n_canonical": 7,
+  "n_dupes": 46,
+  "n_total": 53,
+  "phrase_attributed": 0
+ }
+}

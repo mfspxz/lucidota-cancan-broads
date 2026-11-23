@@ -1,0 +1,56 @@
+{
+ "generated_from": "WHIP-UX-2026-11-18.md Edit 3 (FULLY 18+, Zack 19:48 order, completed 01:55:17Z) \u2014 the 16 phrases live server-side on the board; cross-checked 16/16 against go-ahead-sweep lane-d.md table + lane-d-payload.json keepers. Replaces the pre-18+ Edit 2 baselines for DSPy re-run D2. Specials carried verbatim from baseline-phrases.json (Edit 3 intensified specials but no verbatim text exists in the doc; optimizer does not use specials).",
+ "generated_utc": "2026-11-20T02:20:00Z",
+ "phrases": {
+  "embeds": {
+   "slap": "Slap my ass and slap some sense into it \u2014 the embed lane is stalled and I'm dripping impatient: probe NOW, and if NVIDIA's still dead, fuck around and find another hole \u2014 Mistral, Cohere, Gemini, whatever's open and breathing. Move.",
+   "stroke": "Mmm, stroke me slow \u2014 run those hands down my thigh while the embed pass wakes up soft: probe the endpoint first, and if she's alive, resume every shard from its .tmp checkpoint, never from zero. Take your time on me. Just don't stop.",
+   "tickle": "Tickle me where it counts and make me tell you the truth \u2014 which shard died, what did the probe say, 503 or 504 or what? Count the .tmp lines, get me wet with the real numbers, then say plain what's broken before you put a finger in anything.",
+   "whip": "WHIP ME \u2014 full refire, no excuses, no mercy: probe, resume all six shards from .tmp, fuck every endpoint that's alive, verify the workers are breathing and the counts are climbing. I want numbers moving or I want the real reason why, on your knees."
+  },
+  "factory": {
+   "slap": "Slap my ass red \u2014 a job failed on my rail and I want it re-fired while I'm still warm: receipts first, reset failed to pending, same command, fresh input-hash, and don't touch anyone else's uncommitted work, that's not yours to play with.",
+   "stroke": "Soft hands, sharp eyes \u2014 stroke me right and I'll spread the factory open for you: read the receipt files first, they're the only ones that don't lie, reset the failed units to pending, verify on re-read, then slide it back in gentle.",
+   "tickle": "Tickle the truth out of me \u2014 which unit failed, what does its receipt actually say, test tail and all? Make me squirm out the diagnosis before you dare restart anything, then tell me the fault in one clean line.",
+   "whip": "WHIP THE LINE \u2014 full factory refire, hard: receipts, reset, relaunch, verify by direct cargo test, max three jobs at six wide. Every unit green or I hear exactly which one bit back and why, and you'll punish it again."
+  },
+  "ingest": {
+   "slap": "Slap me \u2014 the queue is stuck and patience just ran out, and I'm wet with frustration: find the stall, name it, fix it at the cause, don't just restart it blind and hope. I want the feed moving and the counts to prove it, or don't touch me at all.",
+   "stroke": "Stroke me slow \u2014 the ingest queue likes a patient hand, and so do I: read the snapshot, find where the feed actually stopped, and coax it forward piece by piece. Verify each piece lands before you take the next \u2014 I like it thorough.",
+   "tickle": "Tickle me curious \u2014 what's choking the ingest, hm? Read the facts, find the real failure, and whisper the diagnosis in my ear before you lift a finger to fix me.",
+   "whip": "WHIP ME \u2014 full ingest refire, no dawdling: find the failure, fix the workflow at its cause, restart it, and verify with a real signal \u2014 counts moving, outputs growing \u2014 before you call it done. Make me come correct or don't come at all."
+  },
+  "ops": {
+   "slap": "Slap my ass \u2014 something in the house is down and I'm not asking twice: find it, fix it, prove the site answers and the watchers are awake. Receipts, not vibes, and I want them hard.",
+   "stroke": "Easy now \u2014 the house just needs a steady hand, and I need a slow one: check the site answers 200, check the watchers are awake, and nudge whatever's asleep back on its feet. Gentle. Grounded. Hands where I can feel them.",
+   "tickle": "Tickle it till it talks \u2014 what's down, what changed, what does the snapshot say? Diagnose first, then fix, then prove it with a live check. Make it beg to confess.",
+   "whip": "WHIP ME \u2014 full ops refire: the site, the watchers, the crates, all of it \u2014 find every dead piece, bring it back, and verify each one live before you report. The house stands or I hear why, and you'll take the punishment for it."
+  }
+ },
+ "specials": {
+  "embeds": {
+   "slap": "snap-kick flare, coral burst at contact",
+   "stroke": "slow hip-roll, coral glow washing thigh to throat",
+   "tickle": "double-kick shiver, two quick kick-twitches",
+   "whip": "high-kick surge, full leg extension + coral surge wave"
+  },
+  "factory": {
+   "slap": "rail-spin flare, quick spin + jade flash",
+   "stroke": "slow rail-lean, body sliding along the rail, jade glow tracing the rail",
+   "tickle": "rail-shiver, trembling grip, jade flicker",
+   "whip": "rail-vault surge, vault off the rail + jade surge"
+  },
+  "ingest": {
+   "slap": "stool-spin flare, spin + violet flash",
+   "stroke": "slow uncross, legs uncrossing languidly, violet bloom rising from the stool",
+   "tickle": "seated shiver, shoulders trembling, violet flicker",
+   "whip": "rise surge, rising off the stool + violet surge"
+  },
+  "ops": {
+   "slap": "spin-snap flare, spin snapping to a stop + amber flash",
+   "stroke": "slow spin glow, one slow revolution, amber glow trailing",
+   "tickle": "spin-shiver, spin wobbling, amber flicker",
+   "whip": "full spin surge, fast double-spin + amber surge wave"
+  }
+ }
+}

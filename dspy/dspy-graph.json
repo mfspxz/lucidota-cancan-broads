@@ -1,0 +1,963 @@
+{
+ "classes": {
+  "Board": [
+   "Emits",
+   "Carries"
+  ],
+  "Dancer": [
+   "Carries"
+  ],
+  "Engine": [
+   "Calls"
+  ],
+  "Lane": [
+   "Carries"
+  ],
+  "Library": [
+   "Contains"
+  ],
+  "Metric": [
+   "Scores",
+   "Measures",
+   "Unmeasured-on"
+  ],
+  "Model": [
+   "Served-by"
+  ],
+  "PhraseSet": [
+   "Baselines"
+  ],
+  "PhraseSlot": [
+   "Belongs-to"
+  ],
+  "Program": [
+   "Runs-on",
+   "Uses",
+   "Defines",
+   "Scores-with",
+   "Measures-with",
+   "Falls-back-to",
+   "Excludes"
+  ],
+  "Provider": [
+   "Serves"
+  ],
+  "Run": [
+   "Ran-on",
+   "Used-lm",
+   "Optimized"
+  ],
+  "Signature": [
+   "Generates"
+  ],
+  "TraceStore": [
+   "Seeds"
+  ],
+  "Venv": [
+   "Contains"
+  ],
+  "Watch": [
+   "Watches",
+   "Triggers"
+  ]
+ },
+ "counts": {
+  "slots": 16,
+  "slots_beating_baseline": 10,
+  "things": 41,
+  "traces_canonical": 7,
+  "traces_dupes": 46,
+  "traces_total": 53,
+  "triples": 72
+ },
+ "domain": "cancan-dspy",
+ "generated": "2026-11-20T02:28:22.296694+00:00",
+ "schema_version": "typed-traits-v1",
+ "sources": [
+  "cancan-broads/dspy/candidates-latest.json",
+  "cancan-broads/dspy/traces.jsonl",
+  "cancan-broads/dspy/traces-provenance.json",
+  "cancan-broads/WHIP-UX-2026-11-18.md",
+  "cancan-broads/STYLE-PROFILE.md"
+ ],
+ "things": [
+  {
+   "id": "dspy-350",
+   "sha256": "a93aa914a38b823bcd569f7cd388d3baf7ee77cfd2744582e34748031844d342",
+   "traits": [
+    "Library",
+    "Python",
+    "Proven"
+   ],
+   "type": "Library"
+  },
+  {
+   "id": "cancan-dspy-venv",
+   "sha256": "804ed82ba731eb75560bae8ed7a402221f3502044e940781c463381be538b0ce",
+   "traits": [
+    "Venv",
+    "Python312",
+    "Proven"
+   ],
+   "type": "Venv"
+  },
+  {
+   "id": "cancan-dspy-harness",
+   "sha256": "8d977cd967ac52ae0631688f46c57670a6439c721baa0f35e5683ce7a34899c7",
+   "traits": [
+    "Program",
+    "Deterministic",
+    "Proven"
+   ],
+   "type": "Program"
+  },
+  {
+   "id": "deepseek-surrogate-engine",
+   "sha256": "18ab745bf1a9c09561eb776a8ff587a4d932ac52acd537688c4934b9d2e2d9b3",
+   "traits": [
+    "Engine",
+    "Surrogate",
+    "NoRawKey",
+    "Proven"
+   ],
+   "type": "Engine"
+  },
+  {
+   "id": "deepseek-flash",
+   "sha256": "30f9dabe67ad31eb8ca4c99bb856d976b12f89a01833f7e9609af02f730e7d13",
+   "traits": [
+    "Model",
+    "Chat",
+    "Proven"
+   ],
+   "type": "Model"
+  },
+  {
+   "id": "deepseek-provider",
+   "sha256": "1cc4bf214406c501ff7e75f2997033cabddc3013126b63f3027f8291b1271c85",
+   "traits": [
+    "Provider",
+    "Alive",
+    "Proven"
+   ],
+   "type": "Provider"
+  },
+  {
+   "id": "gemini-fallback",
+   "sha256": "54fd8cd25489d061394ebbbf1ba30d67f88d5d477fb008ba8c50377402ec295f",
+   "traits": [
+    "Provider",
+    "Fallback",
+    "Claimed"
+   ],
+   "type": "Provider"
+  },
+  {
+   "id": "mistral-fallback",
+   "sha256": "1d7edf51d70d356d1337755c6c50b2c133c3a7ea4ecefd4c2b7dd7435cf24b24",
+   "traits": [
+    "Provider",
+    "Fallback",
+    "Claimed"
+   ],
+   "type": "Provider"
+  },
+  {
+   "id": "ai-router",
+   "sha256": "81088c575510e85edd4ac7b9203fd6a645a54570d476a2426b248c8d13bd9695",
+   "traits": [
+    "Provider",
+    "Dead",
+    "Proven"
+   ],
+   "type": "Provider"
+  },
+  {
+   "id": "generate-phrase-sig",
+   "sha256": "189fd39daa0a5d84af507786de7dff000464513a73cdb95781ed61dbe2fbd0c9",
+   "traits": [
+    "Signature",
+    "DSPy",
+    "Proven"
+   ],
+   "type": "Signature"
+  },
+  {
+   "id": "rubric-metric",
+   "sha256": "9db65b705b6e33f213f38fd30c789c681f46681a08cc840bc9343e2a04eb32b4",
+   "traits": [
+    "Metric",
+    "Deterministic",
+    "Proven"
+   ],
+   "type": "Metric"
+  },
+  {
+   "id": "outcome-metric",
+   "sha256": "25f84b234692d72b4c441de0bb3a0f309ea38158617e451b0a9c6462f67a80b8",
+   "traits": [
+    "Metric",
+    "Outcome",
+    "Unmeasured"
+   ],
+   "type": "Metric"
+  },
+  {
+   "id": "traces-seed",
+   "sha256": "e5c978f71c266834cf9fa301034b8d4178ef251ea09651cd356007a598e5b4ca",
+   "traits": [
+    "TraceStore",
+    "JSONL",
+    "Proven"
+   ],
+   "type": "TraceStore"
+  },
+  {
+   "id": "baseline-phrases",
+   "sha256": "9939f01dc6d0444083bb2036c2170977991070b8f4216d10fc3c202d1eb61c36",
+   "traits": [
+    "PhraseSet",
+    "Live",
+    "Proven"
+   ],
+   "type": "PhraseSet"
+  },
+  {
+   "id": "dspy-pass-20261120T022654Z",
+   "sha256": "f421c293863f09f25e9fbfae19d56fafb1e0d5ebec9ed309ffef3811d02c867c",
+   "traits": [
+    "Run",
+    "Optimization",
+    "Proven"
+   ],
+   "type": "Run"
+  },
+  {
+   "id": "cancan-dspy-watch",
+   "sha256": "79561be88de2e7992354cb225ae96241a19e7a342c43373d42bca569d9faeb76",
+   "traits": [
+    "Watch",
+    "Eventd",
+    "File",
+    "Proven"
+   ],
+   "type": "Watch"
+  },
+  {
+   "id": "cancan-broads-board",
+   "sha256": "21e33dd7dad5fbb2ed474108df896841bb9b5a158eb28af6aa6e4ad49bdefa2a",
+   "traits": [
+    "Board",
+    "Space",
+    "Proven"
+   ],
+   "type": "Board"
+  },
+  {
+   "id": "embeds-dancer",
+   "sha256": "05ff52f50226675e65a651fe0fa151b6cf8c3a98db76189c99a546a9a5474478",
+   "traits": [
+    "Dancer",
+    "Haitian",
+    "Coral",
+    "Proven"
+   ],
+   "type": "Dancer"
+  },
+  {
+   "id": "factory-dancer",
+   "sha256": "ed07ec9fc6a457a7a10b8bc3090aee83a96650a6d0f4f1040e8764f7f2a1a767",
+   "traits": [
+    "Dancer",
+    "Caucasian",
+    "Jade",
+    "Proven"
+   ],
+   "type": "Dancer"
+  },
+  {
+   "id": "ingest-dancer",
+   "sha256": "1283005e456c2a9aac12481d7c3348feb3bbe0ea8f3325ad335069eca402c993",
+   "traits": [
+    "Dancer",
+    "Asian",
+    "Violet",
+    "Proven"
+   ],
+   "type": "Dancer"
+  },
+  {
+   "id": "ops-dancer",
+   "sha256": "3d89042e9bb55e28bd1b03fe35f2eeae7c94190c591f16268774849a881cec66",
+   "traits": [
+    "Dancer",
+    "Native",
+    "Amber",
+    "Proven"
+   ],
+   "type": "Dancer"
+  },
+  {
+   "id": "embeds-lane",
+   "sha256": "741f027314b23d29e5abad445ab2b67bd8ddd533382ca4e5441824bda6a31f06",
+   "traits": [
+    "Lane",
+    "Proven"
+   ],
+   "type": "Lane"
+  },
+  {
+   "id": "factory-lane",
+   "sha256": "d0e3ccc354a8852f79157957f66c7880ee4aa5712c46d2bd24adbccc11ce48b2",
+   "traits": [
+    "Lane",
+    "Proven"
+   ],
+   "type": "Lane"
+  },
+  {
+   "id": "ingest-lane",
+   "sha256": "9e489cbe19210caf6f1e387afbfb3e68da2bb25984236a6da4bedbe80b01602f",
+   "traits": [
+    "Lane",
+    "Proven"
+   ],
+   "type": "Lane"
+  },
+  {
+   "id": "ops-lane",
+   "sha256": "090d6eb38b457527d45c9be714590c5d0b00942abd360a433229d47ff23956e0",
+   "traits": [
+    "Lane",
+    "Proven"
+   ],
+   "type": "Lane"
+  },
+  {
+   "id": "slot-embeds-slap",
+   "sha256": "11febc5c2db9e01079cde504eecf6696e9aee77f1ed381a089d1b05a13da6b5f",
+   "traits": [
+    "PhraseSlot",
+    "embeds",
+    "slap",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.9000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-embeds-stroke",
+   "sha256": "22a536ef03b05fde90092ee680ce0c11ce087e8f16fecb1f7270f1c051aa21f5",
+   "traits": [
+    "PhraseSlot",
+    "embeds",
+    "stroke",
+    "best-rubric-1.0000",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-embeds-tickle",
+   "sha256": "201d2288bfa791896f0163dc177c60833edcb8c95d881b01892289f8620b71f0",
+   "traits": [
+    "PhraseSlot",
+    "embeds",
+    "tickle",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.9000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-embeds-whip",
+   "sha256": "8ef5511f5bd8bbfd5f5671e09a3161646a7463f9cdb75b7a6b9eac1a9291bd22",
+   "traits": [
+    "PhraseSlot",
+    "embeds",
+    "whip",
+    "best-rubric-1.0000",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-factory-slap",
+   "sha256": "12aee117256a52e860c556afa51a26f22cafb1a2ea8aa3156fcbac38ebfa867e",
+   "traits": [
+    "PhraseSlot",
+    "factory",
+    "slap",
+    "best-rubric-0.9000",
+    "baseline-rubric-0.7500"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-factory-stroke",
+   "sha256": "80174689999868fcd71c2119d4650eb48fd0d10b833aa503c5e684f19f30dc28",
+   "traits": [
+    "PhraseSlot",
+    "factory",
+    "stroke",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.8500"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-factory-tickle",
+   "sha256": "799d151969bb867c48ed22c9227abcc7e88f45ae84bc812509eb3ffcb17c6a8f",
+   "traits": [
+    "PhraseSlot",
+    "factory",
+    "tickle",
+    "best-rubric-0.8000",
+    "baseline-rubric-0.7000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-factory-whip",
+   "sha256": "bf528e4b01a63e12888a6755a16704c20b1b2a92eaf89d27c644122bef41c2e5",
+   "traits": [
+    "PhraseSlot",
+    "factory",
+    "whip",
+    "best-rubric-0.9500",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ingest-slap",
+   "sha256": "18f5b81fe26a17088c98606df5fcf4e113e1e29ef8c778a1f25b424dc162697d",
+   "traits": [
+    "PhraseSlot",
+    "ingest",
+    "slap",
+    "best-rubric-1.0000",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ingest-stroke",
+   "sha256": "7b828123999900a83559ca48e4625294a335407e9c36c7c08462db1dead74069",
+   "traits": [
+    "PhraseSlot",
+    "ingest",
+    "stroke",
+    "best-rubric-1.0000",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ingest-tickle",
+   "sha256": "7b5b3cfba1ea914e0d3b54ec76a7e1b79f6ed770e56b41e4db0b21ace7310ded",
+   "traits": [
+    "PhraseSlot",
+    "ingest",
+    "tickle",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.7000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ingest-whip",
+   "sha256": "41f312d1197c93719e887359fc1829aec91737736e18bb67981189af3cfd520e",
+   "traits": [
+    "PhraseSlot",
+    "ingest",
+    "whip",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.7000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ops-slap",
+   "sha256": "104375cfd39c23125ec664533aadb8a97cacb08ba95595b6f868fefbca240b65",
+   "traits": [
+    "PhraseSlot",
+    "ops",
+    "slap",
+    "best-rubric-1.0000",
+    "baseline-rubric-1.0000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ops-stroke",
+   "sha256": "6fd1045f51219e8df241bc31edea7815adfed69b378ebfec3248b00192defba1",
+   "traits": [
+    "PhraseSlot",
+    "ops",
+    "stroke",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.8500"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ops-tickle",
+   "sha256": "458984fede38549f0a7c47192f15a67b781cc12e07f0d973556ca48d96e097bb",
+   "traits": [
+    "PhraseSlot",
+    "ops",
+    "tickle",
+    "best-rubric-1.0000",
+    "baseline-rubric-0.7000"
+   ],
+   "type": "PhraseSlot"
+  },
+  {
+   "id": "slot-ops-whip",
+   "sha256": "d2fa6876cded096a6e9e779338955f98de8bf6b960d783550fcce05598a2bdc2",
+   "traits": [
+    "PhraseSlot",
+    "ops",
+    "whip",
+    "best-rubric-0.9000",
+    "baseline-rubric-0.8000"
+   ],
+   "type": "PhraseSlot"
+  }
+ ],
+ "triples": [
+  [
+   "cancan-dspy-venv",
+   "contains",
+   "dspy-350",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "runs-on",
+   "dspy-350",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "uses",
+   "deepseek-surrogate-engine",
+   "proven"
+  ],
+  [
+   "deepseek-surrogate-engine",
+   "calls",
+   "deepseek-flash",
+   "proven"
+  ],
+  [
+   "deepseek-flash",
+   "served-by",
+   "deepseek-provider",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "falls-back-to",
+   "gemini-fallback",
+   "claimed"
+  ],
+  [
+   "cancan-dspy-harness",
+   "falls-back-to",
+   "mistral-fallback",
+   "claimed"
+  ],
+  [
+   "cancan-dspy-harness",
+   "excludes",
+   "ai-router",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "defines",
+   "generate-phrase-sig",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "scores-with",
+   "rubric-metric",
+   "proven"
+  ],
+  [
+   "cancan-dspy-harness",
+   "measures-with",
+   "outcome-metric",
+   "proven"
+  ],
+  [
+   "outcome-metric",
+   "unmeasured-on",
+   "traces-seed",
+   "proven"
+  ],
+  [
+   "traces-seed",
+   "seeds",
+   "cancan-dspy-harness",
+   "proven"
+  ],
+  [
+   "baseline-phrases",
+   "baselines",
+   "cancan-dspy-harness",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "ran-on",
+   "cancan-dspy-harness",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "used-lm",
+   "deepseek/deepseek-flash",
+   "proven"
+  ],
+  [
+   "cancan-dspy-watch",
+   "watches",
+   "traces-seed",
+   "proven"
+  ],
+  [
+   "cancan-dspy-watch",
+   "triggers",
+   "cancan-dspy-harness",
+   "proven"
+  ],
+  [
+   "cancan-broads-board",
+   "emits",
+   "traces-seed",
+   "proven"
+  ],
+  [
+   "cancan-broads-board",
+   "carries",
+   "baseline-phrases",
+   "proven"
+  ],
+  [
+   "embeds-dancer",
+   "carries",
+   "embeds-lane",
+   "proven"
+  ],
+  [
+   "factory-dancer",
+   "carries",
+   "factory-lane",
+   "proven"
+  ],
+  [
+   "ingest-dancer",
+   "carries",
+   "ingest-lane",
+   "proven"
+  ],
+  [
+   "ops-dancer",
+   "carries",
+   "ops-lane",
+   "proven"
+  ],
+  [
+   "slot-embeds-slap",
+   "belongs-to",
+   "embeds-dancer",
+   "proven"
+  ],
+  [
+   "slot-embeds-slap",
+   "belongs-to",
+   "embeds-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-embeds-slap",
+   "proven"
+  ],
+  [
+   "slot-embeds-stroke",
+   "belongs-to",
+   "embeds-dancer",
+   "proven"
+  ],
+  [
+   "slot-embeds-stroke",
+   "belongs-to",
+   "embeds-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-embeds-stroke",
+   "proven"
+  ],
+  [
+   "slot-embeds-tickle",
+   "belongs-to",
+   "embeds-dancer",
+   "proven"
+  ],
+  [
+   "slot-embeds-tickle",
+   "belongs-to",
+   "embeds-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-embeds-tickle",
+   "proven"
+  ],
+  [
+   "slot-embeds-whip",
+   "belongs-to",
+   "embeds-dancer",
+   "proven"
+  ],
+  [
+   "slot-embeds-whip",
+   "belongs-to",
+   "embeds-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-embeds-whip",
+   "proven"
+  ],
+  [
+   "slot-factory-slap",
+   "belongs-to",
+   "factory-dancer",
+   "proven"
+  ],
+  [
+   "slot-factory-slap",
+   "belongs-to",
+   "factory-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-factory-slap",
+   "proven"
+  ],
+  [
+   "slot-factory-stroke",
+   "belongs-to",
+   "factory-dancer",
+   "proven"
+  ],
+  [
+   "slot-factory-stroke",
+   "belongs-to",
+   "factory-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-factory-stroke",
+   "proven"
+  ],
+  [
+   "slot-factory-tickle",
+   "belongs-to",
+   "factory-dancer",
+   "proven"
+  ],
+  [
+   "slot-factory-tickle",
+   "belongs-to",
+   "factory-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-factory-tickle",
+   "proven"
+  ],
+  [
+   "slot-factory-whip",
+   "belongs-to",
+   "factory-dancer",
+   "proven"
+  ],
+  [
+   "slot-factory-whip",
+   "belongs-to",
+   "factory-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-factory-whip",
+   "proven"
+  ],
+  [
+   "slot-ingest-slap",
+   "belongs-to",
+   "ingest-dancer",
+   "proven"
+  ],
+  [
+   "slot-ingest-slap",
+   "belongs-to",
+   "ingest-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ingest-slap",
+   "proven"
+  ],
+  [
+   "slot-ingest-stroke",
+   "belongs-to",
+   "ingest-dancer",
+   "proven"
+  ],
+  [
+   "slot-ingest-stroke",
+   "belongs-to",
+   "ingest-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ingest-stroke",
+   "proven"
+  ],
+  [
+   "slot-ingest-tickle",
+   "belongs-to",
+   "ingest-dancer",
+   "proven"
+  ],
+  [
+   "slot-ingest-tickle",
+   "belongs-to",
+   "ingest-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ingest-tickle",
+   "proven"
+  ],
+  [
+   "slot-ingest-whip",
+   "belongs-to",
+   "ingest-dancer",
+   "proven"
+  ],
+  [
+   "slot-ingest-whip",
+   "belongs-to",
+   "ingest-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ingest-whip",
+   "proven"
+  ],
+  [
+   "slot-ops-slap",
+   "belongs-to",
+   "ops-dancer",
+   "proven"
+  ],
+  [
+   "slot-ops-slap",
+   "belongs-to",
+   "ops-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ops-slap",
+   "proven"
+  ],
+  [
+   "slot-ops-stroke",
+   "belongs-to",
+   "ops-dancer",
+   "proven"
+  ],
+  [
+   "slot-ops-stroke",
+   "belongs-to",
+   "ops-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ops-stroke",
+   "proven"
+  ],
+  [
+   "slot-ops-tickle",
+   "belongs-to",
+   "ops-dancer",
+   "proven"
+  ],
+  [
+   "slot-ops-tickle",
+   "belongs-to",
+   "ops-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ops-tickle",
+   "proven"
+  ],
+  [
+   "slot-ops-whip",
+   "belongs-to",
+   "ops-dancer",
+   "proven"
+  ],
+  [
+   "slot-ops-whip",
+   "belongs-to",
+   "ops-lane",
+   "proven"
+  ],
+  [
+   "dspy-pass-20261120T022654Z",
+   "optimized",
+   "slot-ops-whip",
+   "proven"
+  ]
+ ]
+}

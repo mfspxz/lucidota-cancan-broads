@@ -1,0 +1,4 @@
+run 20261120T021547Z: 15/16 slots with a best candidate, 9/16 beat baseline on rubric
+candidates: /home/hatch/workspace/cancan-broads/dspy/runs/candidates-20261120T021547Z.json
+report: /home/hatch/workspace/cancan-broads/dspy/runs/report-20261120T021547Z.md
+PARTIAL: no candidate for slots: ['embeds/slap']

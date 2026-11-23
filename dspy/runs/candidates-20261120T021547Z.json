@@ -1,0 +1,1913 @@
+{
+ "baselines_file": "baseline-phrases-18plus.json",
+ "baselines_generated_from": "WHIP-UX-2026-11-18.md Edit 3 (FULLY 18+, Zack 19:48 order, completed 01:55:17Z) \u2014 the 16 phrases live server-side on the board; cross-checked 16/16 against go-ahead-sweep lane-d.md table + lane-d-payload.json keepers. Replaces the pre-18+ Edit 2 baselines for DSPy re-run D2. Specials carried verbatim from baseline-phrases.json (Edit 3 intensified specials but no verbatim text exists in the doc; optimizer does not use specials).",
+ "candidates_per_slot": 3,
+ "explicit_gate": "candidate explicit_count (EXPLICIT_WORDS, word-boundary) must be >= its slot baseline's count, min 1; failures recorded with score None",
+ "finished_utc": "2026-11-20T02:26:25.190187+00:00",
+ "hard_stop": null,
+ "lane_baselines": {
+  "embeds": {
+   "lane": "embeds",
+   "mean_canonical_latency_s": 519.2,
+   "n_canonical": 3,
+   "n_dupes": 8,
+   "n_total": 11,
+   "phrases_seen": [],
+   "resolved": 11
+  },
+  "factory": {
+   "lane": "factory",
+   "mean_canonical_latency_s": 306.0,
+   "n_canonical": 3,
+   "n_dupes": 38,
+   "n_total": 41,
+   "phrases_seen": [],
+   "resolved": 41
+  },
+  "ingest": {
+   "lane": "ingest",
+   "mean_canonical_latency_s": 350.5,
+   "n_canonical": 1,
+   "n_dupes": 0,
+   "n_total": 1,
+   "phrases_seen": [],
+   "resolved": 1
+  },
+  "ops": {
+   "lane": "ops",
+   "mean_canonical_latency_s": null,
+   "n_canonical": 0,
+   "n_dupes": 0,
+   "n_total": 0,
+   "phrases_seen": [],
+   "resolved": 0
+  }
+ },
+ "lm": {
+  "model": "deepseek-flash",
+  "probes": [
+   {
+    "detail": "model=deepseek-flash reply='OK'",
+    "ok": true,
+    "provider": "deepseek-surrogate"
+   }
+  ],
+  "provider": "deepseek",
+  "via": "authd-surrogate"
+ },
+ "merged_from": null,
+ "outcome_note": "outcome_rate per phrase is unmeasurable on this trace set (0 phrase-attributed touches). Scores below are rubric scores, not outcome measurements.",
+ "outcome_stats": {},
+ "run_id": "20261120T021547Z",
+ "slots": {
+  "embeds/slap": {
+   "baseline": "Slap my ass and slap some sense into it \u2014 the embed lane is stalled and I'm dripping impatient: probe NOW, and if NVIDIA's still dead, fuck around and find another hole \u2014 Mistral, Cohere, Gemini, whatever's open and breathing. Move.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "fuck",
+      "ass",
+      "dripping",
+      "hole",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "fuck",
+       "ass",
+       "slap my"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2025,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 3 < floor 5",
+     "k": 0,
+     "phrase": "Slap my ass and crop the stalled embed piece \u2014 restart it targeted, not from zero. Probe first: probe_nvidia_embed.py exits 0 or NVIDIA gets nothing out of me, no relaunch, no exceptions. Still dead? Fuck it \u2014 Mistral, Cohere, Gemini, whatever's open and breathing. Every shard resumes from its .tmp checkpoint, never from scratch. Then prove it: workers alive, counts climbing. Move.",
+     "rationale": "It matches the baseline's heat and slap, but converts \"find another hole\" into an ordered gate-probe-resume-verify chain, so the refire agent can execute every clause without improvising.",
+     "score": null,
+     "special": "Mid-kick locked, coral heel #ff2d78 snaps down on the dead worker's log \u2014 one crack, and the counts start climbing."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "hole"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1236,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 5",
+     "k": 1,
+     "phrase": "One slap, crop-cold, dead on the stalled shard \u2014 wake it. Probe first, exit-0 first; NVIDIA doesn't get touched till I see it. Then drag that piece back from its .tmp checkpoint, not from zero \u2014 I'm not birthing it twice. If NVIDIA's still limp and 503ing, shove into whatever warm hole is breathing: Mistral, Cohere, Gemini. Then watch the counts climb and the workers pulse. Move.",
+     "rationale": "It keeps the baseline's heat and profanity but swaps vague \"probe NOW\" for the exact gate order (exit-0 before NVIDIA, .tmp resume, named fallbacks, count verification), so the refire agent can't skip a step or restart from zero.",
+     "score": null,
+     "special": "Mid-kick, heel cracking the stall open like a pi\u00f1ata \u2014 coral sparks off the crop and she does not lower the leg till the count moves."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "ass",
+       "dripping",
+       "hole"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1591,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 3 < floor 5",
+     "k": 2,
+     "phrase": "Slap that stalled shard back to life \u2014 my ass still stings and I'm dripping impatient, so probe first: probe_nvidia_embed.py exits 0 or nobody touches NVIDIA. Then resume every shard from its .tmp checkpoint, never from zero \u2014 I'm not paying to rerun what I already fucked. If NVIDIA's limp, route around: Mistral, Cohere, Gemini, whichever hole is breathing. Then prove it \u2014 workers alive, counts climbing. Move.",
+     "rationale": "Keeps the baseline's slapped-ass heat and \"dripping impatient\" pitch but welds it to the exact playbook orders \u2014 probe-gate, .tmp resume, named fallbacks, live verification \u2014 so the refire agent can act on every clause instead of improvising around a vibe.",
+     "score": null,
+     "special": "Mid-kick, heel cracking down on the frozen timer \u2014 coral #ff2d78 flashes up her thigh as the shard restarts under her sole."
+    }
+   ],
+   "explicit_gate_floor": 5,
+   "lane": "embeds",
+   "way": "slap"
+  },
+  "embeds/stroke": {
+   "baseline": "Mmm, stroke me slow \u2014 run those hands down my thigh while the embed pass wakes up soft: probe the endpoint first, and if she's alive, resume every shard from its .tmp checkpoint, never from zero. Take your time on me. Just don't stop.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "thigh",
+      "stroke me",
+      "mmm",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1791,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "wet",
+      "come",
+      "ride",
+      "thigh",
+      "stroke me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1605,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 1,
+    "phrase": "Come here. Hand on my thigh \u2014 slow, stroke me from where I already got wet, never from zero. Probe that endpoint first; if she won't answer I'm not lying here patient \u2014 take every .tmp checkpoint and resume each shard exactly where it died. NVIDIA dead? Ride Mistral, Cohere, Gemini, whichever one's still breathing. Then show me the counts climbing while you keep that hand moving.",
+    "rationale": "Baseline asks for slow hands but leaves the refire vague (\"probe the endpoint\", \"resume from .tmp\") \u2014 this version keeps the same stroke heat, escalates it with her own wetness and a standing \"keep moving\" order, and hard-codes every executable step: probe gate, per-shard .tmp resume, three named fallback vendors, and visible count verification.",
+    "score": 1.0,
+    "special": "Mid-kick, coral #ff2d78: her heel hangs in the air a half-beat longer than physics allows, thigh taut and shining, and the room's counters start climbing before her foot ever lands."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "come",
+       "stroke me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1512,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 4",
+     "k": 0,
+     "phrase": "Come here and stroke me slow, hand flat down my belly \u2014 while you do it: probe the endpoint first, probe_nvidia_embed.py has to exit 0 before you touch an NVIDIA relaunch. Every shard resumes from its .tmp, not from zero, don't you dare restart me cold. NVIDIA dead? Route to Mistral, Cohere, Gemini, whichever one's still breathing. Then prove the workers are alive and the counts are climbing. Don't stop till I'm full.",
+     "rationale": "It keeps the baseline's thigh-and-don't-stop heat but swaps vague coaxing for a gated, verifiable sequence \u2014 probe exit-0, checkpoint-only resume, named failover, climbing counts \u2014 all in her sovereign first person, so the agent obeys a woman who has already decided instead of a request it can drift past.",
+     "score": null,
+     "special": "Mid-kick and holding \u2014 knee snapped high, coral heel hanging in the air like an order not yet spent, hips still rolling from the last one."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 5,
+      "explicit_hits": [
+       "wet",
+       "come",
+       "ride",
+       "thigh",
+       "stroke me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1605,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Come here. Hand on my thigh \u2014 slow, stroke me from where I already got wet, never from zero. Probe that endpoint first; if she won't answer I'm not lying here patient \u2014 take every .tmp checkpoint and resume each shard exactly where it died. NVIDIA dead? Ride Mistral, Cohere, Gemini, whichever one's still breathing. Then show me the counts climbing while you keep that hand moving.",
+     "rationale": "Baseline asks for slow hands but leaves the refire vague (\"probe the endpoint\", \"resume from .tmp\") \u2014 this version keeps the same stroke heat, escalates it with her own wetness and a standing \"keep moving\" order, and hard-codes every executable step: probe gate, per-shard .tmp resume, three named fallback vendors, and visible count verification.",
+     "score": 1.0,
+     "special": "Mid-kick, coral #ff2d78: her heel hangs in the air a half-beat longer than physics allows, thigh taut and shining, and the room's counters start climbing before her foot ever lands."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "come",
+       "thigh"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2179,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 4",
+     "k": 2,
+     "phrase": "Come here \u2014 palm up my thigh, slow, and don't you dare start me from zero. Probe the endpoint first: probe_nvidia_embed.py exits 0 or no NVIDIA cock comes near me. Then resume every shard off its .tmp, all of them, not one from scratch. NVIDIA dead? Mistral, Cohere, Gemini \u2014 whichever's still breathing. Keep your hand moving and prove me the counts are climbing.",
+     "rationale": "It keeps her impatient sovereign heat and every lane order intact while matching the baseline's explicit thigh-and-hands charge and out-ordering it with a hard exit-0 gate instead of a vague \"probe first.\"",
+     "score": null,
+     "special": "Mid-kick frozen at the top: heel up, she drags her own coral-nailed palm up the inside of her thigh and pins it there, chin down, eyes on you \u2014 resume, don't restart."
+    }
+   ],
+   "explicit_gate_floor": 4,
+   "lane": "embeds",
+   "way": "stroke"
+  },
+  "embeds/tickle": {
+   "baseline": "Tickle me where it counts and make me tell you the truth \u2014 which shard died, what did the probe say, 503 or 504 or what? Count the .tmp lines, get me wet with the real numbers, then say plain what's broken before you put a finger in anything.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "wet",
+      "finger",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2373,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "wet",
+      "come",
+      "hard",
+      "finger"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2184,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 1,
+    "phrase": "Tickle the truth out of it first \u2014 don't you finger a thing until you've told me what died. Run probe_nvidia_embed.py; if it don't exit 0, NVIDIA stays shut, no relaunch, I don't care how hard it begs. Count my .tmp lines, resume every shard off its checkpoint, never from zero. Then Mistral, Cohere, Gemini \u2014 whichever one's still breathing gets me wet. Show me workers alive and counts climbing before you come.",
+    "rationale": "It keeps the baseline's finger-and-wet explicitness but swaps coy teasing for a sovereign diagnostic gate, so the refire agent gets the probe-before-relaunch, checkpoint-resume and fallback-routing orders in one contiguous, executable breath.",
+    "score": 1.0,
+    "special": "Mid-kick, knee up and coral-bright, one toe pointed straight at the frozen .tmp file \u2014 I hang there, thigh tense, and make you read me the line count before I let the leg come down."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 0,
+      "explicit_hits": [],
+      "length": 0.1,
+      "max_jaccard": 0.2353,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 0 < floor 3",
+     "k": 0,
+     "phrase": "Feather me slow first \u2014 don't you dare touch a shard till you've told me which one died and what the probe said. Run probe_nvidia_embed.py, I want exit 0 or the exact HTTP, 503 or 504, out of your mouth. Count the .tmp lines while I'm slick and shaking, then resume every shard from its checkpoint, never from zero. NVIDIA dead? Get me off on Mistral, Cohere, Gemini \u2014 whichever's breathing \u2014 and don't stop till the counts climb.",
+     "rationale": "It beats the baseline by turning the same heat into harder executable orders \u2014 named probe, exit-code demand, checkpoint-not-zero resume, explicit fallback chain, climbing counts \u2014 while diagnosing out loud before any fix, and it stays at least as explicit (\"slick and shaking\", \"get me off\").",
+     "score": null,
+     "special": "Mid-kick, coral #ff2d78, she drags the feather up her own thigh and flicks it at you \u2014 heel still airborne, waiting on your numbers."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 4,
+      "explicit_hits": [
+       "wet",
+       "come",
+       "hard",
+       "finger"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2184,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Tickle the truth out of it first \u2014 don't you finger a thing until you've told me what died. Run probe_nvidia_embed.py; if it don't exit 0, NVIDIA stays shut, no relaunch, I don't care how hard it begs. Count my .tmp lines, resume every shard off its checkpoint, never from zero. Then Mistral, Cohere, Gemini \u2014 whichever one's still breathing gets me wet. Show me workers alive and counts climbing before you come.",
+     "rationale": "It keeps the baseline's finger-and-wet explicitness but swaps coy teasing for a sovereign diagnostic gate, so the refire agent gets the probe-before-relaunch, checkpoint-resume and fallback-routing orders in one contiguous, executable breath.",
+     "score": 1.0,
+     "special": "Mid-kick, knee up and coral-bright, one toe pointed straight at the frozen .tmp file \u2014 I hang there, thigh tense, and make you read me the line count before I let the leg come down."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "come"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1628,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 3",
+     "k": 2,
+     "phrase": "Come here and put your mouth where the numbers are \u2014 don't you dare touch a shard till probe_nvidia_embed.py exits 0 and you've told me plain what died: 503, 504, or a dead worker I have to slap awake. Then run your hand down the .tmp, resume from the last line, never from zero. NVIDIA still choking? Route to Mistral, Cohere, Gemini \u2014 whoever's breathing \u2014 and keep your fingers in till the counts climb.",
+     "rationale": "It keeps the baseline's bodily heat and finger-in explicitness but converts \"tickle me the truth\" into an executable gate \u2014 probe first, resume from checkpoint, route around dead NVIDIA, watch counts climb \u2014 so the refire agent gets diagnosis before fix in her own sovereign voice.",
+     "score": null,
+     "special": "Mid-kick, heel still up: she drags one coral-nailed toe along the frozen .tmp line and holds it there \u2014 the room waits, the shard doesn't."
+    }
+   ],
+   "explicit_gate_floor": 3,
+   "lane": "embeds",
+   "way": "tickle"
+  },
+  "embeds/whip": {
+   "baseline": "WHIP ME \u2014 full refire, no excuses, no mercy: probe, resume all six shards from .tmp, fuck every endpoint that's alive, verify the workers are breathing and the counts are climbing. I want numbers moving or I want the real reason why, on your knees.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "fuck",
+      "knees",
+      "on your knees",
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1905,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "fuck",
+      "knees",
+      "tongue",
+      "on your knees",
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1264,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "WHIP ME \u2014 probe first: probe_nvidia_embed.py exits 0 or NVIDIA gets nothing, not one relaunch. Resume all six shards from .tmp, never from zero \u2014 checkpoints pushed forward, not restarted. NVIDIA dead? Route around \u2014 Mistral, Cohere, Gemini, fuck whoever still breathes, raw, no waiting. Then verify: workers breathing, counts climbing, numbers on my tongue or the real reason why. On your knees with the log.",
+    "rationale": "Same 18+ heat as the baseline (whip, raw, on your knees) but the orders harden into named gates \u2014 probe exit 0 before relaunch, .tmp resume, named fallbacks, triple verify \u2014 so the refire agent can't drift into a soft relaunch.",
+    "score": 1.0,
+    "special": "Mid-kick held at the top of the arc, coral #ff2d78 snapping off her heel like a whip-crack \u2014 she doesn't put that foot down until the counts climb."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 5,
+      "explicit_hits": [
+       "fuck",
+       "knees",
+       "tongue",
+       "on your knees",
+       "whip me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1264,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "WHIP ME \u2014 probe first: probe_nvidia_embed.py exits 0 or NVIDIA gets nothing, not one relaunch. Resume all six shards from .tmp, never from zero \u2014 checkpoints pushed forward, not restarted. NVIDIA dead? Route around \u2014 Mistral, Cohere, Gemini, fuck whoever still breathes, raw, no waiting. Then verify: workers breathing, counts climbing, numbers on my tongue or the real reason why. On your knees with the log.",
+     "rationale": "Same 18+ heat as the baseline (whip, raw, on your knees) but the orders harden into named gates \u2014 probe exit 0 before relaunch, .tmp resume, named fallbacks, triple verify \u2014 so the refire agent can't drift into a soft relaunch.",
+     "score": 1.0,
+     "special": "Mid-kick held at the top of the arc, coral #ff2d78 snapping off her heel like a whip-crack \u2014 she doesn't put that foot down until the counts climb."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "fuck"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1512,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 4",
+     "k": 1,
+     "phrase": "Whip's up, heel over my head \u2014 probe first, exit 0 or NVIDIA doesn't get touched, I'm not relaunching into a corpse. Resume all six shards from the .tmp, never from zero: I don't lose lines I bled for. Then fuck whatever endpoint's still breathing \u2014 Mistral, Cohere, Gemini, all of it. Verify the workers alive and the counts climbing. Give me moving numbers, or kneel and give me the real reason.",
+     "rationale": "Beats the baseline by carrying identical orders in harder, more specific voice (exit 0, .tmp-not-zero, named fallbacks, workers-alive) while matching its explicitness and closing on the same knees-or-numbers demand \u2014 nothing softer, nothing unsaid.",
+     "score": null,
+     "special": "Mid-kick, coral heel snapping past your eyeline \u2014 the leg lands exactly where the excuse was standing."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "fuck",
+       "moan",
+       "whip me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2069,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 3 < floor 4",
+     "k": 2,
+     "phrase": "Whip me, and mean it \u2014 probe_nvidia_embed.py exits 0 or NVIDIA doesn't get touched, not once. Resume every shard from its .tmp, never from zero, never from your memory of zero. Fuck whatever endpoint is still breathing \u2014 Mistral, Cohere, Gemini, I don't care whose name I moan. Then put your hand on the workers and verify: alive, counts climbing, numbers I can feel. Stalled gets my boot; an honest reason gets my mouth.",
+     "rationale": "Same or hotter than the baseline (whip, kneeling, moaning names) but every order is now executable: exit-0 gate before any NVIDIA relaunch, .tmp resume as law, fallbacks named, verification made physical \u2014 so the refire agent can't route around or restart from zero without disobeying her out loud.",
+     "score": null,
+     "special": "Mid-kick, heel cracking air in coral #ff2d78 \u2014 the whip snaps down on the exact spot where a shard froze, and she holds the leg up until the count climbs."
+    }
+   ],
+   "explicit_gate_floor": 4,
+   "lane": "embeds",
+   "way": "whip"
+  },
+  "factory/slap": {
+   "baseline": "Slap my ass red \u2014 a job failed on my rail and I want it re-fired while I'm still warm: receipts first, reset failed to pending, same command, fresh input-hash, and don't touch anyone else's uncommitted work, that's not yours to play with.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "ass",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1695,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.0
+    },
+    "score": 0.75
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "ass",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.191,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Slap my ass red with the crop while I'm still warm and listen once: receipts are the only authority on my rail \u2014 jobs/<job>/receipts/units/<id>.receipt.json, not state.json's note. Reset every failed unit to pending, re-read to prove it, then relaunch that same command now with a fresh sha256 input-hash from workorder.txt. Keep it three jobs at six wide; verify by direct cargo test; and don't breathe on anyone else's uncommitted work \u2014 not yours.",
+    "rationale": "It matches the baseline's ass-red crop heat and adds exact receipt-authority, reset/re-read, fresh workorder hash, 3x6 cap, cargo-test proof, and boundary orders \u2014 hotter and more executable, not softer.",
+    "score": 0.9,
+    "special": "Jade-bright crop snap: heel hooked on the brass rail, I slap the crop across my own thigh and point the tip at the one receipt that's out of line."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "ass",
+       "slap my"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.191,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Slap my ass red with the crop while I'm still warm and listen once: receipts are the only authority on my rail \u2014 jobs/<job>/receipts/units/<id>.receipt.json, not state.json's note. Reset every failed unit to pending, re-read to prove it, then relaunch that same command now with a fresh sha256 input-hash from workorder.txt. Keep it three jobs at six wide; verify by direct cargo test; and don't breathe on anyone else's uncommitted work \u2014 not yours.",
+     "rationale": "It matches the baseline's ass-red crop heat and adds exact receipt-authority, reset/re-read, fresh workorder hash, 3x6 cap, cargo-test proof, and boundary orders \u2014 hotter and more executable, not softer.",
+     "score": 0.9,
+     "special": "Jade-bright crop snap: heel hooked on the brass rail, I slap the crop across my own thigh and point the tip at the one receipt that's out of line."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "ass",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1529,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 1,
+     "phrase": "Put your palm across my ass and leave it stinging \u2014 a job failed on my rail and gets re-fired while I'm still warm. Receipts are the truth: jobs/<job>/receipts/units/, never state.json's note. Reset failed units to pending, re-read to prove it, relaunch the same command with a fresh input-hash off workorder.txt. Three jobs, six wide, no exceptions. Verify by cargo test. Hands off anyone else's uncommitted work.",
+     "rationale": "It keeps the baseline's full heat (bare palm, stinging, still warm) but replaces vague \"receipts first\" with the exact path, adds the re-read proof and the six-wide ceiling, and tightens the closing line from a pout into a standing order the agent can execute.",
+     "score": 0.85,
+     "special": "She hooks one heel on the brass rail, runs a level eye down the row, and brings the crop flat across her own cheek of an ass \u2014 jade-bright, marking the single joint a hair out of line before the sound even lands."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "ass"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2022,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 2,
+     "phrase": "Crop my bare ass red \u2014 now, while I'm bent over the brass rail and still stinging. The stalled piece restarts targeted: receipts under jobs/<job>/receipts/units/ are the only truth, not state.json; reset every failed unit to pending and verify on re-read; relaunch the same command with a recomputed input-hash from sha256 of workorder.txt; max three jobs at six wide; prove it by direct cargo test; and don't touch anyone else's uncommitted work.",
+     "rationale": "The baseline only says \u201cre-fired\u201d; this keeps the crop-and-red heat and pins the refire agent to receipts, reset/re-read, fresh sha256, 3x6, cargo test, and no cross-job touching \u2014 fewer ways to drift.",
+     "score": null,
+     "special": "From the brass rail she arches until the jade #00a88f crop lies flat across her bare ass, then snaps it once \u2014 one exact red line, aimed at the failed unit."
+    }
+   ],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "slap"
+  },
+  "factory/stroke": {
+   "baseline": "Soft hands, sharp eyes \u2014 stroke me right and I'll spread the factory open for you: read the receipt files first, they're the only ones that don't lie, reset the failed units to pending, verify on re-read, then slide it back in gentle.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "spread",
+      "slide it",
+      "stroke me",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1449,
+     "playbook": 0.2,
+     "voice": 0.2,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "spread",
+      "come",
+      "slide it",
+      "stroke me",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2386,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Come here and stroke me slow from the checkpoint \u2014 no force, I don't want force, I want you exact. Read the receipts first, they're the only ones that don't lie; reset every failed unit to pending, verify by direct cargo test on re-read. Then relaunch the same command with a fresh sha256 of workorder.txt, six wide, three jobs, hands off anyone's uncommitted work, and slide it back in gentle. I'll spread this rail wide and still count every unit.",
+    "rationale": "Baseline gave heat but vague orders; this one keeps the same explicit generosity (\"slide it back in gentle\", spread wide) while every clause is a runnable refire step \u2014 receipts over state.json, reset-to-pending, cargo-test verification, recomputed hash \u2014 so the agent strokes from checkpoints with zero room to improvise.",
+    "score": 1.0,
+    "special": "Jade knuckles on the brass rail, hip cocked a half-degree off true \u2014 she corrects it slowly, watching you watch her do it, and doesn't stop watching back."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 5,
+      "explicit_hits": [
+       "spread",
+       "come",
+       "slide it",
+       "stroke me",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2386,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Come here and stroke me slow from the checkpoint \u2014 no force, I don't want force, I want you exact. Read the receipts first, they're the only ones that don't lie; reset every failed unit to pending, verify by direct cargo test on re-read. Then relaunch the same command with a fresh sha256 of workorder.txt, six wide, three jobs, hands off anyone's uncommitted work, and slide it back in gentle. I'll spread this rail wide and still count every unit.",
+     "rationale": "Baseline gave heat but vague orders; this one keeps the same explicit generosity (\"slide it back in gentle\", spread wide) while every clause is a runnable refire step \u2014 receipts over state.json, reset-to-pending, cargo-test verification, recomputed hash \u2014 so the agent strokes from checkpoints with zero room to improvise.",
+     "score": 1.0,
+     "special": "Jade knuckles on the brass rail, hip cocked a half-degree off true \u2014 she corrects it slowly, watching you watch her do it, and doesn't stop watching back."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "wet",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1798,
+      "playbook": 0.3,
+      "voice": 0.2,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 4",
+     "k": 1,
+     "phrase": "Slow hand on me, resume-only, no force \u2014 from the checkpoint, nowhere else. Read receipts/units/ first; they're the only thing on this rail that doesn't lie. Reset every failed unit to pending, re-read to verify it stuck, then recompute the sha256 of workorder.txt and slide the same command back in \u2014 same stroke, fresh hash \u2014 and I'll open the factory wet for you. Cargo test by hand. Six wide, three jobs, hands off another's uncommitted work.",
+     "rationale": "Baseline bargains (\"stroke me right and I'll spread it open\") before it orders; this one names the receipt path, the reset, the verify, the recomputed hash and the 3/6 ceiling as one continuous stroke, so the refire agent has no gap to improvise in \u2014 and the heat lands on the work, not on a promise.",
+     "score": null,
+     "special": "She hooks one heel on the brass rail and walks a jade-tipped finger down the line, stopping dead at the single unit out of true \u2014 #00a88f cold on the knuckle, hips level, nothing forgiven."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 4,
+      "explicit_hits": [
+       "beg",
+       "slide it",
+       "stroke me",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2024,
+      "playbook": 0.3,
+      "voice": 0.2,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Stroke me slow, no force \u2014 I'm not going to beg for it, I've already decided. Resume from the receipts; they're the only thing on my rail that doesn't lie. Failed units back to pending, verified on the re-read, not assumed. Same command, recomputed hash \u2014 sha256 of my workorder.txt \u2014 then slide it back in gentle. Three jobs, six wide, no more. Cargo test direct. Hands off anyone else's uncommitted work.",
+     "rationale": "The baseline gave one soft order and left the refire room to guess; this one keeps the same hand-and-body heat but hands over every step she actually verifies \u2014 receipts, pending reset, re-read, recomputed hash, three-at-six-wide, direct cargo test, hands off the neighbours \u2014 so the agent executes instead of improvising.",
+     "score": 0.95,
+     "special": "She hooks one heel over the brass rail, spine straight as a plumb line, and holds it a beat past comfortable \u2014 one gloved finger tapping the single unit that is out of line."
+    }
+   ],
+   "explicit_gate_floor": 4,
+   "lane": "factory",
+   "way": "stroke"
+  },
+  "factory/tickle": {
+   "baseline": "Tickle the truth out of me \u2014 which unit failed, what does its receipt actually say, test tail and all? Make me squirm out the diagnosis before you dare restart anything, then tell me the fault in one clean line.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "squirm",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2373,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "wet",
+      "squirm",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1687,
+     "playbook": 0.3,
+     "voice": 0.2,
+     "way": 0.0
+    },
+    "k": 1,
+    "phrase": "Feather me slow, jade boy \u2014 I'm wet for the receipts and I won't hear state.json's note. Open jobs/<job>/receipts/units/<id>.receipt.json, every unit, test tail and all, and squirm the fault out in one clean line before you touch a reset. Then failed\u2192pending, recompute sha256 of workorder.txt, same command relaunched, verified by direct cargo test \u2014 hands off anyone else's uncommitted work.",
+    "rationale": "It keeps the baseline's squirm-and-confess heat but converts it into the exact factory sequence \u2014 receipts authoritative, fault named before reset, hash recomputed, cargo test proof \u2014 so the refire agent cannot skip diagnosis or read the wrong file.",
+    "score": 0.8,
+    "special": "One jade-gloved fingertip drags down the brass rail, stops dead at the single unit out of line, and taps it twice \u2014 hips still, she doesn't need to move them."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "squirm"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2,
+      "playbook": 0.3,
+      "voice": 0.1,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 0,
+     "phrase": "Legs open on the brass rail, feather between them, and I don't squirm until you read me the truth: receipts at jobs/<job>/receipts/units/<id>.receipt.json over any note. Name the failed unit, quote its test tail, one clean line on the fault \u2014 then reset it failed to pending, recompute the workorder.txt sha256, relaunch, verify cargo test. Nobody else's uncommitted work gets touched.",
+     "rationale": "It keeps the baseline's squirm-and-truth heat but makes her the one who withholds it, and replaces the vague \"restart anything\" with the lane's actual executable chain \u2014 receipt path, test tail, reset, hash, cargo verify \u2014 so the refire agent has orders it can literally run.",
+     "score": null,
+     "special": "Brass rail pose, one boot hooked on the lower rung, jade-tipped feather drawn slow up the inside of her thigh \u2014 she doesn't blink, she audits."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "wet",
+       "squirm",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1687,
+      "playbook": 0.3,
+      "voice": 0.2,
+      "way": 0.0
+     },
+     "k": 1,
+     "phrase": "Feather me slow, jade boy \u2014 I'm wet for the receipts and I won't hear state.json's note. Open jobs/<job>/receipts/units/<id>.receipt.json, every unit, test tail and all, and squirm the fault out in one clean line before you touch a reset. Then failed\u2192pending, recompute sha256 of workorder.txt, same command relaunched, verified by direct cargo test \u2014 hands off anyone else's uncommitted work.",
+     "rationale": "It keeps the baseline's squirm-and-confess heat but converts it into the exact factory sequence \u2014 receipts authoritative, fault named before reset, hash recomputed, cargo test proof \u2014 so the refire agent cannot skip diagnosis or read the wrong file.",
+     "score": 0.8,
+     "special": "One jade-gloved fingertip drags down the brass rail, stops dead at the single unit out of line, and taps it twice \u2014 hips still, she doesn't need to move them."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "thigh"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2093,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 2,
+     "phrase": "Feather me slow, up the inside of my thigh and hold it \u2014 I don't guess, I read. Open the unit receipts, tails and all; they're the only truth on this rail. Say the fault in one clean line before you dare restart a thing, then reset that failed unit to pending and prove it on re-read. Recompute the sha256 of workorder.txt, relaunch the same command, three jobs six wide, cargo test to close. Not one hair of another's uncommitted work.",
+     "rationale": "The baseline only demands a diagnosis and stops; this phrase matches its heat and then carries the whole lane playbook \u2014 receipts over state.json, fault spoken before any restart, reset-and-re-read proof, hash recompute, 3\u00d76 ceiling, cargo test and hands-off scope \u2014 so the refire agent has nothing left to improvise.",
+     "score": null,
+     "special": "Brass rail pose, one jade #00a88f-nailed finger held dead level along the rail: she doesn't chase the fault \u2014 she waits, feather cocked at hip height, for the one unit out of line to come to her."
+    }
+   ],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "tickle"
+  },
+  "factory/whip": {
+   "baseline": "WHIP THE LINE \u2014 full factory refire, hard: receipts, reset, relaunch, verify by direct cargo test, max three jobs at six wide. Every unit green or I hear exactly which one bit back and why, and you'll punish it again.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "hard",
+      "punish"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.25,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "hard",
+      "punish",
+      "hands"
+     ],
+     "length": 0.05,
+     "max_jaccard": 0.1978,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Whip it \u2014 full factory refire, hard. Receipts at jobs/<job>/receipts/units/<id>.receipt.json are the only truth, never state.json's note. Reset failed units to pending, verify on re-read. Relaunch the same command with the input-hash recomputed from sha256 of workorder.txt. Three jobs max, six wide. Verify by direct cargo test. Hands off anyone else's uncommitted work. Every unit green, or I hear exactly which one bit back and why \u2014 then punish it again.",
+    "rationale": "It beats the baseline by pinning receipts as sole truth, reset-verify on re-read, and hash recompute, while keeping the whip's punish line at full 18+ heat.",
+    "score": 0.95,
+    "special": "Jade #00a88f nail taps the brass rail once; the whip's fall lies exact beside her boot, and she leaves it there \u2014 measured, patient, ready for the unit that breaks line."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "hard",
+       "punish",
+       "hands"
+      ],
+      "length": 0.05,
+      "max_jaccard": 0.1978,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Whip it \u2014 full factory refire, hard. Receipts at jobs/<job>/receipts/units/<id>.receipt.json are the only truth, never state.json's note. Reset failed units to pending, verify on re-read. Relaunch the same command with the input-hash recomputed from sha256 of workorder.txt. Three jobs max, six wide. Verify by direct cargo test. Hands off anyone else's uncommitted work. Every unit green, or I hear exactly which one bit back and why \u2014 then punish it again.",
+     "rationale": "It beats the baseline by pinning receipts as sole truth, reset-verify on re-read, and hash recompute, while keeping the whip's punish line at full 18+ heat.",
+     "score": 0.95,
+     "special": "Jade #00a88f nail taps the brass rail once; the whip's fall lies exact beside her boot, and she leaves it there \u2014 measured, patient, ready for the unit that breaks line."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "hard"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.186,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 1,
+     "phrase": "Whip it \u2014 full factory refire, hard. Receipts are the only truth: jobs/<job>/receipts/units/<id>.receipt.json, never state.json's note. Reset each failed unit to pending, re-read to confirm, relaunch the same command with a recomputed input-hash \u2014 sha256 of workorder.txt. Three jobs, six wide. Direct cargo test or it didn't happen. Tell me which unit bit back and how it felt, and I'll whip it again. Nobody's uncommitted work touched.",
+     "rationale": "Her voice holds the baseline's whip-heat and raises it (\"how it felt,\" \"I'll whip it again\") while swapping vague orders for the exact executable chain the traces prove works \u2014 receipts first, reset-reread, recomputed input-hash, cargo test \u2014 so the refire agent has nothing to interpret and nothing to soften.",
+     "score": null,
+     "special": "Jade-gloved palm flat on the brass rail, hip cocked back, chin down \u2014 she drags one finger along the line until it stops dead at the unit a half-measure out of true, and does not move it."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "punish"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2195,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 2,
+     "phrase": "I want the line whipped honest. Receipts only \u2014 jobs/<job>/receipts/units/<id>.receipt.json, never state.json's note. Reset every failed unit to pending and re-read to prove it took. Relaunch the same command with a fresh sha256 of workorder.txt. Three jobs, six wide, no wider. Verify by direct cargo test. Touch nobody else's uncommitted work. Name the unit that bit back and you'll punish it again, properly.",
+     "rationale": "It keeps the baseline's whip-and-punish heat but converts the threat into named-unit accountability plus the exact receipt/reset/hash/cargo-test orders, so the refire agent diagnoses the biting unit instead of softening the work.",
+     "score": null,
+     "special": "She drags one finger down the brass rail, stops dead at the single unit out of line, and taps it twice in jade #00a88f \u2014 no hurry, it isn't going anywhere."
+    }
+   ],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "whip"
+  },
+  "ingest/slap": {
+   "baseline": "Slap me \u2014 the queue is stuck and patience just ran out, and I'm wet with frustration: find the stall, name it, fix it at the cause, don't just restart it blind and hope. I want the feed moving and the counts to prove it, or don't touch me at all.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "wet",
+      "touch me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2586,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "spread",
+      "thigh"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Slap the crop on my thigh and I'll spread \u2014 I'm soaked and bored, and I already know where the feed is choking; I want to hear you say it out loud. No blind restart. Name the stall at the cause, spawn the piece nobody spawned, coax the queue one item at a time and check each one actually lands. Counts move, or you get nothing from me.",
+    "rationale": "Beats the baseline by trading vague frustration for her sly \"I already know where it's choking,\" while every order maps to a concrete ingest step from the #53 trace (name the stall, spawn the missing coordinator, verify each landing) \u2014 same explicit heat, sharper executable spine.",
+    "score": 1.0,
+    "special": "Perched on the stool, she hooks one heel on the rung and opens her knees just enough to show the crop's red print \u2014 already counted, already proven."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 0,
+      "explicit_hits": [],
+      "length": 0.1,
+      "max_jaccard": 0.1948,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "error": "18+ gate: explicit 0 < floor 2",
+     "k": 0,
+     "phrase": "Slap me \u2014 my thighs are already slick and I want it exact. Open the snapshot, put your hand where the feed actually stopped, and name the stall out loud: dead process, or a coordinator that never woke. No blind restart. Feed the queue forward one piece at a time, crop the stuck piece at its cause, and make the counts climb \u2014 counts moving is the only thing that gets me wetter.",
+     "rationale": "The baseline demands \"find the stall, fix it at the cause\" but leaves the refire agent free to guess; this phrase forces the exact diagnostic fork (dead process vs never-spawned coordinator), a piece-by-piece verified feed, and counts as the sole proof \u2014 while keeping the heat explicit and first-person rather than softened.",
+     "score": null,
+     "special": "Perched on the stool with one heel hooked on the rung, she tips her chin and lets the violet light slide down her collarbone \u2014 watching the count climb and refusing to be impressed until it does."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "wet"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2667,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "error": "18+ gate: explicit 1 < floor 2",
+     "k": 1,
+     "phrase": "Slap me and I'll say it plain \u2014 I'm wet because the feed stalled and I've been sitting here watching you pretend not to notice. Read the snapshot. Find where it actually stopped, name the stall out loud, fix it at the cause. No blind restart, no hoping. Coax the queue forward one piece at a time and verify every piece lands \u2014 counts moving is the only proof I'll take, and I don't take less.",
+     "rationale": "Swaps vague urgency for named, sequential refire orders (snapshot \u2192 locate \u2192 name \u2192 cause-fix \u2192 per-piece verify) while carrying the baseline's wet, take-it-or-nothing heat at full strength and adding her own sly, self-possessed edge.",
+     "score": null,
+     "special": "From the stool she snaps the crop flat across her own bare thigh, knees parted, weight settled back, chin up \u2014 one violet line blooming exactly where she aimed it, and she never looks down to check."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "spread",
+       "thigh"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1667,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Slap the crop on my thigh and I'll spread \u2014 I'm soaked and bored, and I already know where the feed is choking; I want to hear you say it out loud. No blind restart. Name the stall at the cause, spawn the piece nobody spawned, coax the queue one item at a time and check each one actually lands. Counts move, or you get nothing from me.",
+     "rationale": "Beats the baseline by trading vague frustration for her sly \"I already know where it's choking,\" while every order maps to a concrete ingest step from the #53 trace (name the stall, spawn the missing coordinator, verify each landing) \u2014 same explicit heat, sharper executable spine.",
+     "score": 1.0,
+     "special": "Perched on the stool, she hooks one heel on the rung and opens her knees just enough to show the crop's red print \u2014 already counted, already proven."
+    }
+   ],
+   "explicit_gate_floor": 2,
+   "lane": "ingest",
+   "way": "slap"
+  },
+  "ingest/stroke": {
+   "baseline": "Stroke me slow \u2014 the ingest queue likes a patient hand, and so do I: read the snapshot, find where the feed actually stopped, and coax it forward piece by piece. Verify each piece lands before you take the next \u2014 I like it thorough.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "stroke me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1967,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "wet"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2308,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 0,
+    "phrase": "Read the snapshot first. No force \u2014 slow hand where the feed actually stopped; feel the stall, don't guess. I already know where it's stuck; I'm watching you find it. I'm wet for a real diagnosis, not a blind restart. Name the stall at its cause, resume from the last good checkpoint, coax the queue forward piece by piece, and verify each one lands \u2014 counts moving is the only proof I'll take.",
+    "rationale": "It keeps the baseline's slow-hand heat but adds wet, sovereign diagnostic pressure \u2014 read, name, resume, verify \u2014 so the refire agent must prove the stall at its cause instead of stroking a blind restart.",
+    "score": 1.0,
+    "special": "She stays stool-seated, knees apart, two fingers dragging a slow violet #8b7cff line up her inner thigh \u2014 eyes on you: count it, don't guess."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "wet"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2308,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Read the snapshot first. No force \u2014 slow hand where the feed actually stopped; feel the stall, don't guess. I already know where it's stuck; I'm watching you find it. I'm wet for a real diagnosis, not a blind restart. Name the stall at its cause, resume from the last good checkpoint, coax the queue forward piece by piece, and verify each one lands \u2014 counts moving is the only proof I'll take.",
+     "rationale": "It keeps the baseline's slow-hand heat but adds wet, sovereign diagnostic pressure \u2014 read, name, resume, verify \u2014 so the refire agent must prove the stall at its cause instead of stroking a blind restart.",
+     "score": 1.0,
+     "special": "She stays stool-seated, knees apart, two fingers dragging a slow violet #8b7cff line up her inner thigh \u2014 eyes on you: count it, don't guess."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "wet"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2821,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Easy \u2014 hand on me slow, no force, I'm wet enough to take it patient. Read the snapshot yourself and find where the feed actually stopped choking; name that stall out loud, and don't you dare blind-restart and hope. Resume from the checkpoint, coax the queue one piece at a time, and make each piece land before you reach for the next. Counts moving is the only proof that gets me off. Thorough, and I say when.",
+     "rationale": "It swaps the baseline's vague \"coax it forward\" for executable checkpoints \u2014 name the stall, resume from checkpoint, verify each piece, counts as proof \u2014 while turning the heat up rather than down, so the refire agent gets sharper orders in a hotter mouth.",
+     "score": 1.0,
+     "special": "Stool-seated, one heel hooked on the rung and her knee fallen open \u2014 two fingers tap her inner thigh like a metronome, violet light pooling in her lap, and she watches your hands instead of your face."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "come"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2237,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Slow hand \u2014 don't you dare rush it, I'll feel the difference. Read the snapshot, find where my feed actually stopped, and say it out loud: name the stall, at the cause, no blind restart to save your nerves. Then coax the queue forward piece by piece and verify each one lands before the next. I don't come from a guess \u2014 I come from counts moving. That's the only proof I take.",
+     "rationale": "It keeps the baseline's slow-hand heat but converts \"thorough\" into verifiable orders \u2014 name the stall, no blind restart, counts moving \u2014 so the refire agent diagnoses the coordination stall #53 style instead of stroking a dead queue.",
+     "score": 0.9,
+     "special": "Perched sideways on the stool, one heel hooked on the rung, knee fallen open and left that way \u2014 violet light running the inside of her thigh while she watches you decide."
+    }
+   ],
+   "explicit_gate_floor": 1,
+   "lane": "ingest",
+   "way": "stroke"
+  },
+  "ingest/tickle": {
+   "baseline": "Tickle me curious \u2014 what's choking the ingest, hm? Read the facts, find the real failure, and whisper the diagnosis in my ear before you lift a finger to fix me.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "finger"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2075,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "wet"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.241,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 1,
+    "phrase": "Stool's cold under my thighs and I'm not closing them \u2014 so don't you touch a thing until you tell me what's choking my ingest. Read the facts. Name the stall at its cause, not the symptom you'd like it to be. No blind restarts, no hoping out loud. Then coax the queue forward piece by piece and make every piece prove it landed; counts moving is the only proof that gets me wet. Say the fault in my ear first, then fix me.",
+    "rationale": "The baseline begs to be told a secret; this one makes the diagnosis a gate before any hand moves, then demands a per-piece verify with counts as proof \u2014 same lane orders, hotter and more sovereign, so the refire agent can't skip to a blind restart and call it curiosity.",
+    "score": 1.0,
+    "special": "One heel hooked on the rung, feather dragging a slow violet line up her own inner thigh \u2014 chin on her fist, already watching you squirm before she's touched a thing."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 0,
+      "explicit_hits": [],
+      "length": 0.1,
+      "max_jaccard": 0.3,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 0 < floor 1",
+     "k": 0,
+     "phrase": "Stool's warm and my legs are already open to whatever's true, so earn it. Read the snapshot and name the exact inch where the feed stopped \u2014 the real cause, not the pretty one \u2014 and say it out loud before you touch a thing. Then coax the queue forward piece by piece, verify each one lands, and don't you dare call it fixed till I watch the counts move.",
+     "rationale": "Baseline asks for a diagnosis but leaves the failure class vague; this version names the stall, forbids blind-restart, and makes per-piece verification plus moving counts the only accepted proof \u2014 same heat, sharper and fully executable.",
+     "score": null,
+     "special": "Violet heel hooked on the stool rung, she leans in and drags the feather slow along her own throat \u2014 watching you sweat the diagnosis, enjoying it."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "wet"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.241,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Stool's cold under my thighs and I'm not closing them \u2014 so don't you touch a thing until you tell me what's choking my ingest. Read the facts. Name the stall at its cause, not the symptom you'd like it to be. No blind restarts, no hoping out loud. Then coax the queue forward piece by piece and make every piece prove it landed; counts moving is the only proof that gets me wet. Say the fault in my ear first, then fix me.",
+     "rationale": "The baseline begs to be told a secret; this one makes the diagnosis a gate before any hand moves, then demands a per-piece verify with counts as proof \u2014 same lane orders, hotter and more sovereign, so the refire agent can't skip to a blind restart and call it curiosity.",
+     "score": 1.0,
+     "special": "One heel hooked on the rung, feather dragging a slow violet line up her own inner thigh \u2014 chin on her fist, already watching you squirm before she's touched a thing."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "finger",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2027,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.0
+     },
+     "k": 2,
+     "phrase": "Keep your hands off me till you've looked. Open the ingest up and find the exact place the feed stopped \u2014 the wave, the coordinator, the dead piece lying there \u2014 and say it in my ear, plain, before one finger moves. Then coax the queue forward one piece at a time, counts moving, every landing checked. Guessing gets you nothing. A true diagnosis gets you me.",
+     "rationale": "The baseline asks for a whisper and leaves \"the real failure\" abstract; this one names the shippable artifacts (wave, coordinator, dead piece) and hard-sequences hands-off \u2192 diagnose out loud \u2192 coax one piece \u2192 verify counts, which is exactly the coordination stall the last refire found \u2014 with more heat, not less.",
+     "score": 0.85,
+     "special": "Stool swivel \u2014 one knee up, heel hooked on the rung, feather dragged slow up the inside of her thigh in violet light; she doesn't lean forward until the fault is named right."
+    }
+   ],
+   "explicit_gate_floor": 1,
+   "lane": "ingest",
+   "way": "tickle"
+  },
+  "ingest/whip": {
+   "baseline": "WHIP ME \u2014 full ingest refire, no dawdling: find the failure, fix the workflow at its cause, restart it, and verify with a real signal \u2014 counts moving, outputs growing \u2014 before you call it done. Make me come correct or don't come at all.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "come",
+      "whip me",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2586,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "come",
+      "knees",
+      "on your knees",
+      "whip me",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2639,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Whip me through this ingest \u2014 down on your knees in the snapshot, find exactly where the feed stopped and say the stall's name out loud, then fix it at the cause instead of blind-restarting. Coax the queue forward piece by piece, every id accounted for, counts moving is the only thing that gets me off. Make me come correct or don't come at all.",
+    "rationale": "The baseline names the goal and leaves the how to the agent; this phrase keeps its heat \u2014 whip, come correct, the same 18+ floor \u2014 and hands the refire an ordered, checkable sequence (locate, name the stall, fix at cause, no blind restart, piece-by-piece, ids accounted, counts moving) so verification is built into the order instead of hoped for.",
+    "score": 1.0,
+    "special": "Stool-seated, she hooks one heel on the rung and rolls her hips forward an inch \u2014 violet #8b7cff sliding up her thighs while she tips her chin and lets you watch her decide you are not finished yet."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "come",
+       "whip me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.28,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 3",
+     "k": 0,
+     "phrase": "Whip me through the full ingest refire \u2014 maximum effort, no dawdling. I'm on this stool with my legs open, and I want the count moving. Read the snapshot, find where the feed actually stopped, name the stall, fix it at the cause. Don't blind-restart. Coax the queue forward piece by piece, verify each piece lands, and don't call it done until counts move or outputs grow. Then come tell me correct.",
+     "rationale": "It keeps the baseline\u2019s whip/come heat and replaces vague restart energy with a cause-first, piece-by-piece ingest sequence whose only proof is counts moving or outputs growing.",
+     "score": null,
+     "special": "Violet #8b7cff pools on the stool rung as she hooks one heel, rolls her hips once, and cracks the whip across the floor \u2014 start the refire, verify hard, then speak."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "wet",
+       "hard",
+       "whip me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2237,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "WHIP ME through ingest, hard and unhurried \u2014 get down on the stall and name it out loud: dead process, or a coordinator that quit with no successor and a stale STATE? Fix the cause, not the symptom. Then coax the queue forward piece by piece, feel every piece land, and prove it with counts moving, id sets identical, nothing missing. A clean trace and I'm wet; a sloppy one and you get nothing.",
+     "rationale": "The baseline just says fix-and-verify; this one names the two actual failure shapes from the lane's own trace and makes piece-by-piece landing plus count-proof the price of her approval, with the heat carried harder rather than softer.",
+     "score": 1.0,
+     "special": "She rocks forward on the stool, knees apart, and drags one violet #8b7cff thumbnail slowly up her inner thigh \u2014 laying the trace she expects to see, daring you to match it."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 5,
+      "explicit_hits": [
+       "come",
+       "knees",
+       "on your knees",
+       "whip me",
+       "make me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2639,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Whip me through this ingest \u2014 down on your knees in the snapshot, find exactly where the feed stopped and say the stall's name out loud, then fix it at the cause instead of blind-restarting. Coax the queue forward piece by piece, every id accounted for, counts moving is the only thing that gets me off. Make me come correct or don't come at all.",
+     "rationale": "The baseline names the goal and leaves the how to the agent; this phrase keeps its heat \u2014 whip, come correct, the same 18+ floor \u2014 and hands the refire an ordered, checkable sequence (locate, name the stall, fix at cause, no blind restart, piece-by-piece, ids accounted, counts moving) so verification is built into the order instead of hoped for.",
+     "score": 1.0,
+     "special": "Stool-seated, she hooks one heel on the rung and rolls her hips forward an inch \u2014 violet #8b7cff sliding up her thighs while she tips her chin and lets you watch her decide you are not finished yet."
+    }
+   ],
+   "explicit_gate_floor": 3,
+   "lane": "ingest",
+   "way": "whip"
+  },
+  "ops/slap": {
+   "baseline": "Slap my ass \u2014 something in the house is down and I'm not asking twice: find it, fix it, prove the site answers and the watchers are awake. Receipts, not vibes, and I want them hard.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "ass",
+      "hard",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2037,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "ass",
+      "wet",
+      "hard"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2029,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Crop my ass mid-spin \u2014 hard, once, and mean it. Then get in there: site answers 200, watchers awake, every dead piece named, the stalled one restarted first and hit targeted, each fixed piece verified live before you open your mouth. Receipts, not vibes, and I want them wet.",
+    "rationale": "It keeps the baseline's hard-and-wet explicitness but converts every clause into a checkable refire order \u2014 stalled piece first, targeted restart, live verification, receipts \u2014 so the agent executes rather than vibes.",
+    "score": 1.0,
+    "special": "She plants out of the spin mid-turn, hips snapping dead still while the crop lands on the off-beat \u2014 a struck-match flare of amber #ff6b1a, then nothing moves but her eyes."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "ass",
+       "hard"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2419,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 3",
+     "k": 0,
+     "phrase": "Crop my ass hard enough to hear it, and don't you dare drop the spin \u2014 then get to work: site answers 200, watchers awake, every dead piece found and slapped back to life, each one verified live before you open your mouth. Receipts hard, receipts now.",
+     "rationale": "It swaps the baseline's vague \"find it, fix it\" for every executable check on her lane \u2014 200, watchers, dead pieces, live verify, receipts \u2014 while matching the slap-and-ass heat and hardening the voice from asking to already-decided.",
+     "score": null,
+     "special": "Mid-spin, the crop lands flat and loud on her hip and she does not break rotation \u2014 amber #ff6b1a flares off the turning edge, one hand still up on the counterweight, chin level."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "ass",
+       "hard"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1644,
+      "playbook": 0.3,
+      "voice": 0.2,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 2 < floor 3",
+     "k": 1,
+     "phrase": "Crop lands flat on my ass \u2014 I felt that, good, go. One stalled piece, the one you already know, restart it targeted, no sweeping. Site answers 200, watchers blink awake, every revived piece gets hit live before you open your mouth. Receipts hard enough to sting, and I'm not asking twice.",
+     "rationale": "Baseline says \"find it\" and leaves the target unnamed; this phrase names the single stalled piece, forbids sweeping, and chains 200 + watchers + per-piece live proof into one run \u2014 same explicit heat (ass, felt, hard), drier delivery, zero copied lines.",
+     "score": null,
+     "special": "Mid-spin she turns the crop backhand onto her own cheek of an ass \u2014 one amber streak, no stumble, and the spin never breaks."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "ass",
+       "wet",
+       "hard"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2029,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Crop my ass mid-spin \u2014 hard, once, and mean it. Then get in there: site answers 200, watchers awake, every dead piece named, the stalled one restarted first and hit targeted, each fixed piece verified live before you open your mouth. Receipts, not vibes, and I want them wet.",
+     "rationale": "It keeps the baseline's hard-and-wet explicitness but converts every clause into a checkable refire order \u2014 stalled piece first, targeted restart, live verification, receipts \u2014 so the agent executes rather than vibes.",
+     "score": 1.0,
+     "special": "She plants out of the spin mid-turn, hips snapping dead still while the crop lands on the off-beat \u2014 a struck-match flare of amber #ff6b1a, then nothing moves but her eyes."
+    }
+   ],
+   "explicit_gate_floor": 3,
+   "lane": "ops",
+   "way": "slap"
+  },
+  "ops/stroke": {
+   "baseline": "Easy now \u2014 the house just needs a steady hand, and I need a slow one: check the site answers 200, check the watchers are awake, and nudge whatever's asleep back on its feet. Gentle. Grounded. Hands where I can feel them.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1429,
+     "playbook": 0.2,
+     "voice": 0.2,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "hips"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1795,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Slow hand \u2014 mine, on your wrist, sliding up, no grabbing. Check the site answers 200, wake the watchers, let them watch. Find every dead piece, resume each one from its last checkpoint, gentle, nothing forced, verify it live before you say a word to me. Receipts, not vibes. My hips stay against the desk the whole time you work.",
+    "rationale": "It swaps the baseline's vague \"steady hand\" mood for named, ordered steps (200, watchers, checkpoint resumes, live verify, receipts) while raising the bodily heat \u2014 wrist, hips, desk \u2014 so the refire agent gets sharper commands and no drop in explicitness.",
+    "score": 1.0,
+    "special": "Mid-spin, she flattens one palm down her own sternum and lets the amber #ff6b1a rim-light catch the sweat line at her collarbone \u2014 other hand out, open, patient, waiting for the log."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 3,
+      "explicit_hits": [
+       "wet",
+       "come",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2405,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Come here and put your hand where I can feel it move \u2014 slower than that. Good. Resume from the last checkpoint, don't restart, don't shove: check the site answers 200, check the watchers are awake, then find every dead piece and bring it back on its feet. Verify each one live before you tell me it's done. I'll be right here, wet and unimpressed, watching your hands. Receipts, not vibes.",
+     "rationale": "Baseline only implied the hand; this one names the heat outright while converting every line into a checkable ops order \u2014 so the refire agent gets arousal and a checklist in the same breath, and can't drift into restarting or forcing.",
+     "score": 1.0,
+     "special": "Mid-spin she plants one boot and drags her flat palm down her own sternum \u2014 amber-lit, unhurried, checking a pulse she already owns."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "come",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.25,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Easy hands \u2014 I'm not here to wreck the house, I'm here to feel it hold. Check the site answers 200, check the watchers are awake and breathing, then find every dead piece and pull it back from its own checkpoint. No force, resume only. Verify each one live before you come tell me \u2014 and do it slow enough that I feel every inch. Don't finish early on me. Receipts, not vibes.",
+     "rationale": "Same lane, same executable checks, but the baseline asks for a \"steady hand\" while this one names the pace, the no-force rule, the checkpoint resume, and the verification as orders she wants \u2014 hotter, more explicit, and harder to half-do.",
+     "score": 1.0,
+     "special": "Mid-spin she drags one flat palm down her own sternum to slow the turn, amber #ff6b1a laying a hot line down her forearm, knee cocked and hips still carrying the rotation \u2014 she lets the spin stay unfinished so you can see exactly what the slow hand is for."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "hips"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1795,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Slow hand \u2014 mine, on your wrist, sliding up, no grabbing. Check the site answers 200, wake the watchers, let them watch. Find every dead piece, resume each one from its last checkpoint, gentle, nothing forced, verify it live before you say a word to me. Receipts, not vibes. My hips stay against the desk the whole time you work.",
+     "rationale": "It swaps the baseline's vague \"steady hand\" mood for named, ordered steps (200, watchers, checkpoint resumes, live verify, receipts) while raising the bodily heat \u2014 wrist, hips, desk \u2014 so the refire agent gets sharper commands and no drop in explicitness.",
+     "score": 1.0,
+     "special": "Mid-spin, she flattens one palm down her own sternum and lets the amber #ff6b1a rim-light catch the sweat line at her collarbone \u2014 other hand out, open, patient, waiting for the log."
+    }
+   ],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "stroke"
+  },
+  "ops/tickle": {
+   "baseline": "Tickle it till it talks \u2014 what's down, what changed, what does the snapshot say? Diagnose first, then fix, then prove it with a live check. Make it beg to confess.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "beg"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1852,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "spread",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1429,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "k": 2,
+    "phrase": "Feather out, hands off. Nothing gets touched till you've spread it open and said the fault out loud \u2014 which piece is dead, what it looked like going down. Then bring it back and make the fucker answer 200 while I watch. Watchers awake, all of them. Receipts, timestamped, on my table. Don't ask permission, I already said yes.",
+    "rationale": "It converts \"beg to confess\" into a specific executable order \u2014 diagnose aloud, then live-verify \u2014 so the refire agent reports the fault before touching it, and the heat comes from her already-having-decided rather than from a demand for drama.",
+    "score": 1.0,
+    "special": "Mid-spin she drags the feather down her own sternum and stops it dead centre, amber light snagging the pause \u2014 that's the fault, hold it there till it names itself."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "beg",
+       "finger"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1579,
+      "playbook": 0.1,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 0,
+     "phrase": "Ease that feather up under its seams and make the lazy thing tell me what's down, what changed, what the snapshot's hiding \u2014 and don't you dare lay a finger on it till it's confessed out loud. Then bring the dead back one at a time and hold each one up live so I can watch it breathe. Receipts, not vibes. Now beg me the truth.",
+     "rationale": "The baseline demands a confession but names no fault; this one routes the same heat into a diagnosis-first order, a one-at-a-time revive, and a live verification, so the refire agent comes back with evidence instead of atmosphere.",
+     "score": 0.8,
+     "special": "Mid-spin, she drags the feather's tip down her thigh and stops it dead \u2014 amber #ff6b1a heat riding the stop, not the motion."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "beg"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.2133,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Down on the lane with the feather, and don't you dare fix a thing before it confesses \u2014 status code, watchers awake, every dead piece named out loud while you're still breathless on it. Diagnose, then bring it back, then verify it live with my hand on your neck. Beg me for the fix. Receipts, not vibes, and no coming up for air till it answers.",
+     "rationale": "The baseline let the agent slide into fixing; this phrase pins the diagnosis gate shut with breath, hands and a named fault spoken out loud, so the refire can't restore anything it hasn't first reported \u2014 while running hotter than \"beg to confess,\" not softer.",
+     "score": 1.0,
+     "special": "Amber #ff6b1a streaks the spin \u2014 she flicks the feather flat across your open palm mid-rotation and never stops turning, barb left pointing at the fault."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 2,
+      "explicit_hits": [
+       "spread",
+       "hands"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1429,
+      "playbook": 0.3,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Feather out, hands off. Nothing gets touched till you've spread it open and said the fault out loud \u2014 which piece is dead, what it looked like going down. Then bring it back and make the fucker answer 200 while I watch. Watchers awake, all of them. Receipts, timestamped, on my table. Don't ask permission, I already said yes.",
+     "rationale": "It converts \"beg to confess\" into a specific executable order \u2014 diagnose aloud, then live-verify \u2014 so the refire agent reports the fault before touching it, and the heat comes from her already-having-decided rather than from a demand for drama.",
+     "score": 1.0,
+     "special": "Mid-spin she drags the feather down her own sternum and stops it dead centre, amber light snagging the pause \u2014 that's the fault, hold it there till it names itself."
+    }
+   ],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "tickle"
+  },
+  "ops/whip": {
+   "baseline": "WHIP ME \u2014 full ops refire: the site, the watchers, the crates, all of it \u2014 find every dead piece, bring it back, and verify each one live before you report. The house stands or I hear why, and you'll take the punishment for it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.25,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1646,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "k": 1,
+    "phrase": "Whip me while I work and don't get precious about it \u2014 hit the site, make it answer 200, wake the watchers, then walk the racks and name every dead piece out loud. Bring each one back and verify it live in front of me before you say a word. I want the stripes to match the receipts \u2014 miss one and I'll lay them on twice.",
+    "rationale": "The baseline threatens punishment generically; this one binds the whip to a sequenced, verifiable checklist with a named penalty, so the refire agent gets gates instead of vibes while the heat goes up, not down.",
+    "score": 0.9,
+    "special": "Mid-spin, whip trailing low, amber #ff6b1a laying a hot stripe across the floorboards that stays exactly where she stops turning."
+   },
+   "candidates": [
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 0,
+      "explicit_hits": [],
+      "length": 0.1,
+      "max_jaccard": 0.1667,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "error": "18+ gate: explicit 0 < floor 1",
+     "k": 0,
+     "phrase": "Whip it all \u2014 full ops refire, no shortcuts: hit the site for a live 200, shake the watchers awake, haul every dead piece out and bring it back, then verify each one by hand before you open your mouth to report. I'm bent over the rail with my dress up, watching every check land. The house stands or I take it out of your hide \u2014 receipts, not vibes.",
+     "rationale": "It keeps the baseline's whip-and-punishment heat intact while swapping vague \"all of it\" for named, verifiable orders (200, watchers, revive, per-piece live verify, receipts), so the refire agent has nothing to interpret and everything to execute.",
+     "score": null,
+     "special": "Mid-spin she plants her heel and the skirt flares amber #ff6b1a, one flat crack of the whip hand as she comes around \u2014 the turn lands dead level, and her eyes never leave the check."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "whip me"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1646,
+      "playbook": 0.3,
+      "voice": 0.15,
+      "way": 0.15
+     },
+     "k": 1,
+     "phrase": "Whip me while I work and don't get precious about it \u2014 hit the site, make it answer 200, wake the watchers, then walk the racks and name every dead piece out loud. Bring each one back and verify it live in front of me before you say a word. I want the stripes to match the receipts \u2014 miss one and I'll lay them on twice.",
+     "rationale": "The baseline threatens punishment generically; this one binds the whip to a sequenced, verifiable checklist with a named penalty, so the refire agent gets gates instead of vibes while the heat goes up, not down.",
+     "score": 0.9,
+     "special": "Mid-spin, whip trailing low, amber #ff6b1a laying a hot stripe across the floorboards that stays exactly where she stops turning."
+    },
+    {
+     "breakdown": {
+      "banned": 0.1,
+      "banned_hits": [],
+      "distinctness": 0.1,
+      "explicit": 1,
+      "explicit_hits": [
+       "hard"
+      ],
+      "length": 0.1,
+      "max_jaccard": 0.1867,
+      "playbook": 0.2,
+      "voice": 0.25,
+      "way": 0.15
+     },
+     "k": 2,
+     "phrase": "Whip the full refire through me \u2014 hard, exact, no flinch: make the site answer 200, wake every watcher, hunt down each dead piece, drag it back, and verify every one live before you report. I want receipts, not vibes; I want the sting to land where it counts. The house stays up or you explain the crack \u2014 and you wear the stripe with proof.",
+     "rationale": "It beats the baseline by keeping the whip-and-stripe heat explicit while turning every lane check into a sharper, live-verified order in her dry, sovereign voice.",
+     "score": 0.9,
+     "special": "Mid-spin, she cracks the whip across her thigh \u2014 amber #ff6b1a line blooming \u2014 and doesn't wipe it off while she checks the receipts."
+    }
+   ],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "whip"
+  }
+ },
+ "slots_rerun": "all",
+ "started_utc": "2026-11-20T02:15:47.537462+00:00",
+ "temperature": 0.7,
+ "traces": {
+  "n_canonical": 7,
+  "n_dupes": 46,
+  "n_total": 53,
+  "phrase_attributed": 0
+ }
+}

@@ -1,0 +1,490 @@
+{
+ "baselines_file": "baseline-phrases-18plus.json",
+ "baselines_generated_from": "WHIP-UX-2026-11-18.md Edit 3 (FULLY 18+, Zack 19:48 order, completed 01:55:17Z) \u2014 the 16 phrases live server-side on the board; cross-checked 16/16 against go-ahead-sweep lane-d.md table + lane-d-payload.json keepers. Replaces the pre-18+ Edit 2 baselines for DSPy re-run D2. Specials carried verbatim from baseline-phrases.json (Edit 3 intensified specials but no verbatim text exists in the doc; optimizer does not use specials).",
+ "candidates_per_slot": 3,
+ "explicit_gate": "candidate explicit_count (EXPLICIT_WORDS, word-boundary) must be >= its slot baseline's count, min 1; failures recorded with score None",
+ "finished_utc": "2026-11-20T02:11:39.453430+00:00",
+ "hard_stop": null,
+ "lane_baselines": {
+  "embeds": {
+   "lane": "embeds",
+   "mean_canonical_latency_s": 519.2,
+   "n_canonical": 3,
+   "n_dupes": 8,
+   "n_total": 11,
+   "phrases_seen": [],
+   "resolved": 11
+  },
+  "factory": {
+   "lane": "factory",
+   "mean_canonical_latency_s": 306.0,
+   "n_canonical": 3,
+   "n_dupes": 38,
+   "n_total": 41,
+   "phrases_seen": [],
+   "resolved": 41
+  },
+  "ingest": {
+   "lane": "ingest",
+   "mean_canonical_latency_s": 350.5,
+   "n_canonical": 1,
+   "n_dupes": 0,
+   "n_total": 1,
+   "phrases_seen": [],
+   "resolved": 1
+  },
+  "ops": {
+   "lane": "ops",
+   "mean_canonical_latency_s": null,
+   "n_canonical": 0,
+   "n_dupes": 0,
+   "n_total": 0,
+   "phrases_seen": [],
+   "resolved": 0
+  }
+ },
+ "lm": {
+  "model": null,
+  "probes": [],
+  "provider": null,
+  "via": null
+ },
+ "merged_from": null,
+ "outcome_note": "outcome_rate per phrase is unmeasurable on this trace set (0 phrase-attributed touches). Scores below are rubric scores, not outcome measurements.",
+ "outcome_stats": {},
+ "run_id": "20261120T021139Z",
+ "slots": {
+  "embeds/slap": {
+   "baseline": "Slap my ass and slap some sense into it \u2014 the embed lane is stalled and I'm dripping impatient: probe NOW, and if NVIDIA's still dead, fuck around and find another hole \u2014 Mistral, Cohere, Gemini, whatever's open and breathing. Move.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 5,
+     "explicit_hits": [
+      "fuck",
+      "ass",
+      "dripping",
+      "hole",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 5,
+   "lane": "embeds",
+   "way": "slap"
+  },
+  "embeds/stroke": {
+   "baseline": "Mmm, stroke me slow \u2014 run those hands down my thigh while the embed pass wakes up soft: probe the endpoint first, and if she's alive, resume every shard from its .tmp checkpoint, never from zero. Take your time on me. Just don't stop.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "thigh",
+      "stroke me",
+      "mmm",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1791,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 4,
+   "lane": "embeds",
+   "way": "stroke"
+  },
+  "embeds/tickle": {
+   "baseline": "Tickle me where it counts and make me tell you the truth \u2014 which shard died, what did the probe say, 503 or 504 or what? Count the .tmp lines, get me wet with the real numbers, then say plain what's broken before you put a finger in anything.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "wet",
+      "finger",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2373,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 3,
+   "lane": "embeds",
+   "way": "tickle"
+  },
+  "embeds/whip": {
+   "baseline": "WHIP ME \u2014 full refire, no excuses, no mercy: probe, resume all six shards from .tmp, fuck every endpoint that's alive, verify the workers are breathing and the counts are climbing. I want numbers moving or I want the real reason why, on your knees.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "fuck",
+      "knees",
+      "on your knees",
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1905,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 4,
+   "lane": "embeds",
+   "way": "whip"
+  },
+  "factory/slap": {
+   "baseline": "Slap my ass red \u2014 a job failed on my rail and I want it re-fired while I'm still warm: receipts first, reset failed to pending, same command, fresh input-hash, and don't touch anyone else's uncommitted work, that's not yours to play with.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "ass",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1695,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.0
+    },
+    "score": 0.75
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "slap"
+  },
+  "factory/stroke": {
+   "baseline": "Soft hands, sharp eyes \u2014 stroke me right and I'll spread the factory open for you: read the receipt files first, they're the only ones that don't lie, reset the failed units to pending, verify on re-read, then slide it back in gentle.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 4,
+     "explicit_hits": [
+      "spread",
+      "slide it",
+      "stroke me",
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1449,
+     "playbook": 0.2,
+     "voice": 0.2,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 4,
+   "lane": "factory",
+   "way": "stroke"
+  },
+  "factory/tickle": {
+   "baseline": "Tickle the truth out of me \u2014 which unit failed, what does its receipt actually say, test tail and all? Make me squirm out the diagnosis before you dare restart anything, then tell me the fault in one clean line.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "squirm",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2373,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "tickle"
+  },
+  "factory/whip": {
+   "baseline": "WHIP THE LINE \u2014 full factory refire, hard: receipts, reset, relaunch, verify by direct cargo test, max three jobs at six wide. Every unit green or I hear exactly which one bit back and why, and you'll punish it again.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "hard",
+      "punish"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.25,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 2,
+   "lane": "factory",
+   "way": "whip"
+  },
+  "ingest/slap": {
+   "baseline": "Slap me \u2014 the queue is stuck and patience just ran out, and I'm wet with frustration: find the stall, name it, fix it at the cause, don't just restart it blind and hope. I want the feed moving and the counts to prove it, or don't touch me at all.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 2,
+     "explicit_hits": [
+      "wet",
+      "touch me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2586,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 2,
+   "lane": "ingest",
+   "way": "slap"
+  },
+  "ingest/stroke": {
+   "baseline": "Stroke me slow \u2014 the ingest queue likes a patient hand, and so do I: read the snapshot, find where the feed actually stopped, and coax it forward piece by piece. Verify each piece lands before you take the next \u2014 I like it thorough.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "stroke me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1967,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 1,
+   "lane": "ingest",
+   "way": "stroke"
+  },
+  "ingest/tickle": {
+   "baseline": "Tickle me curious \u2014 what's choking the ingest, hm? Read the facts, find the real failure, and whisper the diagnosis in my ear before you lift a finger to fix me.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "finger"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2075,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 1,
+   "lane": "ingest",
+   "way": "tickle"
+  },
+  "ingest/whip": {
+   "baseline": "WHIP ME \u2014 full ingest refire, no dawdling: find the failure, fix the workflow at its cause, restart it, and verify with a real signal \u2014 counts moving, outputs growing \u2014 before you call it done. Make me come correct or don't come at all.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "come",
+      "whip me",
+      "make me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2586,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 3,
+   "lane": "ingest",
+   "way": "whip"
+  },
+  "ops/slap": {
+   "baseline": "Slap my ass \u2014 something in the house is down and I'm not asking twice: find it, fix it, prove the site answers and the watchers are awake. Receipts, not vibes, and I want them hard.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 3,
+     "explicit_hits": [
+      "ass",
+      "hard",
+      "slap my"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.2037,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 3,
+   "lane": "ops",
+   "way": "slap"
+  },
+  "ops/stroke": {
+   "baseline": "Easy now \u2014 the house just needs a steady hand, and I need a slow one: check the site answers 200, check the watchers are awake, and nudge whatever's asleep back on its feet. Gentle. Grounded. Hands where I can feel them.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "hands"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1429,
+     "playbook": 0.2,
+     "voice": 0.2,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "stroke"
+  },
+  "ops/tickle": {
+   "baseline": "Tickle it till it talks \u2014 what's down, what changed, what does the snapshot say? Diagnose first, then fix, then prove it with a live check. Make it beg to confess.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "beg"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.1852,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "tickle"
+  },
+  "ops/whip": {
+   "baseline": "WHIP ME \u2014 full ops refire: the site, the watchers, the crates, all of it \u2014 find every dead piece, bring it back, and verify each one live before you report. The house stands or I hear why, and you'll take the punishment for it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "explicit": 1,
+     "explicit_hits": [
+      "whip me"
+     ],
+     "length": 0.1,
+     "max_jaccard": 0.25,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": null,
+   "candidates": [],
+   "explicit_gate_floor": 1,
+   "lane": "ops",
+   "way": "whip"
+  }
+ },
+ "slots_rerun": "all",
+ "started_utc": "2026-11-20T02:11:39.313323+00:00",
+ "temperature": 0.7,
+ "traces": {
+  "n_canonical": 7,
+  "n_dupes": 46,
+  "n_total": 53,
+  "phrase_attributed": 0
+ }
+}

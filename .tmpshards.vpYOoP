@@ -1,0 +1,24 @@
+{
+  "shard": 0,
+  "lines": 41562,
+  "mtime_epoch": 1795146837,
+  "mtime_utc": "2026-11-20T03:53:57Z"
+}
+{
+  "shard": 1,
+  "lines": 29110,
+  "mtime_epoch": 1795145829,
+  "mtime_utc": "2026-11-20T03:37:09Z"
+}
+{
+  "shard": 2,
+  "lines": 32487,
+  "mtime_epoch": 1795146070,
+  "mtime_utc": "2026-11-20T03:41:10Z"
+}
+{
+  "shard": 3,
+  "lines": 26789,
+  "mtime_epoch": 1795145457,
+  "mtime_utc": "2026-11-20T03:30:57Z"
+}

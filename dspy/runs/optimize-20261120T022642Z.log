@@ -1,0 +1,3 @@
+run 20261120T022654Z: 16/16 slots with a best candidate, 10/16 beat baseline on rubric
+candidates: /home/hatch/workspace/cancan-broads/dspy/runs/candidates-20261120T022654Z.json
+report: /home/hatch/workspace/cancan-broads/dspy/runs/report-20261120T022654Z.md

@@ -1,0 +1,382 @@
+{
+ "candidates_per_slot": 3,
+ "finished_utc": "2026-11-19T01:55:26.262553+00:00",
+ "hard_stop": null,
+ "lane_baselines": {
+  "embeds": {
+   "lane": "embeds",
+   "mean_canonical_latency_s": 519.2,
+   "n_canonical": 3,
+   "n_dupes": 8,
+   "n_total": 11,
+   "phrases_seen": [],
+   "resolved": 11
+  },
+  "factory": {
+   "lane": "factory",
+   "mean_canonical_latency_s": 306.0,
+   "n_canonical": 3,
+   "n_dupes": 38,
+   "n_total": 41,
+   "phrases_seen": [],
+   "resolved": 41
+  },
+  "ingest": {
+   "lane": "ingest",
+   "mean_canonical_latency_s": 350.5,
+   "n_canonical": 1,
+   "n_dupes": 0,
+   "n_total": 1,
+   "phrases_seen": [],
+   "resolved": 1
+  },
+  "ops": {
+   "lane": "ops",
+   "mean_canonical_latency_s": null,
+   "n_canonical": 0,
+   "n_dupes": 0,
+   "n_total": 0,
+   "phrases_seen": [],
+   "resolved": 0
+  }
+ },
+ "lm": {
+  "model": null,
+  "probes": [],
+  "provider": null,
+  "via": null
+ },
+ "outcome_note": "outcome_rate per phrase is unmeasurable on this trace set (0 phrase-attributed touches). Scores below are rubric scores, not outcome measurements.",
+ "outcome_stats": {},
+ "run_id": "20261119T015526Z",
+ "slots": {
+  "embeds/slap": {
+   "baseline": "Slap some sense into it \u2014 the embed lane is stalled and I'm not waiting: probe NOW, and if NVIDIA's still dead, route around to Mistral, Cohere, Gemini, whatever's breathing. Move.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1556,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "embeds",
+   "way": "slap"
+  },
+  "embeds/stroke": {
+   "baseline": "Mmm, gentle hands \u2014 wake the embed pass soft: probe the endpoint first, and if she's alive, resume every shard from its .tmp checkpoint, never from zero. Slow is fine. Stopped is not.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1698,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "embeds",
+   "way": "stroke"
+  },
+  "embeds/tickle": {
+   "baseline": "Tickle me and tell me the truth \u2014 which shard died, what did the probe say, 503 or 504 or what? Diagnose it, count the .tmp lines, then say plain what's broken before you touch anything.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2917,
+     "playbook": 0.2,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "embeds",
+   "way": "tickle"
+  },
+  "embeds/whip": {
+   "baseline": "WHIP IT \u2014 full refire, no excuses: probe, resume all six shards from .tmp, try every endpoint alive, verify the workers are breathing and the counts are climbing. I want numbers moving or I want the real reason why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2308,
+     "playbook": 0.3,
+     "voice": 0.25,
+     "way": 0.15
+    },
+    "score": 1.0
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "embeds",
+   "way": "whip"
+  },
+  "factory/slap": {
+   "baseline": "Slap it awake \u2014 a job failed on my rail and I want it re-fired: receipts first, reset failed to pending, same command, fresh input-hash, and don't touch anyone else's uncommitted work.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1569,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "factory",
+   "way": "slap"
+  },
+  "factory/stroke": {
+   "baseline": "Soft hands, sharp eyes \u2014 coax the factory back: read the receipt files first, they're the only ones that don't lie, reset the failed units to pending, verify on re-read, then relaunch gentle.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1569,
+     "playbook": 0.3,
+     "voice": 0.1,
+     "way": 0.15
+    },
+    "score": 0.85
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "factory",
+   "way": "stroke"
+  },
+  "factory/tickle": {
+   "baseline": "Tickle the truth out of it \u2014 which unit failed, what does its receipt actually say, test tail and all? Diagnose before you dare restart anything, then tell me the fault in one clean line.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2917,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "factory",
+   "way": "tickle"
+  },
+  "factory/whip": {
+   "baseline": "WHIP THE LINE \u2014 full factory refire: receipts, reset, relaunch, verify by direct cargo test, max three jobs at six wide. Every unit green or I hear exactly which one bit back and why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2549,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "factory",
+   "way": "whip"
+  },
+  "ingest/slap": {
+   "baseline": "Slap \u2014 the queue is stuck and patience just ran out: find the stall, name it, fix it at the cause, don't just restart it blind and hope. I want the feed moving and the counts to prove it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2041,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ingest",
+   "way": "slap"
+  },
+  "ingest/stroke": {
+   "baseline": "Stroke slow \u2014 the ingest queue likes a patient hand: read the snapshot, find where the feed actually stopped, and coax it forward piece by piece. Verify each piece lands before you take the next.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1765,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ingest",
+   "way": "stroke"
+  },
+  "ingest/tickle": {
+   "baseline": "Tickle me curious \u2014 what's choking the ingest, hm? Read the facts, find the real failure, and whisper me the diagnosis before you lift a finger to fix it.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2273,
+     "playbook": 0.1,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.7
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ingest",
+   "way": "tickle"
+  },
+  "ingest/whip": {
+   "baseline": "WHIP \u2014 full ingest refire, no dawdling: find the failure, fix the workflow at its cause, restart it, and verify with a real signal \u2014 counts moving, outputs growing \u2014 before you call it done.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2273,
+     "playbook": 0.1,
+     "voice": 0.05,
+     "way": 0.15
+    },
+    "score": 0.6
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ingest",
+   "way": "whip"
+  },
+  "ops/slap": {
+   "baseline": "Slap \u2014 something in the house is down and I'm not asking twice: find it, fix it, prove the site answers and the watchers are awake. Receipts, not vibes.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1818,
+     "playbook": 0.3,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.9
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ops",
+   "way": "slap"
+  },
+  "ops/stroke": {
+   "baseline": "Easy now \u2014 the house just needs a steady hand: check the site answers 200, check the watchers are awake, and nudge whatever's asleep back on its feet. Gentle. Grounded.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1667,
+     "playbook": 0.2,
+     "voice": 0.0,
+     "way": 0.15
+    },
+    "score": 0.65
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ops",
+   "way": "stroke"
+  },
+  "ops/tickle": {
+   "baseline": "Tickle it till it talks \u2014 what's down, what changed, what does the snapshot say? Diagnose first, then fix, then prove it with a live check.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.1905,
+     "playbook": 0.1,
+     "voice": 0.05,
+     "way": 0.15
+    },
+    "score": 0.6
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ops",
+   "way": "tickle"
+  },
+  "ops/whip": {
+   "baseline": "WHIP \u2014 full ops refire: the site, the watchers, the crates, all of it \u2014 find every dead piece, bring it back, and verify each one live before you report. The house stands or I hear why.",
+   "baseline_score": {
+    "breakdown": {
+     "banned": 0.1,
+     "banned_hits": [],
+     "distinctness": 0.1,
+     "length": 0.1,
+     "max_jaccard": 0.2549,
+     "playbook": 0.2,
+     "voice": 0.15,
+     "way": 0.15
+    },
+    "score": 0.8
+   },
+   "best": null,
+   "candidates": [],
+   "lane": "ops",
+   "way": "whip"
+  }
+ },
+ "started_utc": "2026-11-19T01:55:26.247868+00:00",
+ "temperature": 0.7,
+ "traces": {
+  "n_canonical": 7,
+  "n_dupes": 46,
+  "n_total": 53,
+  "phrase_attributed": 0
+ }
+}

@@ -1,0 +1,1195 @@
+{
+  "generated_utc": "2026-11-23T20:24:24Z",
+  "generated_cst": "2026-11-23 14:24 CST",
+  "updater": "update-status.sh",
+  "five_tasks": [
+    {
+      "n": 1,
+      "name": "Wire all 122 organelles + test",
+      "status": "done",
+      "evidence": "All 16 wiring jobs done (122 units, 0 failed); phase-a-proof crate present. Adapter proof agent-reported green — parent verification pending."
+    },
+    {
+      "n": 2,
+      "name": "NVIDIA squad: finish ALL true embeds",
+      "status": "in_progress",
+      "evidence": "198388/249381 (79.55%). 2 worker(s) alive."
+    },
+    {
+      "n": 3,
+      "name": "Confirm all done (reconcile + verify + receipts)",
+      "status": "blocked",
+      "evidence": "Waits on Task 2 (embed pass 79.55%)."
+    },
+    {
+      "n": 4,
+      "name": "Lettered tasks: integration programme A–F",
+      "status": "in_progress",
+      "evidence": "Phase E partial (nv-embed Rust done; merge-embeddings crate present: true). Phases B/C/F wait on gates."
+    },
+    {
+      "n": 5,
+      "name": "8-agent batch items",
+      "status": "done",
+      "evidence": "8/8 batch items complete; Drive markdown indexing done (drive_markdown_pending 0, indexed 6754, coverage.json)."
+    }
+  ],
+  "lanes": [
+    {
+      "id": "embeds",
+      "dancer": "haitian",
+      "title": "EMBEDS — NVIDIA squad",
+      "status": "in_progress"
+    },
+    {
+      "id": "factory",
+      "dancer": "caucasian",
+      "title": "FACTORY — organelle factory",
+      "status": "attention"
+    },
+    {
+      "id": "ingest",
+      "dancer": "asian",
+      "title": "INGEST — Ouroboros + Drive",
+      "status": "in_progress"
+    },
+    {
+      "id": "ops",
+      "dancer": "native",
+      "title": "OPS — Tasker, site, goals",
+      "status": "in_progress"
+    }
+  ],
+  "agents": [
+    {
+      "last_activity_age_s": 69,
+      "name": "lucidota-boot-step1",
+      "started": "2026-11-20T02:39:03Z",
+      "status": "running",
+      "task": "LUCIDOTA 10-step boot sequence, Step 1: preserve + snapshot live ground truth"
+    },
+    {
+      "last_activity_age_s": 309,
+      "name": "lucidota-boot-coordinator",
+      "started": "2026-11-20T02:38:15Z",
+      "status": "running",
+      "task": "LUCIDOTA 10-step boot sequence coordinator, steps 1-10 in strict order"
+    },
+    {
+      "last_activity_age_s": 3,
+      "name": "little-people-v2-rebuild",
+      "started": "2026-11-20T02:31:28Z",
+      "status": "running",
+      "task": "Little People v2: tear down v1 quintet and rebuild for real"
+    },
+    {
+      "last_activity_age_s": 5,
+      "name": "chimney-wave-eb-e10",
+      "started": "2026-11-20T02:16:58Z",
+      "status": "running",
+      "task": "CHIMNEY 10/10 Wave E-b lane E10: asset model + declarative automation + E7 sources driver wiring"
+    },
+    {
+      "last_activity_age_s": 5,
+      "name": "chimney-wave-eb-e4",
+      "started": "2026-11-20T02:16:58Z",
+      "status": "running",
+      "task": "CHIMNEY 10/10 Wave E-b lane E4: local cross-encoder reranker"
+    },
+    {
+      "last_activity_age_s": 345,
+      "name": "chimney-wave-eb-e3",
+      "started": "2026-11-20T02:16:58Z",
+      "status": "running",
+      "task": "CHIMNEY 10/10 Wave E-b lane E3: LanceDB vector + hybrid store"
+    },
+    {
+      "last_activity_age_s": 5,
+      "name": "chimney-wave-eb-e8",
+      "started": "2026-11-20T02:16:58Z",
+      "status": "running",
+      "task": "CHIMNEY 10/10 Wave E-b lane E8: virtual environments / view-swap promotion"
+    },
+    {
+      "last_activity_age_s": 1725,
+      "name": "chatgpt-export-login",
+      "started": "2026-11-20T00:53:40Z",
+      "status": "running",
+      "task": "Browser login agent: ChatGPT data export sign-in as maroonedpilot@gmail.com"
+    },
+    {
+      "last_activity_age_s": 6637,
+      "name": "chatgpt-export-download",
+      "started": "2026-11-20T00:53:25Z",
+      "status": "running",
+      "task": "Browser task: download Zack's ChatGPT data export zip"
+    },
+    {
+      "last_activity_age_s": 1629,
+      "name": "chimney-10-10-coordinator",
+      "started": "2026-11-19T07:16:12Z",
+      "status": "running",
+      "task": "CHIMNEY 10/10 all-night coordinator"
+    }
+  ],
+  "agents_fresh": false,
+  "agents_merged_utc": "2026-11-20T02:44:42Z",
+  "agents_note": "merged by the refresh cron agent from subagent.list after this script runs",
+  "embed": {
+    "done": 198388,
+    "target": 249381,
+    "pct": 79.55,
+    "alive_workers": 2,
+    "per_shard": [
+      {
+        "shard": 0,
+        "lines": 41562,
+        "mtime_epoch": 1795146837,
+        "mtime_utc": "2026-11-20T03:53:57Z"
+      },
+      {
+        "shard": 1,
+        "lines": 29110,
+        "mtime_epoch": 1795145829,
+        "mtime_utc": "2026-11-20T03:37:09Z"
+      },
+      {
+        "shard": 2,
+        "lines": 32487,
+        "mtime_epoch": 1795146070,
+        "mtime_utc": "2026-11-20T03:41:10Z"
+      },
+      {
+        "shard": 3,
+        "lines": 26789,
+        "mtime_epoch": 1795145457,
+        "mtime_utc": "2026-11-20T03:30:57Z"
+      },
+      {
+        "shard": 4,
+        "lines": 41561,
+        "mtime_epoch": 1795146875,
+        "mtime_utc": "2026-11-20T03:54:35Z"
+      },
+      {
+        "shard": 5,
+        "lines": 26879,
+        "mtime_epoch": 1795145514,
+        "mtime_utc": "2026-11-20T03:31:54Z"
+      }
+    ],
+    "last_change": "2026-11-20T03:54:35Z",
+    "idle_seconds": 318589,
+    "rate_texts_per_min": 0.00,
+    "followup_lines": 58583
+  },
+  "factory": {
+    "jobs": [
+      {
+        "id": "3hop-linkpred-r2",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "c66e85aaf308"
+      },
+      {
+        "id": "3hop-linkpred",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6aa789738ace"
+      },
+      {
+        "id": "apploop-repair-broken-app-r1-1795179994",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "9d64140ce4ff"
+      },
+      {
+        "id": "apploop-repair-broken-app-r1-1795183066",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "c0d4f5bc75a4"
+      },
+      {
+        "id": "apploop-repair-broken-app-r2-1795181903",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "apploop-u3repair",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e0b90c8a251f"
+      },
+      {
+        "id": "apploop",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "1296a8282626"
+      },
+      {
+        "id": "canon-checker",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "a404f4245582"
+      },
+      {
+        "id": "chimney-e10-assets",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "chimney-e3-lancedb",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e814bcc0dc6e"
+      },
+      {
+        "id": "chimney-e4-rerank",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "64a80b8318f8"
+      },
+      {
+        "id": "chimney-e8-promotion",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "ca1412432d3a"
+      },
+      {
+        "id": "etl-epic",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d8f302f20ca3"
+      },
+      {
+        "id": "etl-phase-1",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "b48a12c329f0"
+      },
+      {
+        "id": "etl-phase-10",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6efe8ab62427"
+      },
+      {
+        "id": "etl-phase-11",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d216d9749862"
+      },
+      {
+        "id": "etl-phase-12",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "dbeea52392b2"
+      },
+      {
+        "id": "etl-phase-13",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e15e4670205a"
+      },
+      {
+        "id": "etl-phase-14",
+        "units_total": 10,
+        "units_done": 10,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4b77922d4251"
+      },
+      {
+        "id": "etl-phase-15",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "9b5aeda033fd"
+      },
+      {
+        "id": "etl-phase-2",
+        "units_total": 11,
+        "units_done": 11,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "ad724d22c36a"
+      },
+      {
+        "id": "etl-phase-3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "8d99f1aeef48"
+      },
+      {
+        "id": "etl-phase-4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "9132dcbd6567"
+      },
+      {
+        "id": "etl-phase-5",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4bc8b0f18eb7"
+      },
+      {
+        "id": "etl-phase-6",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "114dc11bd3bf"
+      },
+      {
+        "id": "etl-phase-7",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "8a21f60a9e4e"
+      },
+      {
+        "id": "etl-phase-8",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "a7e2e4c046d5"
+      },
+      {
+        "id": "etl-phase-9",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "47cfddaaa59a"
+      },
+      {
+        "id": "etl-wire-epic",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "bb6105d6d00d"
+      },
+      {
+        "id": "etl-wire-phase-1",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "1f5b37fb4a95"
+      },
+      {
+        "id": "etl-wire-phase-10",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "7dbff9467fc8"
+      },
+      {
+        "id": "etl-wire-phase-11",
+        "units_total": 9,
+        "units_done": 9,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "eedbec7d53ba"
+      },
+      {
+        "id": "etl-wire-phase-12",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "414dcca65fb7"
+      },
+      {
+        "id": "etl-wire-phase-13",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "211635d3fbb1"
+      },
+      {
+        "id": "etl-wire-phase-14",
+        "units_total": 10,
+        "units_done": 10,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d6115982ed6a"
+      },
+      {
+        "id": "etl-wire-phase-15",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4d70d56bf09d"
+      },
+      {
+        "id": "etl-wire-phase-2",
+        "units_total": 11,
+        "units_done": 11,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "cf8f7a353211"
+      },
+      {
+        "id": "etl-wire-phase-3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6e8027898330"
+      },
+      {
+        "id": "etl-wire-phase-4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "5881f934e052"
+      },
+      {
+        "id": "etl-wire-phase-5",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "3c14df1038ca"
+      },
+      {
+        "id": "etl-wire-phase-6",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "0de66f6be0d3"
+      },
+      {
+        "id": "etl-wire-phase-7",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e45d236c52da"
+      },
+      {
+        "id": "etl-wire-phase-8",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "efa1e9374781"
+      },
+      {
+        "id": "etl-wire-phase-9",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6cd153be60fd"
+      },
+      {
+        "id": "factory-remediator",
+        "units_total": 8,
+        "units_done": 8,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "a6e19aa8da9d"
+      },
+      {
+        "id": "fb1",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e5303ece9462"
+      },
+      {
+        "id": "fb2",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "2c7b39752d99"
+      },
+      {
+        "id": "fb3",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4ada68cbe205"
+      },
+      {
+        "id": "fb4",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d75f996ae2dd"
+      },
+      {
+        "id": "fb5",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "ec591a2aad27"
+      },
+      {
+        "id": "fb6",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "13f3347a6d51"
+      },
+      {
+        "id": "fb7",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "fb4f8f8ce1c4"
+      },
+      {
+        "id": "fb8",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4c67660c33a8"
+      },
+      {
+        "id": "fb9",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "aed8324e7c0a"
+      },
+      {
+        "id": "fed-enforcer",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "2e7ef87f6a97"
+      },
+      {
+        "id": "fed-interop",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "l3-bakeoff",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "acf97a519757"
+      },
+      {
+        "id": "land-rk-composed",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "8ecb1e8d24c1"
+      },
+      {
+        "id": "legallibrary-v2",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "34b6181ace1f"
+      },
+      {
+        "id": "legallibrary",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "69dae8b0968f"
+      },
+      {
+        "id": "losttech-proof",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "eb3dad0f7b37"
+      },
+      {
+        "id": "losttech-w1-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "735ff6e5e7a4"
+      },
+      {
+        "id": "losttech-w1-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d9c7057f4fe9"
+      },
+      {
+        "id": "losttech-w1-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "b8026766571a"
+      },
+      {
+        "id": "losttech-w1-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "losttech-w1-j5",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "3d1dede03044"
+      },
+      {
+        "id": "losttech-w2-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "377976c94e62"
+      },
+      {
+        "id": "losttech-w2-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "3a7b62d84d6e"
+      },
+      {
+        "id": "losttech-w2-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "da3d05e5de49"
+      },
+      {
+        "id": "losttech-w2-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "dd79ca8c2fa0"
+      },
+      {
+        "id": "losttech-w2-j5",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4908c767d2e9"
+      },
+      {
+        "id": "losttech-w3-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "3fc83a7caeaa"
+      },
+      {
+        "id": "losttech-w3-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e6695627dd2f"
+      },
+      {
+        "id": "losttech-w3-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "4c0b5d5b50b9"
+      },
+      {
+        "id": "losttech-w3-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "57c2aeef96e9"
+      },
+      {
+        "id": "losttech-w3-j5",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "losttech-w4-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "2c3434603461"
+      },
+      {
+        "id": "losttech-w4-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "b364841f0768"
+      },
+      {
+        "id": "losttech-w4-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "76e3c7a3e075"
+      },
+      {
+        "id": "losttech-w4-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "877a5ae32ee6"
+      },
+      {
+        "id": "losttech-w4-j5",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d6e50a3346dc"
+      },
+      {
+        "id": "losttech-w5-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "646dc5cad200"
+      },
+      {
+        "id": "losttech-w5-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "224f4e5a5df4"
+      },
+      {
+        "id": "losttech-w5-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "16aa75dfe773"
+      },
+      {
+        "id": "losttech-w5-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "3faa6ce9e54b"
+      },
+      {
+        "id": "losttech-w5-j5",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "0d35c7387610"
+      },
+      {
+        "id": "losttech-w6-j1",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "687580c9e846"
+      },
+      {
+        "id": "losttech-w6-j2",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6e9190939d08"
+      },
+      {
+        "id": "losttech-w6-j3",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e8cee63a1b74"
+      },
+      {
+        "id": "losttech-w6-j4",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "f03fba3515cc"
+      },
+      {
+        "id": "losttech-w6-j5",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "30dc5b131b53"
+      },
+      {
+        "id": "modeltest-ultra550b-r2",
+        "units_total": 1,
+        "units_done": 0,
+        "units_failed": 1,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "modeltest-ultra550b-retest",
+        "units_total": 1,
+        "units_done": 0,
+        "units_failed": 1,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "modeltest-ultra550b-retest2",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "16f0f8f04832"
+      },
+      {
+        "id": "modeltest-ultra550b",
+        "units_total": 1,
+        "units_done": 0,
+        "units_failed": 1,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "oq1-composed-regression",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "edacfcc97a11"
+      },
+      {
+        "id": "oq1-negative-probe",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": null,
+        "plan_hash": null
+      },
+      {
+        "id": "org-probe-r3",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "6d6985c358df"
+      },
+      {
+        "id": "org-probe",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "b4cbfd15569f"
+      },
+      {
+        "id": "p3-interval",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "32292c8083be"
+      },
+      {
+        "id": "p5-composed",
+        "units_total": 5,
+        "units_done": 5,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "7099b6813618"
+      },
+      {
+        "id": "p6v21",
+        "units_total": 7,
+        "units_done": 7,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "27a755d1a852"
+      },
+      {
+        "id": "rust-worker-proof-2",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d40f8a66cb76"
+      },
+      {
+        "id": "rust-worker-proof-3",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "986a729cea77"
+      },
+      {
+        "id": "rust-worker-proof",
+        "units_total": 3,
+        "units_done": 3,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "e6a9e5b23b8a"
+      },
+      {
+        "id": "smoke-2026-11-18",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "d37bd1faca2f"
+      },
+      {
+        "id": "smoke2-2026-11-18",
+        "units_total": 2,
+        "units_done": 2,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "a2cee3e8b6f1"
+      },
+      {
+        "id": "step5-route",
+        "units_total": 6,
+        "units_done": 6,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "615dcf14e18f"
+      },
+      {
+        "id": "u5-anomaly",
+        "units_total": 4,
+        "units_done": 4,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "5edb26b8843d"
+      },
+      {
+        "id": "unireg-boot4-v2",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "fc6219b2aa84"
+      },
+      {
+        "id": "unireg-boot4-v3",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "c100d953a6c9"
+      },
+      {
+        "id": "unireg-boot4",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "2b8ff06cda81"
+      },
+      {
+        "id": "wsign-guard",
+        "units_total": 1,
+        "units_done": 1,
+        "units_failed": 0,
+        "test_pass": true,
+        "plan_hash": "99722b482167"
+      }
+    ],
+    "jobs_total": 113,
+    "units_total": 566,
+    "units_done": 563,
+    "units_failed": 3,
+    "wiring": {
+      "jobs": 16,
+      "units_total": 122,
+      "units_done": 122,
+      "units_failed": 0
+    },
+    "all_done": false,
+    "wiring_all_done": true
+  },
+  "ledger": {
+    "total_entries": 17881,
+    "latest": [
+      {
+        "seq": 17874,
+        "ts": "2026-11-23T20:10:48.620637+00:00",
+        "actor": "lucidota-notion-expansion-supdox",
+        "summary": "Notion expansion wave 11 START: SupDox 1 -> 200 on the Factory Board. Baseline verified: exactly 1 existing row (WO-18, worker source recovery, QUEUED). 199 new items SDX-001..199 planned across 14 themes (source-recovery surfaces, live-Worker characterization, KV corpus recovery, per-manual restoration, pipeline rebuild, Rust port, self-host, integrations, new-manuals queue, intent recovery, ops/DR, custom-domain chain). Cross-refs INX-077..080, no duplication. Owner: side chat 311cc241 (SupDox programme); this lane boards only."
+      },
+      {
+        "seq": 17875,
+        "ts": "2026-11-23T20:15:06.906517+00:00",
+        "actor": "lucidota-notion-expansion-supdox",
+        "summary": "Notion expansion wave 11 COMPLETE: SupDox 1 -> 200 rows exactly, SQL-VERIFIED live (Project=SupDox COUNT 200; Source=Expansion Wave 11 COUNT 199; board total 2617). 199 new items SDX-001..199 (6 SPECIFIED, 193 QUEUED), deterministic gate passed (unique, verb-first, Acceptance line per item, no dup vs WO-18). 14 themes: source-recovery surfaces (parent WO-18/INX-077), live-Worker characterization (456 section fixtures), KV corpus recovery (481 keys), per-manual restoration x5 (65/76/127/102/86), audit-gap closure, publish-pipeline rebuild, cross-manual xref schema, Rust port chain, self-host packaging, integrations, new-manuals queue x10 flagships, intent recovery, ops/DR, custom-domain chain (INX-080 cross-ref, Zack-gated steps named). Owner: side chat 311cc241. Record: ~/workspace/notion-board/EXPANSION-SUPDOX.md (unsigned, parent signs)."
+      },
+      {
+        "seq": 17876,
+        "ts": "2026-11-23T20:15:27.925953+00:00",
+        "actor": "lucidota-main",
+        "summary": "Notion expansion wave 11 owner-accepted + EXPANSION-SUPDOX.md signed: SupDox 1 -> 200 rows, SQL-VERIFIED live (200/199). Substance: source recovery per-surface, live-Worker characterization (456 section URLs, health contract), KV corpus recovery (481 keys), 5 manual restorations, Rust port gated on characterization, new-manuals queue x10 flagships. Board total 2617 verified. Wave 12 (Indy_Reads) dispatched."
+      },
+      {
+        "seq": 17877,
+        "ts": "2026-11-23T20:16:19.419572+00:00",
+        "actor": "lucidota-notion-expansion-indy",
+        "summary": "Notion expansion wave 12 START: Indy_Reads 1 -> 200 on Factory Board. Baseline verified: 1 existing row (WO-21, TEST-VERIFIED). Authoring 199 IRX items grounded in WO-21 TREATMENT/SEEK/ORGANELLE-MAP record; DeepSeek brainstorm direct route, curated. Progress: ~/workspace/notion-board/EXPANSION-INDY.md."
+      },
+      {
+        "seq": 17878,
+        "ts": "2026-11-23T20:16:47.199293+00:00",
+        "actor": "lucidota-main",
+        "summary": "WO-M16 slice 6 COMPLETE (main re-run after hook session died unwritten): 10000 read = 10000 stored + 0 replayed + 0 refused, sha_verified 10000, store exactly 60000 lines, cumulative 60000/1100276 slices 1-6 all reconciled. Receipt + BUILD-STATE Addendum 6 appended, both re-signed. Next slice offset 60000."
+      },
+      {
+        "seq": 17879,
+        "ts": "2026-11-23T20:22:23.235358+00:00",
+        "actor": "lucidota-notion-expansion-indy",
+        "summary": "Notion expansion wave 12 COMPLETE: Indy_Reads 1 -> 200 rows, SQL-VERIFIED live (Project=200 exactly, Source Expansion Wave 12=199, board total 2816). 199 IRX items, 14 themes: existence census, preservation, W21-T6 turn-path decomposition (browser items owned by main), W21-T4 MCP drift, governor/epistemics conformance, voice pipeline, receipts, organelle harvest + 2 SPECIFIED adoption decisions, W21-T1/T2/T3/T5, Wizard cross-ref only (no duplication of Workflow Wizard build chain), Alebex/Doug outreach PREP only (sending gated on Zack exact text), Manual Forge, CI/release, eval/red-team. DeepSeek 20 drafts: ~14 adapted, retention-purge + collector items dropped with reasons in EXPANSION-INDY.md."
+      },
+      {
+        "seq": 17880,
+        "ts": "2026-11-23T20:22:43.011196+00:00",
+        "actor": "lucidota-main",
+        "summary": "Notion expansion wave 12 owner-accepted + EXPANSION-INDY.md signed: Indy_Reads 1 -> 200 rows, SQL-VERIFIED live (200/199), board total 2816. Outreach packs for Eric/Justin/Doug boarded as PREP ONLY with drafts marked DRAFT-UNSENT (sending gated on Zack exact text). Lane flagged + ignored an untrusted fuzzy notion-search result mid-verification; verification stands on SQL fetch-back alone. Wave 13 (Krampus/CHIMNEY) dispatched."
+      },
+      {
+        "seq": 17881,
+        "ts": "2026-11-23T20:24:10.946790+00:00",
+        "actor": "notion-expansion-krampus-lane",
+        "summary": "Notion expansion wave 13 START: Krampus/CHIMNEY 1 -> 200 (199 new KPX items). Baseline verified: exactly 1 existing row WO-20 (full-send REGISTER). Grounding: krampus-express (144 scrapers, krx-* crates, whitepaper v1.0 TINSEL->CHIMNEY->evidence DB->LUMP_OF_COAL), ingest-etl-chimney10x (25 etl-* crates, deterministic pipeline walk->normalize->chunk->embed->graph->validate->load), hypertimeline DB 66395 sources / 1100276 chunks, 50-Archives gap 59704 items / 201.4 GB no ingest record, Gmail 10670/10670 provably read. Progress: ~/workspace/notion-board/EXPANSION-KRAMPUS.md"
+      }
+    ],
+    "latest_embed": {
+      "seq": 17881,
+      "ts": "2026-11-23T20:24:10.946790+00:00",
+      "summary": "Notion expansion wave 13 START: Krampus/CHIMNEY 1 -> 200 (199 new KPX items). Baseline verified: exactly 1 existing row WO-20 (full-send REGISTER). Grounding: krampus-express (144 scrapers, krx-* crates, whitepaper v1.0 TINSEL->CHIMNEY->evidence DB->LUMP_OF_COAL), ingest-etl-chimney10x (25 etl-* crates, deterministic pipeline walk->normalize->chunk->embed->graph->validate->load), hypertimeline DB 66395 sources / 1100276 chunks, 50-Archives gap 59704 items / 201.4 GB no ingest record, Gmail 10670/10670 provably read. Progress: ~/workspace/notion-board/EXPANSION-KRAMPUS.md"
+    },
+    "latest_wiring": {
+      "seq": 17861,
+      "ts": "2026-11-23T19:44:00.109479+00:00",
+      "summary": "CC-ASSET-FIX deployed: cutecity.cc asset serving path + deploy set permanently fixed; CC-16 CLOSED. Bundle recovery search exhaustive and negative: vinext app source absent estate-wide (rg vinext in all package.json = 0; bundle filename only in evidence), absent from worker download .bin, Nov-19 backup tarball, Drive inventory (97,106) + Drive git tarball (md5-verified download), KV, CF versions (Aug-18 wrangler versions had assets config but previews dead x-preview-user-error, /content = metadata only), Wayback (no captures); Common Crawl index 504 via proxy (inconclusive). Static Assets upload host retested unreachable (bucket POST connection closed) - KV is the only asset path. FIXES LIVE: icons generated from favicon.svg (favicon.ico, apple-touch-icon.png, icon-192/512) in public/ + KV; index.js edits (__publicFiles += 4 icons + 13 bundle paths; fetchPublicAsset content types extended js/css/ico/etc; manifest() += PNG 192/512; layout icons += apple); deploy-assets.py rewritten (disk-built upload set public/+assets/, binary-safe KV PUTs, script PUT, live verify non-zero on failure + propagation retry); assets/ dir + README created. Live verify (curl): all 6 routes 200; favicon.ico/apple-touch-icon/icon-192/icon-512 200 correct types; manifest live with PNG icons; apple-touch link in head; 11 public files 200; check-codex-preview.sh PASS assets_missing=11. 13 bundle files still 404 as 9-byte KV misses (path wired end-to-end) vs 7.2KB HTML fallback before. CC-01/CC-03/CC-08 remain QUEUED on named blocker: bundle unrecoverable, CSS/hydration restoration needs source-rebuild programme. Evidence signed wsign verify OK: cutecity-production/evidence/CC-ASSET-FIX-2026-11-23.md sha256=88b351b2078d16fa. STATE.md + QUEUE.jsonl updated and re-signed (CC-16 DONE)."
+    }
+  },
+  "db": {
+    "chunks": null,
+    "embeddings": null,
+    "sources": 66395,
+    "conversations": 581,
+    "messages": 17146,
+    "embedding_queue": []
+  },
+  "build_ledger": {
+    "wiring_line": "- Wiring totals FINAL: 16 assemblies, 122 units, 714 direct tests,",
+    "mtime_utc": "2026-11-19T00:45:51Z"
+  },
+  "phase_a": {
+    "exists": true,
+    "test_count": 11
+  },
+  "rust_ports": {
+    "merge_embeddings_crate": true,
+    "nv_embed_crate": true
+  },
+  "ops": {
+    "tasker_project_exists": true,
+    "cutecity_http": "200",
+    "goals_total": 132,
+    "eventd_procs": 1
+  }
+}
