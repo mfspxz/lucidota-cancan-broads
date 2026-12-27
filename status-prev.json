@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-23T20:17:07Z",
-  "generated_cst": "2026-11-23 14:17 CST",
+  "generated_utc": "2026-12-27T10:09:37Z",
+  "generated_cst": "2026-12-27 04:09 CST",
   "updater": "update-status.sh",
   "five_tasks": [
     {
@@ -12,14 +12,14 @@
     {
       "n": 2,
       "name": "NVIDIA squad: finish ALL true embeds",
-      "status": "in_progress",
-      "evidence": "198388/249381 (79.55%). 2 worker(s) alive."
+      "status": "blocked",
+      "evidence": "0/249381 (0.00%). No workers alive — NVIDIA endpoint outage watch; relaunch owned by the embed check chain."
     },
     {
       "n": 3,
       "name": "Confirm all done (reconcile + verify + receipts)",
       "status": "blocked",
-      "evidence": "Waits on Task 2 (embed pass 79.55%)."
+      "evidence": "Waits on Task 2 (embed pass 0.00%)."
     },
     {
       "n": 4,
@@ -39,7 +39,7 @@
       "id": "embeds",
       "dancer": "haitian",
       "title": "EMBEDS — NVIDIA squad",
-      "status": "in_progress"
+      "status": "blocked"
     },
     {
       "id": "factory",
@@ -60,126 +60,55 @@
       "status": "in_progress"
     }
   ],
-  "agents": [
-    {
-      "last_activity_age_s": 69,
-      "name": "lucidota-boot-step1",
-      "started": "2026-11-20T02:39:03Z",
-      "status": "running",
-      "task": "LUCIDOTA 10-step boot sequence, Step 1: preserve + snapshot live ground truth"
-    },
-    {
-      "last_activity_age_s": 309,
-      "name": "lucidota-boot-coordinator",
-      "started": "2026-11-20T02:38:15Z",
-      "status": "running",
-      "task": "LUCIDOTA 10-step boot sequence coordinator, steps 1-10 in strict order"
-    },
-    {
-      "last_activity_age_s": 3,
-      "name": "little-people-v2-rebuild",
-      "started": "2026-11-20T02:31:28Z",
-      "status": "running",
-      "task": "Little People v2: tear down v1 quintet and rebuild for real"
-    },
-    {
-      "last_activity_age_s": 5,
-      "name": "chimney-wave-eb-e10",
-      "started": "2026-11-20T02:16:58Z",
-      "status": "running",
-      "task": "CHIMNEY 10/10 Wave E-b lane E10: asset model + declarative automation + E7 sources driver wiring"
-    },
-    {
-      "last_activity_age_s": 5,
-      "name": "chimney-wave-eb-e4",
-      "started": "2026-11-20T02:16:58Z",
-      "status": "running",
-      "task": "CHIMNEY 10/10 Wave E-b lane E4: local cross-encoder reranker"
-    },
-    {
-      "last_activity_age_s": 345,
-      "name": "chimney-wave-eb-e3",
-      "started": "2026-11-20T02:16:58Z",
-      "status": "running",
-      "task": "CHIMNEY 10/10 Wave E-b lane E3: LanceDB vector + hybrid store"
-    },
-    {
-      "last_activity_age_s": 5,
-      "name": "chimney-wave-eb-e8",
-      "started": "2026-11-20T02:16:58Z",
-      "status": "running",
-      "task": "CHIMNEY 10/10 Wave E-b lane E8: virtual environments / view-swap promotion"
-    },
-    {
-      "last_activity_age_s": 1725,
-      "name": "chatgpt-export-login",
-      "started": "2026-11-20T00:53:40Z",
-      "status": "running",
-      "task": "Browser login agent: ChatGPT data export sign-in as maroonedpilot@gmail.com"
-    },
-    {
-      "last_activity_age_s": 6637,
-      "name": "chatgpt-export-download",
-      "started": "2026-11-20T00:53:25Z",
-      "status": "running",
-      "task": "Browser task: download Zack's ChatGPT data export zip"
-    },
-    {
-      "last_activity_age_s": 1629,
-      "name": "chimney-10-10-coordinator",
-      "started": "2026-11-19T07:16:12Z",
-      "status": "running",
-      "task": "CHIMNEY 10/10 all-night coordinator"
-    }
-  ],
+  "agents": [],
   "agents_fresh": false,
-  "agents_merged_utc": "2026-11-20T02:44:42Z",
+  "agents_merged_utc": null,
   "agents_note": "merged by the refresh cron agent from subagent.list after this script runs",
   "embed": {
-    "done": 198388,
+    "done": 0,
     "target": 249381,
-    "pct": 79.55,
-    "alive_workers": 2,
+    "pct": 0.00,
+    "alive_workers": 0,
     "per_shard": [
       {
         "shard": 0,
-        "lines": 41562,
-        "mtime_epoch": 1795146837,
-        "mtime_utc": "2026-11-20T03:53:57Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       },
       {
         "shard": 1,
-        "lines": 29110,
-        "mtime_epoch": 1795145829,
-        "mtime_utc": "2026-11-20T03:37:09Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       },
       {
         "shard": 2,
-        "lines": 32487,
-        "mtime_epoch": 1795146070,
-        "mtime_utc": "2026-11-20T03:41:10Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       },
       {
         "shard": 3,
-        "lines": 26789,
-        "mtime_epoch": 1795145457,
-        "mtime_utc": "2026-11-20T03:30:57Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       },
       {
         "shard": 4,
-        "lines": 41561,
-        "mtime_epoch": 1795146875,
-        "mtime_utc": "2026-11-20T03:54:35Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       },
       {
         "shard": 5,
-        "lines": 26879,
-        "mtime_epoch": 1795145514,
-        "mtime_utc": "2026-11-20T03:31:54Z"
+        "lines": 0,
+        "mtime_epoch": 0,
+        "mtime_utc": null
       }
     ],
-    "last_change": "2026-11-20T03:54:35Z",
-    "idle_seconds": 318152,
+    "last_change": null,
+    "idle_seconds": null,
     "rate_texts_per_min": 0.00,
     "followup_lines": 58583
   },
@@ -1104,88 +1033,71 @@
     "wiring_all_done": true
   },
   "ledger": {
-    "total_entries": 17878,
+    "total_entries": 25388,
     "latest": [
       {
-        "seq": 17871,
-        "ts": "2026-11-23T19:57:42.912268+00:00",
-        "actor": "notion-expansion-legal-lane",
-        "summary": "Notion expansion wave 10 START: Legal Library 1 -> 200 (199 new LLX items). Baseline verified: exactly 1 existing row WO-17. Grounding: legallibrary-organelle (engine 50 tests, corpus v1 577 sources), CCTS draft 4 missing inputs, RTB 910237063, Form 66, 13 Krampus cases (3 named in records). Progress: ~/workspace/notion-board/EXPANSION-LEGAL.md."
+        "seq": 25381,
+        "ts": "2026-12-27T07:50:48Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       },
       {
-        "seq": 17872,
-        "ts": "2026-11-23T20:06:52.191342+00:00",
-        "actor": "notion-expansion-legal-lane",
-        "summary": "Notion expansion wave 10 COMPLETE: Legal Library 1 -> 200 rows. 199 LLX items posted (8 batches, 0 errors), deterministic gate passed, closing SQL verified live: Project=Legal Library COUNT=200, Source=Expansion Wave 10 COUNT=199. Themes: corpus verification/expansion (Charter/HRC/RTA 577 sources), engine u1-u5 hardening, Noter plugin, dev-loop closure, matter library + RTB 910237063 / Form 66 / CCTS (4 gated inputs + stale-phone v3 correction) / CIBC OBSI / 13 investigative cases (3 named in records). Progress: ~/workspace/notion-board/EXPANSION-LEGAL.md."
+        "seq": 25382,
+        "ts": "2026-12-27T07:52:28.210484+00:00",
+        "actor": "muse-night-lane-c",
+        "summary": "litebox E0433 fixed 076f56d tests 8/8+21/21; canon anchors b1f0ba1; seeded custody 14 flipped; md-only R179/R192 downgraded 4; ledger 695/1283/22 -> 716/1276/8 slots, rows closed 0/296; no NIM, Zack gates untouched"
       },
       {
-        "seq": 17873,
-        "ts": "2026-11-23T20:07:21.616869+00:00",
-        "actor": "lucidota-main",
-        "summary": "Notion expansion wave 10 owner-accepted + EXPANSION-LEGAL.md signed: Legal Library 1 -> 200 rows, SQL-VERIFIED live (200/199). CCTS 4 missing inputs boarded as individual GATED items; stale-phone fix as v3-new-version item (signed v2 drafts untouched); 13 investigative cases boarded honestly - records name only 3, cases 4-13 scaffolded as identified not invented. Board total 2418 verified. Wave 11 (SupDox) dispatched."
+        "seq": 25383,
+        "ts": "2026-12-27T08:05:59Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       },
       {
-        "seq": 17874,
-        "ts": "2026-11-23T20:10:48.620637+00:00",
-        "actor": "lucidota-notion-expansion-supdox",
-        "summary": "Notion expansion wave 11 START: SupDox 1 -> 200 on the Factory Board. Baseline verified: exactly 1 existing row (WO-18, worker source recovery, QUEUED). 199 new items SDX-001..199 planned across 14 themes (source-recovery surfaces, live-Worker characterization, KV corpus recovery, per-manual restoration, pipeline rebuild, Rust port, self-host, integrations, new-manuals queue, intent recovery, ops/DR, custom-domain chain). Cross-refs INX-077..080, no duplication. Owner: side chat 311cc241 (SupDox programme); this lane boards only."
+        "seq": 25384,
+        "ts": "2026-12-27T08:29:52.825640+00:00",
+        "actor": "muse-night-lane-l",
+        "summary": "canon rows73-75 composition root 0475c9c wire 2/2; organelles surface wire rows2/3/7/8/10/11/12/13/35 + _meta identity/requirements rows292/295 9706a6a, production binaries SIGKILL/denial/ORL1; ledger 760/1232/8 -> 788/1204/8 slots, rows closed 22->36/296, clean 278->318, validator VALID; no NIM, Zack gates untouched, proof-ledger untouched, dirty organelles fixture unstaged"
       },
       {
-        "seq": 17875,
-        "ts": "2026-11-23T20:15:06.906517+00:00",
-        "actor": "lucidota-notion-expansion-supdox",
-        "summary": "Notion expansion wave 11 COMPLETE: SupDox 1 -> 200 rows exactly, SQL-VERIFIED live (Project=SupDox COUNT 200; Source=Expansion Wave 11 COUNT 199; board total 2617). 199 new items SDX-001..199 (6 SPECIFIED, 193 QUEUED), deterministic gate passed (unique, verb-first, Acceptance line per item, no dup vs WO-18). 14 themes: source-recovery surfaces (parent WO-18/INX-077), live-Worker characterization (456 section fixtures), KV corpus recovery (481 keys), per-manual restoration x5 (65/76/127/102/86), audit-gap closure, publish-pipeline rebuild, cross-manual xref schema, Rust port chain, self-host packaging, integrations, new-manuals queue x10 flagships, intent recovery, ops/DR, custom-domain chain (INX-080 cross-ref, Zack-gated steps named). Owner: side chat 311cc241. Record: ~/workspace/notion-board/EXPANSION-SUPDOX.md (unsigned, parent signs)."
+        "seq": 25385,
+        "ts": "2026-12-27T08:46:31.868316+00:00",
+        "actor": "muse-night-lane-m",
+        "summary": "compute-root12 c27ed3a wire 42/42; organelles row4 host_batch + guardwire283/285/289/290/291/294 457ae02 wire 1/1+5/5; eventd76 67b4bcf 1/1; watchtower78/79 e536dcc 1/1; ledger 788/1204/8 -> 832/1160/8 slots, rows closed 36->58/296, clean 318->380, validator VALID; no NIM, Zack gates untouched, proof-ledger untouched, dirty organelles fixture unstaged"
       },
       {
-        "seq": 17876,
-        "ts": "2026-11-23T20:15:27.925953+00:00",
-        "actor": "lucidota-main",
-        "summary": "Notion expansion wave 11 owner-accepted + EXPANSION-SUPDOX.md signed: SupDox 1 -> 200 rows, SQL-VERIFIED live (200/199). Substance: source recovery per-surface, live-Worker characterization (456 section URLs, health contract), KV corpus recovery (481 keys), 5 manual restorations, Rust port gated on characterization, new-manuals queue x10 flagships. Board total 2617 verified. Wave 12 (Indy_Reads) dispatched."
+        "seq": 25386,
+        "ts": "2026-12-27T09:05:42Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       },
       {
-        "seq": 17877,
-        "ts": "2026-11-23T20:16:19.419572+00:00",
-        "actor": "lucidota-notion-expansion-indy",
-        "summary": "Notion expansion wave 12 START: Indy_Reads 1 -> 200 on Factory Board. Baseline verified: 1 existing row (WO-21, TEST-VERIFIED). Authoring 199 IRX items grounded in WO-21 TREATMENT/SEEK/ORGANELLE-MAP record; DeepSeek brainstorm direct route, curated. Progress: ~/workspace/notion-board/EXPANSION-INDY.md."
+        "seq": 25387,
+        "ts": "2026-12-27T09:53:11Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       },
       {
-        "seq": 17878,
-        "ts": "2026-11-23T20:16:47.199293+00:00",
-        "actor": "lucidota-main",
-        "summary": "WO-M16 slice 6 COMPLETE (main re-run after hook session died unwritten): 10000 read = 10000 stored + 0 replayed + 0 refused, sha_verified 10000, store exactly 60000 lines, cumulative 60000/1100276 slices 1-6 all reconciled. Receipt + BUILD-STATE Addendum 6 appended, both re-signed. Next slice offset 60000."
+        "seq": 25388,
+        "ts": "2026-12-27T10:07:35Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       }
     ],
-    "latest_embed": {
-      "seq": 17868,
-      "ts": "2026-11-23T19:54:33.119177+00:00",
-      "summary": "WO-M16 slice 5 executed (never-done-memory hook, stall 701s): mneme-backfill offset 40000 limit 10000, exit 0, 292s — rows_read 10000 = stored 4725 + replayed 5275 + refused 0, sha_verified 10000, embedding_linked_any 4904 / nemotron 4151; records.jsonl = 50000 lines; cumulative 50000/1100276 exact reconciliation. The 5275 replays resolve census-2 open item: the 45275-vs-40000 unreceipted excess was a partial run of this offset range, absorbed idempotently, author unknown, no loss. cargo test -p mneme-backfill 2/0. WO-M16-RECEIPT.md slice-5 addendum + BUILD-STATE.md addendum 5 appended, both wsign-signed and verified OK (M16 sha256 457a78e072ac8cf7, BUILD-STATE 08a692e7addfe612). WO-M16 remains IN PROGRESS: ~1050276 rows, promotion, span audit, unpromotable listing outstanding. Next: slice 6 offset 50000; then WO-M17 re-verdict #5 + PARTIALs #3/#7/#8/#9; D13 v3 authoring. Embedding backlog unchanged 618945 blocked, throughput-bound."
-    },
+    "latest_embed": null,
     "latest_wiring": {
-      "seq": 17861,
-      "ts": "2026-11-23T19:44:00.109479+00:00",
-      "summary": "CC-ASSET-FIX deployed: cutecity.cc asset serving path + deploy set permanently fixed; CC-16 CLOSED. Bundle recovery search exhaustive and negative: vinext app source absent estate-wide (rg vinext in all package.json = 0; bundle filename only in evidence), absent from worker download .bin, Nov-19 backup tarball, Drive inventory (97,106) + Drive git tarball (md5-verified download), KV, CF versions (Aug-18 wrangler versions had assets config but previews dead x-preview-user-error, /content = metadata only), Wayback (no captures); Common Crawl index 504 via proxy (inconclusive). Static Assets upload host retested unreachable (bucket POST connection closed) - KV is the only asset path. FIXES LIVE: icons generated from favicon.svg (favicon.ico, apple-touch-icon.png, icon-192/512) in public/ + KV; index.js edits (__publicFiles += 4 icons + 13 bundle paths; fetchPublicAsset content types extended js/css/ico/etc; manifest() += PNG 192/512; layout icons += apple); deploy-assets.py rewritten (disk-built upload set public/+assets/, binary-safe KV PUTs, script PUT, live verify non-zero on failure + propagation retry); assets/ dir + README created. Live verify (curl): all 6 routes 200; favicon.ico/apple-touch-icon/icon-192/icon-512 200 correct types; manifest live with PNG icons; apple-touch link in head; 11 public files 200; check-codex-preview.sh PASS assets_missing=11. 13 bundle files still 404 as 9-byte KV misses (path wired end-to-end) vs 7.2KB HTML fallback before. CC-01/CC-03/CC-08 remain QUEUED on named blocker: bundle unrecoverable, CSS/hydration restoration needs source-rebuild programme. Evidence signed wsign verify OK: cutecity-production/evidence/CC-ASSET-FIX-2026-11-23.md sha256=88b351b2078d16fa. STATE.md + QUEUE.jsonl updated and re-signed (CC-16 DONE)."
+      "seq": 25385,
+      "ts": "2026-12-27T08:46:31.868316+00:00",
+      "summary": "compute-root12 c27ed3a wire 42/42; organelles row4 host_batch + guardwire283/285/289/290/291/294 457ae02 wire 1/1+5/5; eventd76 67b4bcf 1/1; watchtower78/79 e536dcc 1/1; ledger 788/1204/8 -> 832/1160/8 slots, rows closed 36->58/296, clean 318->380, validator VALID; no NIM, Zack gates untouched, proof-ledger untouched, dirty organelles fixture unstaged"
     }
   },
   "db": {
     "chunks": null,
     "embeddings": null,
-    "sources": 66395,
-    "conversations": 581,
-    "messages": 17146,
-    "embedding_queue": [
-      {
-        "state": "blocked",
-        "count": 510945
-      },
-      {
-        "state": "embedded",
-        "count": 529151
-      },
-      {
-        "state": "skipped",
-        "count": 60180
-      }
-    ]
+    "sources": null,
+    "conversations": null,
+    "messages": null,
+    "embedding_queue": []
   },
   "build_ledger": {
     "wiring_line": "- Wiring totals FINAL: 16 assemblies, 122 units, 714 direct tests,",
@@ -1201,8 +1113,8 @@
   },
   "ops": {
     "tasker_project_exists": true,
-    "cutecity_http": "200",
-    "goals_total": 132,
-    "eventd_procs": 1
+    "cutecity_http": "000unknown",
+    "goals_total": 53,
+    "eventd_procs": 2
   }
 }
