@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-27T11:01:26Z",
-  "generated_cst": "2026-12-27 05:01 CST",
+  "generated_utc": "2026-12-27T12:09:05Z",
+  "generated_cst": "2026-12-27 06:09 CST",
   "updater": "update-status.sh",
   "five_tasks": [
     {
@@ -1033,38 +1033,8 @@
     "wiring_all_done": true
   },
   "ledger": {
-    "total_entries": 25392,
+    "total_entries": 25397,
     "latest": [
-      {
-        "seq": 25385,
-        "ts": "2026-12-27T08:46:31.868316+00:00",
-        "actor": "muse-night-lane-m",
-        "summary": "compute-root12 c27ed3a wire 42/42; organelles row4 host_batch + guardwire283/285/289/290/291/294 457ae02 wire 1/1+5/5; eventd76 67b4bcf 1/1; watchtower78/79 e536dcc 1/1; ledger 788/1204/8 -> 832/1160/8 slots, rows closed 36->58/296, clean 318->380, validator VALID; no NIM, Zack gates untouched, proof-ledger untouched, dirty organelles fixture unstaged"
-      },
-      {
-        "seq": 25386,
-        "ts": "2026-12-27T09:05:42Z",
-        "actor": "telemetry/checkpoint.py",
-        "summary": null
-      },
-      {
-        "seq": 25387,
-        "ts": "2026-12-27T09:53:11Z",
-        "actor": "telemetry/checkpoint.py",
-        "summary": null
-      },
-      {
-        "seq": 25388,
-        "ts": "2026-12-27T10:07:35Z",
-        "actor": "telemetry/checkpoint.py",
-        "summary": null
-      },
-      {
-        "seq": 25389,
-        "ts": "2026-12-27T10:14:42.564442+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
-      },
       {
         "seq": 25390,
         "ts": "2026-12-27T10:14:43.258494+00:00",
@@ -1082,6 +1052,36 @@
         "ts": "2026-12-27T10:59:24.941695+00:00",
         "actor": "caprecon",
         "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item 59bae284f007405a…)"
+      },
+      {
+        "seq": 25393,
+        "ts": "2026-12-27T11:08:19Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
+      },
+      {
+        "seq": 25394,
+        "ts": "2026-12-27T11:10:16.834094+00:00",
+        "actor": "caprecon",
+        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
+      },
+      {
+        "seq": 25395,
+        "ts": "2026-12-27T11:10:17.448864+00:00",
+        "actor": "caprecon",
+        "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item 8ed5a210569e5d58…)"
+      },
+      {
+        "seq": 25396,
+        "ts": "2026-12-27T11:52:18Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
+      },
+      {
+        "seq": 25397,
+        "ts": "2026-12-27T12:07:03Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
       }
     ],
     "latest_embed": null,

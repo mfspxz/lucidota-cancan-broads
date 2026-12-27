@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-27T11:10:20Z",
-  "generated_cst": "2026-12-27 05:10 CST",
+  "generated_utc": "2026-12-27T12:31:00Z",
+  "generated_cst": "2026-12-27 06:31 CST",
   "updater": "update-status.sh",
   "five_tasks": [
     {
@@ -1033,32 +1033,8 @@
     "wiring_all_done": true
   },
   "ledger": {
-    "total_entries": 25395,
+    "total_entries": 25399,
     "latest": [
-      {
-        "seq": 25388,
-        "ts": "2026-12-27T10:07:35Z",
-        "actor": "telemetry/checkpoint.py",
-        "summary": null
-      },
-      {
-        "seq": 25389,
-        "ts": "2026-12-27T10:14:42.564442+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
-      },
-      {
-        "seq": 25390,
-        "ts": "2026-12-27T10:14:43.258494+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item b68aa78e8f4dd470…)"
-      },
-      {
-        "seq": 25391,
-        "ts": "2026-12-27T10:59:24.367700+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
-      },
       {
         "seq": 25392,
         "ts": "2026-12-27T10:59:24.941695+00:00",
@@ -1082,6 +1058,30 @@
         "ts": "2026-12-27T11:10:17.448864+00:00",
         "actor": "caprecon",
         "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item 8ed5a210569e5d58…)"
+      },
+      {
+        "seq": 25396,
+        "ts": "2026-12-27T11:52:18Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
+      },
+      {
+        "seq": 25397,
+        "ts": "2026-12-27T12:07:03Z",
+        "actor": "telemetry/checkpoint.py",
+        "summary": null
+      },
+      {
+        "seq": 25398,
+        "ts": "2026-12-27T12:28:59.046067+00:00",
+        "actor": "caprecon",
+        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
+      },
+      {
+        "seq": 25399,
+        "ts": "2026-12-27T12:28:59.421348+00:00",
+        "actor": "caprecon",
+        "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item 867d91a38256f572…)"
       }
     ],
     "latest_embed": null,
