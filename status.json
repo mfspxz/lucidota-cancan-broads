@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-27T19:44:00Z",
-  "generated_cst": "2026-12-27 13:44 CST",
+  "generated_utc": "2026-12-29T13:17:34Z",
+  "generated_cst": "2026-12-29 07:17 CST",
   "updater": "update-status.sh",
   "five_tasks": [
     {
@@ -1033,55 +1033,55 @@
     "wiring_all_done": true
   },
   "ledger": {
-    "total_entries": 25408,
+    "total_entries": 25478,
     "latest": [
       {
-        "seq": 25401,
-        "ts": "2026-12-27T14:05:50Z",
+        "seq": 25471,
+        "ts": "2026-12-29T10:59:26Z",
         "actor": "telemetry/checkpoint.py",
         "summary": null
       },
       {
-        "seq": 25402,
-        "ts": "2026-12-27T15:05:47Z",
+        "seq": 25472,
+        "ts": "2026-12-29T11:05:34Z",
         "actor": "telemetry/checkpoint.py",
         "summary": null
       },
       {
-        "seq": 25403,
-        "ts": "2026-12-27T16:05:48Z",
+        "seq": 25473,
+        "ts": "2026-12-29T11:16:20.100097+00:00",
+        "actor": "subagent:laneA-build-lucidota-2026-12-29",
+        "summary": null
+      },
+      {
+        "seq": 25474,
+        "ts": "2026-12-29T11:46:22.646463+00:00",
+        "actor": "subagent:lane4-exocortex-speaker-help-2026-12-29",
+        "summary": null
+      },
+      {
+        "seq": 25475,
+        "ts": "2026-12-29T12:05:37Z",
         "actor": "telemetry/checkpoint.py",
         "summary": null
       },
       {
-        "seq": 25404,
-        "ts": "2026-12-27T17:05:38Z",
+        "seq": 25476,
+        "ts": "2026-12-29T12:50:23Z",
         "actor": "telemetry/checkpoint.py",
         "summary": null
       },
       {
-        "seq": 25405,
-        "ts": "2026-12-27T18:05:38Z",
+        "seq": 25477,
+        "ts": "2026-12-29T13:05:44Z",
         "actor": "telemetry/checkpoint.py",
         "summary": null
       },
       {
-        "seq": 25406,
-        "ts": "2026-12-27T19:05:47Z",
-        "actor": "telemetry/checkpoint.py",
+        "seq": 25478,
+        "ts": "2026-12-29T13:15:31Z",
+        "actor": "bin/storage-actuator.py",
         "summary": null
-      },
-      {
-        "seq": 25407,
-        "ts": "2026-12-27T19:41:58.541566+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item derived-register-stale capability=-: derived diff"
-      },
-      {
-        "seq": 25408,
-        "ts": "2026-12-27T19:41:58.826723+00:00",
-        "actor": "caprecon",
-        "summary": "BUG-E reconciliation item resolved derived-register-stale capability=- (item 9359c495d5b6422f…)"
       }
     ],
     "latest_embed": null,
